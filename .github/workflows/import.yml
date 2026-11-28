@@ -42,6 +42,7 @@ jobs:
       - name: Import contrabridge
         run: dancelist import contrabridge events/uk/contrabridge.yaml
       - name: Import friday-folk
+        continue-on-error: true
         run: dancelist import friday-folk events/uk/st_albans_friday_folk.yaml
       - name: Import spreefolk
         run: dancelist import spreefolk events/germany/spreefolk.yaml
