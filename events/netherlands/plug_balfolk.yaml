@@ -7612,18 +7612,21 @@ events:
     social: true
     price: €5
     organisation: Balfolk Zeist
-  - name: Folkbal Wilhelmina - Duo Leemans-Driessens (BE)
+  - name: Folkbal Wilhelmina
     details: "Laatste bal van 2026 in Café Wilhelmina, met virtuozen Bert Leemans en Tristan Driessens!\r\nVooraf dansuitleg door Bo & Paul van BalfolkSync.\r\n\r\nLET OP: Dit is de DERDE woensdag van de maand, in tegenstelling tot de gebruikelijke *tweede* woensdag!"
     links:
       - "https://www.plug.events/event/folkbal-wilhelmina-duo-leemans-driessens-be"
+      - "https://www.facebook.com/events/1415300254005001/"
     start: "2026-12-16T20:15:00+01:00"
     end: "2026-12-16T23:30:00+01:00"
     country: Netherlands
     city: Eindhoven
     styles:
       - balfolk
-    workshop: false
+    workshop: true
     social: true
+    bands:
+      - Duo Leemans-Driessens
     price: €10
     organisation: Stichting Bijzondere Folkprojecten
   - name: Mosafolk lessenreeks

@@ -48561,7 +48561,7 @@ events:
     links:
       - "https://oldfarmersball.com/english-country-dance/"
       - "https://cdss.org/event/asheville-english-country-dance-for-all/2026-12-16/"
-    start: "2026-12-16T18:30:00-05:00"
+    start: "2026-12-16T18:15:00-05:00"
     end: "2026-12-16T20:30:00-05:00"
     country: USA
     state: NC
@@ -48570,6 +48570,7 @@ events:
       - ecd
     workshop: true
     social: true
+    price: free
     organisation: CDSS
   - name: English Country Dance at Guiding Star Grange
     details: "Join us in Greenfield for an evening of English Country Dancing. Lively, elegant, and fun: English country dances from 1650 to today, with a rotating cast of stellar musicians and callers.   \nCost: $10-$20, sliding scale. \nSee venue website for this month’s details and Covid policy."
@@ -48636,11 +48637,12 @@ events:
       - contra
     workshop: true
     social: true
-    price: $10
+    price: $7-$10
     organisation: Spokane Folklore Society
-  - name: Berkeley Contra or English Dance
+  - name: Berkeley Contra Dance
     details: "BACDS presents a dance every Wednesday (contra on 1st/3rd/5th Wed 8pm-10:30pm; English on 2nd/4th Wed 7:45pm-10pm) at Christ Church East Bay, 2138 Cedar St. (near Oxford), Berkeley. Both series include an introductory lesson about 15-20 minutes before the dance start time."
     links:
+      - "https://bacds.org/series/contra/berkeley_wed/"
       - "https://cdss.org/event/berkeley-contra-or-english-dance/2026-12-16/"
     start: "2026-12-16T19:30:00-08:00"
     end: "2026-12-16T22:30:00-08:00"
@@ -48649,9 +48651,13 @@ events:
     city: Berkeley
     styles:
       - contra
-      - ecd
     workshop: true
     social: true
+    bands:
+      - The New Vintage Revelers
+    callers:
+      - Alan Winston
+    price: $6-$25
     organisation: Bay Area Country Dance Society
   - name: Berea Christmas Country Dance School
     details: "Week-long camp with traditional music, song, dance, and crafts."
