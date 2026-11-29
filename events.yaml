@@ -335271,6 +335271,23 @@ events:
     price: $10-$20
     organisation: Graham Christian
     source: events/usa/cdss.yaml
+  - name: Princeton Country Dancers’ Contra Dance
+    details: "Weekly contra dance on Wednesday nights, 8:00-10:30."
+    links:
+      - "https://www.princetoncountrydancers.org/"
+      - "https://cdss.org/event/princeton-country-dancers-contra-dance/2026-12-16/"
+    start: "2026-12-16T19:30:00-05:00"
+    end: "2026-12-16T22:30:00-05:00"
+    country: USA
+    state: NJ
+    city: Princeton
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $15
+    organisation: CDSS
+    source: events/usa/cdss.yaml
   - name: Richmond English Country Dance
     details: "Please join us for our weekly English Country Dancing Wednesday night social at 7:30 p.m. All dances are taught, walked through, and called. No experience or partner are required, just a pair of comfortable shoes. New dancers are asked to please come at at least 10 minutes before the start of the session. The first night is free; after that $2 per evening."
     links:
@@ -335420,6 +335437,25 @@ events:
     price: free
     organisation: QRambla
     source: events/spain/spain.yaml
+  - name: Gentle English
+    details: "English Country Dancing for those who enjoy relaxed tempos and familiar figures. Jenny Beer leading, music by laptop."
+    links:
+      - "https://parkavenuecontra.org/GentleEnglish"
+      - "https://cdss.org/event/gentle-english-swarthmore-pa-2/2026-12-17/"
+    start: "2026-12-17T14:00:00-05:00"
+    end: "2026-12-17T16:00:00-05:00"
+    country: USA
+    state: PA
+    city: Swarthmore
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Jenny Beer
+    price: $5-$10
+    organisation: CDSS
+    source: events/usa/cdss.yaml
   - name: Dance Class Level 4
     details: Course
     links:
@@ -335436,6 +335472,40 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Old Farmers Ball Contra Dance
+    details: "A weekly dance for all, beginners and experienced dancers welcome. Lessons every evening."
+    links:
+      - "https://oldfarmersball.com/thursday-dance/"
+      - "https://cdss.org/event/old-farmers-ball-contra-dance/2026-12-17/"
+    start: "2026-12-17T19:30:00-05:00"
+    end: "2026-12-17T23:00:00-05:00"
+    country: USA
+    state: NC
+    city: Swannanoa
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $10-$12
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: Third Thursday English Regency Dancing
+    details: "English Regency Dancing and Bridgerton™-era dance lessons for moderns (1795-1825). Be whisked through time as you learn smooth, elegant English Country Dance as Jane Austen might have danced herself. Light refreshments served; bring your own water. No costumes, partner, or experience required. Please, no high heels. \nLet’s all party like it’s 1799! \nPreregistration is mandatory\nEach participant must pre-register either in person at the community center or online. \nFor more information and registration, please contact the Rancho Santa Susana Community Center office staff at (805) 584-4456."
+    links:
+      - "https://www.valleyareaenglishregencysociety.org/about.html"
+      - "https://cdss.org/event/third-thursday-english-regency-dancing-in-simi-valley/2026-12-17/"
+    start: "2026-12-17T18:00:00-08:00"
+    end: "2026-12-17T20:00:00-08:00"
+    country: USA
+    state: CA
+    city: Simi Valley
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: $10
+    organisation: Valley Area English Regency Society
+    source: events/usa/cdss.yaml
   - name: Balfolkcafe Groningen
     details: "Laouen bij Balfolk Groningen op vrijdag 18 december 2026\r\nAanvang: 19:30\r\nEntree: Vrijwillige bijdrage, geef gul voor de band! Bijvoorbeeld €15 per persoon\r\nLocatie: Theater De Kapel in het Oude Rooms Katholiek Ziekenhuis (ORKZ),\r\nEmmastraat 15, 9722 EW Groningen\r\n\r\nBalfolk Groningen is dansen op live folkmuziek en natuurlijk sessie na afloop: dus neem ook je instrumenten mee!\r\n\r\nGlobaal tijdschema:\r\n19:30 dansworkshop\r\n20:30 Bal\r\n22:30 sessie\r\n23:00 einde programma\r\n(Tijden onder voorbehoud)"
     links:
@@ -335498,6 +335568,132 @@ events:
     price: £21-£27
     organisation: London Ceilidh Club
     source: events/uk/ceilidh_club.yaml
+  - name: Mountain City Contra Dance
+    details: "Georgia’s northernmost contra dance! All ages welcome. Lesson at 6:30pm. Dance at 7pm. Live music. No partner or experience needed. All ages welcome. Suggested donation of $5-15."
+    links:
+      - "https://mountaincityplayhouse.com/events/"
+      - "https://cdss.org/event/mountain-city-contra-dance/2026-12-18/"
+    start: "2026-12-18T18:30:00-05:00"
+    end: "2026-12-18T21:00:00-05:00"
+    country: USA
+    state: GA
+    city: Clayton
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$15
+    organisation: Mountain City Playhouse
+    source: events/usa/cdss.yaml
+  - name: English Country Dancing
+    details: "We invite you to dance with us on the third Friday of every month at Luray United Methodist Church. Parking behind the adjacent bank building. It’s free and open to the public; most appropriate for people 10 years old and up; no experience needed; no partner needed. Wear casual clothes and comfortable shoes. \nTom Mack is the caller and we dance to recorded music enjoying dances from the 1700’s and 1800’s: lines, circles and squares. \nHealth issues: If you feel sick, stay home."
+    links:
+      - "https://sites.google.com/site/svcwed/home-1/practice-schedule-2026"
+      - "https://cdss.org/event/english-country-dancing-2/2026-12-18/"
+    start: "2026-12-18T18:30:00-05:00"
+    end: "2026-12-18T21:00:00-05:00"
+    country: USA
+    state: VA
+    city: Luray
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Tom Mack
+    price: free
+    organisation: Shenandoah Valley Civil War Era Dancers
+    source: events/usa/cdss.yaml
+  - name: Gainesville Old Time Dance Society Contra Dance
+    details: "The Mystic Gorillas are: \n\nRoger Eudy on guitar\nBuz Sibley on fiddle \nLloyd Baldwin on banjo and fiddle \n\nSchedule:  \n\n6:00pm – 7:00 – Setup\n7:00pm – 9:45pm – Introductory workshop & Contra Dance\n9:45 – 10:15pm — Cleanup\n\nSuggested Donation: \n\n$10 (ages 26+)\n$5 (ages 16-25)\nDancers ages 15 & under get in FREE when accompanied by an adult.\n\n\nPlease bring your own non-alcoholic beverage.\nThis is a friendly welcoming recreational activity and all are welcome.\nNo partner or experience is necessary.\nContra dancing is fun and we’ll teach you how.\nNo special dress is required.\nWear comfortable, casual attire & soft-soled non-marking shoes.\nSmoking and/or alcoholic beverages are not allowed at our dances."
+    links:
+      - "https://godsdance.org/event/winter-solstice-celebration/"
+      - "https://cdss.org/event/contra-dance-with-alice-raibourn-the-mystic-gorillas/2026-12-18/"
+    start: "2026-12-18T19:00:00-05:00"
+    end: "2026-12-18T22:00:00-05:00"
+    country: USA
+    state: FL
+    city: Gainesville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - In Cahoots
+    callers:
+      - Vicki Morrison
+    price: $5-$10
+    organisation: Gainesville Oldtime Dance Society (GODS)
+    source: events/usa/cdss.yaml
+  - name: Orlando Contra Dance
+    details: "Welcome to the Orlando Contra Dance! We feature high-tempo, gender-neutral dancing. We are Florida’s only gender-neutral contra series. Dancing is open to everyone and free for students and returning beginners (2nd dance is free)! \nWe usually dance on the first and third Friday of the month. Holidays, semester breaks, and regional events happen, so check the schedule before going!"
+    links:
+      - "https://orlandocontra.org/dances-and-events/"
+      - "https://cdss.org/event/orlando-contra-dance-2-2/2026-12-18/"
+    start: "2026-12-18T19:00:00-05:00"
+    end: "2026-12-18T22:30:00-05:00"
+    country: USA
+    state: FL
+    city: Winter Park
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $15
+    organisation: Orlando Contra Dance
+    source: events/usa/cdss.yaml
+  - name: Rivanna Contra Dance
+    details: "Third Friday contra dances in Charlottesville, VA. A few miles off I-64. Mask optional. Larks & Robins. Intro lesson 7:00 PM. Dance starts 7:30 PM.\nSliding scale admission: recommend $20"
+    links:
+      - "https://cdss.org/event/rivanna-contra-dance/2026-12-18/"
+    start: "2026-12-18T19:00:00-05:00"
+    end: "2026-12-18T22:00:00-05:00"
+    country: USA
+    state: VA
+    city: Crozet
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $20
+    organisation: Rivanna Contra Dance
+    source: events/usa/cdss.yaml
+  - name: 3rd Friday Contra Dance
+    details: Lively monthly dance in Historic Old Mesilla with local and regional bands and callers. September through May. Refreshments provided!
+    links:
+      - "https://www.snmmds.org/snmmds-schedule.html"
+      - "https://cdss.org/event/3rd-friday-contra-dance-in-old-mesilla/2026-12-18/"
+    start: "2026-12-18T19:15:00-07:00"
+    end: "2026-12-18T22:00:00-07:00"
+    country: USA
+    state: NM
+    city: Mesilla
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $8-$10
+    organisation: Southern NM Music and Dance
+    source: events/usa/cdss.yaml
+  - name: Friday Night English Dance
+    details: "For details about venue, callers, or musicians, please go to our website, or email ecd-chair@portlandcountrydance.org \nSliding scale: $7 – $20."
+    links:
+      - "https://portlandcountrydance.org/calendar/?mc_id=6510"
+      - "https://cdss.org/event/pcdc-friday-night-english-dance-2/2026-12-18/"
+    start: "2026-12-18T19:00:00-08:00"
+    end: "2026-12-18T22:30:00-08:00"
+    country: USA
+    state: OR
+    city: Portland
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Laura Hatch
+    price: $7-$20
+    organisation: Portland Country Dance Community
+    source: events/usa/cdss.yaml
   - name: Skandia Third Friday dance LIVE
     details: "Judy and Jerry will teach <strong>Orsa</strong> polska, from Dalarna, Sweden.  This lovely dance has a rocking step for the follow and a Bingsjö-type step for the lead.  <br> <br>We are delighted to have two bands playing for this evening. For the first hour, <strong>THE GUYS </strong>will play their fiddles. These three wise men of Skandia (Bob Hamilton, Chris Dunkle and John Parejko) have all had leadership positions on the Skandia board. The stars will align for some great Orsa tunes with The Guys’ golden tone, what a gift!  Then we will keep the festivities going as <strong>Leslie Foley, Irene Myers and John Peekstok</strong> will play in different combinations and include tunes to review the evening’s focus—Orsa polska—and polskas recently taught—Boda Polska, Åtabaks Polska—plus a range of other tunes for bygdedans , gammeldans and mixers.<br><span><b> </b></span><br><span><b>Skandia members, $10; nonmembers, $15; kids, free  The price of admission includes a free dance class.</b></span>"
     links:
@@ -335968,7 +336164,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5264"
+      - "https://folkbalbende.be/event/5265"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -341370,6 +341566,20 @@ events:
     price: £4-£14
     organisation: Oxfolk
     source: events/uk/oxfolk.yaml
+  - name: Ceilidh Club
+    links:
+      - "https://ceilidhclub.com/event/london-ceilidh-club-13-3-27-london-scottish-house/"
+    start: "2027-03-13T20:00:00+00:00"
+    end: "2027-03-13T23:00:00+00:00"
+    country: UK
+    city: London
+    styles:
+      - s-ceilidh
+    workshop: false
+    social: true
+    price: £21-£27
+    organisation: London Ceilidh Club
+    source: events/uk/ceilidh_club.yaml
   - name: London Barndance
     links:
       - "https://www.barndance.org/programme.html"
@@ -344159,7 +344369,7 @@ events:
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
   - name: Lancaster Contra
-    details: "Behind the mic: probably Rhodri Davies\nMusicians: Portland Duo"
+    details: "Behind the mic: Rhodri Davies\nMusicians: Portland Duo"
     links:
       - "http://lancastercontra.org.uk/events/"
     start: "2027-05-22T13:30:00+01:00"
@@ -344402,6 +344612,21 @@ events:
       - Hartwin Dhoore
     organisation: Folkclub Marburg
     source: events/germany/marburg.yaml
+  - name: Dansavond
+    details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
+    links:
+      - "https://www.plug.events/event/dansavond768"
+    start: "2027-06-01T19:30:00+02:00"
+    end: "2027-06-01T22:30:00+02:00"
+    country: Netherlands
+    city: Zeist
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: €5
+    organisation: Balfolk Zeist
+    source: events/netherlands/plug_balfolk.yaml
   - name: Klein Bal
     details: Ball
     links:
