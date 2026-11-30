@@ -33,6 +33,8 @@ jobs:
       - name: Import balfolk-cz
         run: dancelist import balfolk-cz events/czechia/balfolk_cz.yaml
         continue-on-error: true
+      - name: Import BLS
+        run: dancelist import bls events/norway/bls.yaml
       - name: Import cdss
         run: dancelist import cdss events/usa/cdss.yaml
         continue-on-error: true
