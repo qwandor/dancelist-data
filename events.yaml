@@ -332645,6 +332645,23 @@ events:
     price: $10
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
+  - name: Scottish Country Dance
+    details: Social dance of Scotland. Does not require a partner
+    links:
+      - "https://scdcolorado.org/Weekly_Classes.html"
+      - "https://boulderdance.org/event/boulder-scottish-country-dance/2026-12-06/"
+    start: "2026-12-06T16:30:00-07:00"
+    end: "2026-12-06T18:30:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - scd
+    workshop: true
+    social: false
+    price: $5
+    organisation: Boulder Scottish Country Dance
+    source: events/usa/boulder.yaml
   - name: Monterey Contra Dance
     details: "Monterey Country Dance Community holds contra dances most first Sundays and third Saturdays, unless otherwise noted in our schedules and calendars. Come alone or bring a friend—beginners are always welcome! \n\nFirst Sundays: Lessons at 3:40 PM; dance from 4–7 PM\nThird Saturdays: Lessons at 6:40; dance from 7–10 PM.\n\n​Prices: \n\n$15-$30, sliding scale, general admission\n$10-$25, members of MCDC, BACDS, CDSS or other sister organizations;\n$5, active military & full-time students, with ID;\nFREE! for children 12 & under"
     links:
@@ -334129,6 +334146,7 @@ events:
   - name: CFOOTMAD Family Contra Dance
     details: A contra dance for children of all ages.  All dances will be taught and will have simple choreography suitable for young children and first-time dancers.  Sliding scale admission of $5 to $15; max of $25 per family. Stay for refreshments after the dance.
     links:
+      - "https://www.cfootmad.org/"
       - "https://boulderdance.org/event/cfootmad-family-contra-dance-6-2026-08-08/2026-12-12/"
     start: "2026-12-12T17:00:00-07:00"
     end: "2026-12-12T18:30:00-07:00"
@@ -334323,6 +334341,37 @@ events:
     price: $4-$15
     organisation: Tapestry Folkdance Center
     source: events/usa/cdss.yaml
+  - name: CFOOTMAD Zesty Contra Dance
+    details: "Colorado Friends of Old Time Music and Dance (CFOOTMAD) present a Zesty Contra dance the\n2nd Saturday of each month. 7:00 p.m.- 10:00p.m. $15 for non-members; $12 for members; always live music.  The Zesty contra dance series is for dancers with some experience with contra dance.  There is no lesson before the dance, and walk-throughs may be abbreviated, or for simpler dances, eliminated entirely."
+    links:
+      - "https://www.cfootmad.org/"
+      - "https://boulderdance.org/event/cfootmad-zesty-contra-dance-2026-08-08/2026-12-12/"
+    start: "2026-12-12T19:00:00-07:00"
+    end: "2026-12-12T22:00:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $12-$15
+    organisation: Colorado Friends of Old Time Music and Dance
+    source: events/usa/boulder.yaml
+  - name: 2nd Saturday Scandinavian Dance
+    links:
+      - "https://boulderdance.org/event/2nd-saturday-scandinavian-dance-2/2026-12-12/"
+    start: "2026-12-12T20:00:00-07:00"
+    end: "2026-12-12T22:30:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - scandi
+    workshop: false
+    social: true
+    organisation: Boulder Scandinavian Dancers
+    source: events/usa/boulder.yaml
   - name: 2nd Saturdays Contra Dance
     details: "7:00 pm newcomer/refresher lesson\n7:30 pm dancing starts\n10:30 dancing ends\n\nSliding scale $6-$20. \nSome dancers head to a pub for “afters”—all are welcome! \nFor more current information and last-minute changes, see the PCDC calendar."
     links:
@@ -335707,6 +335756,42 @@ events:
     price: $20
     organisation: Rivanna Contra Dance
     source: events/usa/cdss.yaml
+  - name: Friday Contra Dance
+    details: "All are welcome to come and dance! You don’t need to bring a partner. Contra dancing is easy to learn. We have beginners’ lessons for anyone who hasn’t done it before, or wants a reminder. \n$7 – $25, pay what you can."
+    links:
+      - "https://www.nashvillecountrydancers.org/contra-dances"
+      - "https://cdss.org/event/friday-contra-dance-nashville-tn-2/2026-12-18/"
+    start: "2026-12-18T19:30:00-06:00"
+    end: "2026-12-18T22:30:00-06:00"
+    country: USA
+    state: TN
+    city: Nashville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $7-$25
+    organisation: Nashville Country Dancers
+    source: events/usa/cdss.yaml
+  - name: CFOOTMAD Community Contra Dance
+    details: "Community Contra Dance open to all ages.  All dances taught.  No experience necessary.  Always live music.  Lesson 7 p.m.; dance 7:30 to 10:30."
+    links:
+      - "https://www.cfootmad.org/"
+      - "https://boulderdance.org/event/colorado-friends-of-old-time-music-and-dance-dance-community-contra-dance-7-2026-06-19/2026-12-18/"
+    start: "2026-12-18T19:00:00-07:00"
+    end: "2026-12-18T22:30:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - contra
+    workshop: true
+    social: true
+    callers:
+      - Larry Boyer
+    price: $10-$15
+    organisation: Colorado Friends of Old Time Music and Dance
+    source: events/usa/boulder.yaml
   - name: 3rd Friday Contra Dance
     details: Lively monthly dance in Historic Old Mesilla with local and regional bands and callers. September through May. Refreshments provided!
     links:
@@ -335837,6 +335922,23 @@ events:
     price: €8-€16
     organisation: "Rif Zans L'Fiesse"
     source: events/belgium/folkbalbende.yaml
+  - name: Scissortail English Country Dance
+    details: "Scissortail English Country Dance in Norman, third Saturday of the month. Check our Facebook or our website for more details!"
+    links:
+      - "https://scissortail.org/calendar/"
+      - "https://cdss.org/event/scissortail-english-country-dance-in-norman-ok/2026-12-19/"
+    start: "2026-12-19T13:30:00-06:00"
+    end: "2026-12-19T15:30:00-06:00"
+    country: USA
+    state: OK
+    city: Norman
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $15
+    organisation: Scissortail Traditional Dance Society
+    source: events/usa/cdss.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-19-12-26-london-scottish-house/"
@@ -335851,6 +335953,22 @@ events:
     price: £21-£27
     organisation: London Ceilidh Club
     source: events/uk/ceilidh_club.yaml
+  - name: English Country Dance
+    details: "English Country Dance is a fun, friendly, community form of dance that originated in England during the Renaissance (if not even earlier!). All dances will be taught and will be suitable for first-time dancers.  Sliding scale admission of $5 to $15. There will be a lesson at 7; the dance will run from 7:30 to 9:30 with a short break halfway through."
+    links:
+      - "https://boulderdance.org/event/english-country-dance-9-2026-08-28-2026-12-25/"
+    start: "2026-12-19T19:00:00-07:00"
+    end: "2026-12-19T21:30:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: $5-$15
+    organisation: Colorado Friends of Old Time Music and Dance
+    source: events/usa/boulder.yaml
   - name: Le Bal des Possibles
     details: Ball
     links:
@@ -336238,7 +336356,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5265"
+      - "https://folkbalbende.be/event/5266"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -344313,7 +344431,7 @@ events:
     organisation: Heart to Feet
     source: events/belgium/folkbalbende.yaml
   - name: Balfolk-Festabend
-    details: Weitere Informationen folgen bald…
+    details: "Weitere Informationen folgen bald…\nVideo Saraï"
     links:
       - "https://spreefolk.de/events/kmh-27-05"
     start: "2027-05-14T20:00:00+02:00"
@@ -344325,8 +344443,8 @@ events:
     workshop: false
     social: true
     bands:
-      - Saraï
       - Puls du Bal
+      - Saraï
     organisation: Spreefolk e.V.
     source: events/germany/spreefolk.yaml
   - name: "Moulin d'Andé Weekend"
@@ -344966,6 +345084,21 @@ events:
     price: €3
     organisation: Les Boeufs Folk Bruxellois
     source: events/belgium/folkbalbende.yaml
+  - name: Dansavond
+    details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
+    links:
+      - "https://www.plug.events/event/dansavond563"
+    start: "2027-06-08T19:30:00+02:00"
+    end: "2027-06-08T22:30:00+02:00"
+    country: Netherlands
+    city: Zeist
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: €5
+    organisation: Balfolk Zeist
+    source: events/netherlands/plug_balfolk.yaml
   - name: Balfolk-Festabend
     details: Weitere Informationen folgen bald…
     links:
