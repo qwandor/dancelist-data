@@ -5993,16 +5993,22 @@ events:
   - name: CFOOTMAD Community Contra Dance
     details: "Community Contra Dance open to all ages.  All dances taught.  No experience necessary.  Always live music.  Lesson 7 p.m.; dance 7:30 to 10:30."
     links:
+      - "https://www.cfootmad.org/"
       - "https://boulderdance.org/event/colorado-friends-of-old-time-music-and-dance-dance-community-contra-dance-2026-08-07/2027-01-01/"
-    start: "2027-01-01T19:00:00-07:00"
-    end: "2027-01-01T22:30:00-07:00"
+    start: "2027-01-01T18:00:00-07:00"
+    end: "2027-01-01T21:00:00-07:00"
     country: USA
     state: CO
     city: Boulder
     styles:
       - contra
-    workshop: true
+    workshop: false
     social: true
+    bands:
+      - Avourneen
+    callers:
+      - Christa Torrens
+    price: free
     organisation: Colorado Friends of Old Time Music and Dance
   - name: Hands Across Contra
     details: "The Hands Across contra dance is an inclusive, gender-neutral contra dance open to dancers of all abilities.  Lesson at 7; Dance at 7:30.  Sliding admission $5 to $15."
