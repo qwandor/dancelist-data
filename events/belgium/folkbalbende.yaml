@@ -655,6 +655,7 @@ events:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.rzf.be"
       - "https://folkbalbende.be/event/4885"
+      - "https://www.facebook.com/events/1475809477838743"
     start_date: 2027-02-28
     end_date: 2027-02-28
     country: Belgium
@@ -663,6 +664,8 @@ events:
       - balfolk
     workshop: false
     social: true
+    bands:
+      - La Rawette
     organisation: "Rif Zans L'Fiesse"
   - name: Le Bal des Possibles
     details: Ball
@@ -757,6 +760,7 @@ events:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.rzf.be"
       - "https://folkbalbende.be/event/4891"
+      - "https://www.facebook.com/events/1645514593939674"
     start_date: 2027-04-24
     end_date: 2027-04-24
     country: Belgium
@@ -765,6 +769,11 @@ events:
       - balfolk
     workshop: false
     social: true
+    bands:
+      - Mamoutte
+      - Hilde Van Belle
+      - Saraï
+      - Ultra Tagada
     organisation: "Rif Zans L'Fiesse"
   - name: Le Bal des Possibles
     details: Ball
@@ -805,14 +814,17 @@ events:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.rzf.be"
       - "https://folkbalbende.be/event/4896"
-    start_date: 2027-06-11
-    end_date: 2027-06-11
+    start: "2027-06-11T19:30:00+02:00"
+    end: "2027-06-11T20:00:00+02:00"
     country: Belgium
     city: Liège
     styles:
       - balfolk
     workshop: true
     social: true
+    bands:
+      - Les Kickeuses
+      - Pantonim
     organisation: "Rif Zans L'Fiesse"
   - name: Folkbal
     details: Ball
@@ -838,6 +850,7 @@ events:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.rzf.be"
       - "https://folkbalbende.be/event/4899"
+      - "https://www.facebook.com/events/1003442375619770"
     start: "2027-09-25T19:30:00+02:00"
     end: "2027-09-25T20:00:00+02:00"
     country: Belgium
@@ -846,6 +859,9 @@ events:
       - balfolk
     workshop: true
     social: true
+    bands:
+      - Mara Menzel
+      - Kouran Der
     organisation: "Rif Zans L'Fiesse"
   - name: Folkbal
     details: Ball
@@ -885,6 +901,7 @@ events:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.rzf.be"
       - "https://folkbalbende.be/event/4902"
+      - "https://www.facebook.com/events/2317650452300635"
     start: "2027-11-20T19:30:00+01:00"
     end: "2027-11-20T20:00:00+01:00"
     country: Belgium
@@ -893,6 +910,9 @@ events:
       - balfolk
     workshop: true
     social: true
+    bands:
+      - Duo Campin-Bonnin
+      - Poolidor
     organisation: "Rif Zans L'Fiesse"
   - name: Bal de la Cabane du Bout du Monde
     details: Ball
@@ -8554,7 +8574,7 @@ events:
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5269"
+      - "https://folkbalbende.be/event/5270"
     start_date: 2026-12-31
     end_date: 2026-12-31
     country: Belgium
