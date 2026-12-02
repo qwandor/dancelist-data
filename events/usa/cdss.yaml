@@ -48810,11 +48810,12 @@ events:
     social: true
     price: $20
     organisation: Rivanna Contra Dance
-  - name: "Queen City Contras - December Dance in Shelburne, VT"
+  - name: Queen City Contra
     details: "Queen City Contras will hold its next regular dance on Friday, December 18, 2026 at Shelburne Town Hall. Doors open at 6:30, beginner lesson at 6:45, dancing from 7 to 10. Our band will be  Easily Distracted (Mary Frasier and Peter Siegel), with Dugan Murphy calling. All are welcome; all dances are taught; no partner or experience necessary. Admission: adults over 18, $12; age 12-18/low-income, $5; under 12 free. Cash or check. Please bring a pair of clean, soft-soled shoes to dance in and a water bottle to keep you hydrated. Masks optional but welcome."
     links:
+      - "https://queencitycontras.com/schedule/"
       - "https://cdss.org/event/queen-city-contras-december-dance-in-shelburne-vt/"
-    start: "2026-12-18T19:00:00-05:00"
+    start: "2026-12-18T18:45:00-05:00"
     end: "2026-12-18T22:00:00-05:00"
     country: USA
     state: VT
@@ -48823,6 +48824,8 @@ events:
       - contra
     workshop: true
     social: true
+    bands:
+      - Easily Distracted
     callers:
       - Dugan Murphy
     price: $5-$12
@@ -48970,21 +48973,27 @@ events:
       - contra
     workshop: false
     social: true
+    price: $5-$15
     organisation: Syracuse Country Dancers
   - name: Lancaster Monthly Contra Dance
     details: "Join us on the third Saturday of each month for a community contra dance! Fall, winter and spring at the church; summer in the park pavilion."
     links:
       - "https://lancastercontra.org/"
       - "https://cdss.org/event/lancaster-pa-monthly-contra-dance/2026-12-19/"
-    start: "2026-12-19T19:00:00-05:00"
+    start: "2026-12-19T18:30:00-05:00"
     end: "2026-12-19T22:00:00-05:00"
     country: USA
     state: PA
     city: Lancaster
     styles:
       - contra
-    workshop: false
+    workshop: true
     social: true
+    bands:
+      - Unbowed
+    callers:
+      - Penelope Weinberger
+    price: $12-$20
     organisation: Lancaster Contra Dance
   - name: Tucson Contra Dance
     details: "Join us for our first and third Saturday contra dance! Doors open at 6:00 pm. Intro lesson at 6:30 pm. Dance from 7:00 pm to 10:00 pm. Check our website for more details."
@@ -49023,10 +49032,11 @@ events:
     links:
       - "https://www.contradancenc.org/"
       - "https://cdss.org/event/3rd-saturdays-contra-dance-grass-valley-ca-3-2/2026-12-19/"
-    start: "2026-12-19T19:00:00-08:00"
+    start: "2026-12-19T18:40:00-08:00"
     end: "2026-12-19T22:00:00-08:00"
     country: USA
-    city: ""
+    state: CA
+    city: Grass Valley
     styles:
       - contra
     workshop: true
