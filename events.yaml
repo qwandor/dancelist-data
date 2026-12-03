@@ -332338,6 +332338,24 @@ events:
     price: $25
     organisation: Syracuse Country Dancers
     source: events/usa/cdss.yaml
+  - name: Grand Bal
+    links:
+      - "https://londonbalfolk.org.uk/"
+      - "https://fienta.com/grand-bal-with-naragonia-2"
+      - "https://www.facebook.com/events/27984156617932346/"
+    start: "2026-12-05T19:20:00+00:00"
+    end: "2026-12-05T23:30:00+00:00"
+    country: UK
+    city: London
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    bands:
+      - Naragonia
+    price: £13-£18
+    organisation: London Balfolk
+    source: events/uk/london_balfolk.yaml
   - name: Bal Experience
     details: Ball
     links:
@@ -332376,24 +332394,6 @@ events:
     price: £10-£12
     organisation: Contrafusion
     source: events/uk/contrafusion.yaml
-  - name: Grand Bal
-    links:
-      - "https://londonbalfolk.org.uk/"
-      - "https://fienta.com/grand-bal-with-naragonia-2"
-      - "https://www.facebook.com/events/27984156617932346/"
-    start: "2026-12-05T19:30:00+00:00"
-    end: "2026-12-05T22:30:00+00:00"
-    country: UK
-    city: London
-    styles:
-      - balfolk
-    workshop: true
-    social: true
-    bands:
-      - Naragonia
-    price: £13-£18
-    organisation: London Balfolk
-    source: events/uk/london_balfolk.yaml
   - name: Scissortail English Country Dance
     details: "Scissortail English Country Dance in Oklahoma City, first Saturday of the month. Check our Facebook or our website for more details!"
     links:
