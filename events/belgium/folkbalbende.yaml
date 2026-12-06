@@ -249,7 +249,6 @@ events:
     workshop: true
     social: true
     bands:
-      - Rémi Geffroy
       - Duo Montanaro - Cavez
     organisation: Boombal
   - name: Groot Boombal Gent
@@ -649,24 +648,6 @@ events:
     bands:
       - Duo Also
     organisation: ~
-  - name: Carnaval Folk
-    details: Ball
-    links:
-      - "https://www.canardfolk.be/agenda/"
-      - "https://www.rzf.be"
-      - "https://folkbalbende.be/event/4885"
-      - "https://www.facebook.com/events/1475809477838743"
-    start_date: 2027-02-28
-    end_date: 2027-02-28
-    country: Belgium
-    city: Liège
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - La Rawette
-    organisation: "Rif Zans L'Fiesse"
   - name: Le Bal des Possibles
     details: Ball
     links:
@@ -8573,11 +8554,26 @@ events:
     social: false
     price: €15-€45
     organisation: Frisse Folk Vzw/asbl
+  - name: Folkbal
+    details: Ball
+    links:
+      - "https://folkbalbende.be/event/5274"
+    start: "2027-10-17T18:00:00+02:00"
+    end: "2027-10-17T21:15:00+02:00"
+    country: Belgium
+    city: Bruges
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    bands:
+      - Kabál
+    organisation: ~
   - name: 34e Réveillon Rêve Folk (thème Fées et Mages)
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5273"
+      - "https://folkbalbende.be/event/5275"
     start_date: 2026-12-31
     end_date: 2026-12-31
     country: Belgium
