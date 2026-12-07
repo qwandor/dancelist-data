@@ -336771,6 +336771,24 @@ events:
     price: €7-€12
     organisation: ~
     source: events/belgium/folkbalbende.yaml
+  - name: Christmas Celebration
+    details: Ball
+    links:
+      - "https://www.balspecial.org"
+      - "https://folkbalbende.be/event/5276"
+    start: "2026-12-20T18:30:00+01:00"
+    end: "2026-12-20T20:00:00+01:00"
+    country: Belgium
+    city: Liège
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Amanite
+    price: €6-€14
+    organisation: Bal Spécial
+    source: events/belgium/folkbalbende.yaml
   - name: LITMA Contradance
     details: "LITMA Contradances are usually held on the 3rd Sunday of the month from 2:00-5:00PM from September through June at the Brush Barn, 211 E Main St, Smithtown, Long Island. \nBasic instruction at 1:45 PM \n$15 General admission\n$10 LITMA Members\nStudents Half Price\nChildren under 16 FREE with paid Adult"
     links:
@@ -337216,6 +337234,27 @@ events:
     price: $10-$20
     organisation: Graham Christian
     source: events/usa/cdss.yaml
+  - name: Princeton Country Dancers’ Contra Dance
+    details: "Weekly contra dance on Wednesday nights, 8:00-10:30."
+    links:
+      - "https://www.princetoncountrydancers.org/"
+      - "https://cdss.org/event/princeton-country-dancers-contra-dance/2026-12-23/"
+    start: "2026-12-23T19:30:00-05:00"
+    end: "2026-12-23T22:30:00-05:00"
+    country: USA
+    state: NJ
+    city: Princeton
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Contragenarians
+    callers:
+      - Michael Karcher
+    price: $15
+    organisation: CDSS
+    source: events/usa/cdss.yaml
   - name: Richmond English Country Dance
     details: "Please join us for our weekly English Country Dancing Wednesday night social at 7:30 p.m. All dances are taught, walked through, and called. No experience or partner are required, just a pair of comfortable shoes. New dancers are asked to please come at at least 10 minutes before the start of the session. The first night is free; after that $2 per evening."
     links:
@@ -337254,6 +337293,25 @@ events:
     price: $6-$25
     organisation: Bay Area Country Dance Society
     source: events/usa/cdss.yaml
+  - name: Old Farmers Ball Contra Dance
+    details: "A weekly dance for all, beginners and experienced dancers welcome. Lessons every evening."
+    links:
+      - "https://oldfarmersball.com/events/old-farmers-ball-no-dance-3/"
+      - "https://oldfarmersball.com/thursday-dance/"
+      - "https://cdss.org/event/old-farmers-ball-contra-dance/2026-12-24/"
+    start: "2026-12-24T19:30:00-05:00"
+    end: "2026-12-24T23:00:00-05:00"
+    country: USA
+    state: NC
+    city: Swannanoa
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $10-$12
+    organisation: CDSS
+    cancelled: true
+    source: events/usa/cdss.yaml
   - name: Berea Christmas Country Dance School
     details: "Week-long camp with traditional music, song, dance, and crafts."
     links:
@@ -337276,6 +337334,24 @@ events:
       - Brad Foster
       - Darlene Underwood
     organisation: Berea CCDS
+    source: events/usa/cdss.yaml
+  - name: Friday Night English Dance
+    details: "For details about venue, callers, or musicians, please go to our website, or email ecd-chair@portlandcountrydance.org \nSliding scale: $7 – $20."
+    links:
+      - "https://portlandcountrydance.org/calendar/?mc_id=6511"
+      - "https://cdss.org/event/pcdc-friday-night-english-dance-2/2026-12-25/"
+    start: "2026-12-25T19:30:00-08:00"
+    end: "2026-12-25T22:30:00-08:00"
+    country: USA
+    state: OR
+    city: Portland
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $7-$20
+    organisation: Portland Country Dance Community
+    cancelled: true
     source: events/usa/cdss.yaml
   - name: Kerstboombal
     details: Ball
@@ -337462,6 +337538,19 @@ events:
       - Valentin Barray
     organisation: Balixir
     source: events/france/saint-antonin-noble-val.yaml
+  - name: Tanzen zwischen den Jahren
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2026-12-29T19:30:00+01:00"
+    end: "2026-12-30T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -337525,7 +337614,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5275"
+      - "https://folkbalbende.be/event/5277"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -339765,10 +339854,11 @@ events:
     organisation: TryContra
     source: events/usa/trycontra.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Bearded Dragons with calling from Louise Siddons.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash."
+    details: "Join us for our contra dance with Bearded Dragons with calling from Louise Siddons.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-01/\nhttps://www.facebook.com/events/4040938946048240/"
     links:
       - "https://revelcontra.uk/events/2027-01/"
       - "https://www.plug.events/event/revel-contra-dance"
+      - "https://www.facebook.com/events/4040938946048240/"
     start: "2027-01-23T18:00:00+00:00"
     end: "2027-01-23T22:00:00+00:00"
     country: UK
@@ -344801,7 +344891,7 @@ events:
     organisation: KA-BalFolk
     source: events/germany/kalender.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Contrary Faeries with calling from Rachel Shapiro Wallace.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash."
+    details: "Join us for our contra dance with Contrary Faeries with calling from Rachel Shapiro Wallace.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-04/"
     links:
       - "https://revelcontra.uk/events/2027-04/"
     start: "2027-04-03T18:00:00+01:00"
@@ -347052,7 +347142,7 @@ events:
     organisation: Folk en fête
     source: events/belgium/folkbalbende.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash."
+    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-06/"
     links:
       - "https://revelcontra.uk/events/2027-06/"
     start: "2027-06-05T18:00:00+01:00"
@@ -347796,7 +347886,7 @@ events:
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Drinks on the House with calling from Sam Tetley Smith.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash."
+    details: "Join us for our contra dance with Drinks on the House with calling from Sam Tetley Smith.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-09/"
     links:
       - "https://revelcontra.uk/events/2027-09/"
     start: "2027-09-04T18:00:00+01:00"
@@ -348641,7 +348731,7 @@ events:
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash."
+    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-11/"
     links:
       - "https://revelcontra.uk/events/2027-11/"
     start: "2027-11-20T18:00:00+00:00"
