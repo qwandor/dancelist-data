@@ -336023,6 +336023,8 @@ events:
       - balfolk
     workshop: false
     social: true
+    bands:
+      - Glaneurs de Sons
     price: donation
     organisation: ~
     source: events/belgium/folkbalbende.yaml
@@ -336398,6 +336400,23 @@ events:
     price: £21-£27
     organisation: London Ceilidh Club
     source: events/uk/ceilidh_club.yaml
+  - name: English Country Dance at The Black Twig
+    details: "Join Piedmont Historical Dancers at The Black Twig in Sperryville for a festive winter evening of English Country Dancing—the lively, social style of dance loved by both George Washington and Jane Austen! \nAfter last year’s truly magical evening, we are thrilled to return to The Black Twig at Christmastime. With its historic character, warm lighting, and festive greenery, the space is utterly charming—the ideal backdrop for an evening of period music and holiday cheer. Whether you are a seasoned historical dancer or stepping onto the floor for the very first time, every dance is taught step-by-step with expert instruction and accompanied by live music. Arrive early at 5:00 PM to soak in the holiday ambiance, enjoy dinner and drinks, and mingle with fellow dancers before the music begins. \nEvent Details \n\nSchedule: Dining & mingling begin at 5:00 PM; Dancing runs from 6:00 PM – 9:00 PM\n\nSkill Level: Beginner-friendly! No dance experience or partner necessary—everyone dances with everyone. \n\n\nAttire: Festive holiday attire or historical costume is warmly welcomed, though completely optional. Comfortable, flat-soled shoes are recommended for dancing. \n\n\nSuggested Donation: $20 per adult | $5 per minor. All donations directly support future Piedmont Historical Dancers community events. Donate online in advance or contribute at the door. \n\n\nThis event is made possible by a generous grant from the Culpeper Minute Men."
+    links:
+      - "https://www.piedmonthistoricaldancers.com/event-details/english-country-dance-at-the-black-twig-1"
+      - "https://cdss.org/event/english-country-dance-at-the-black-twig/"
+    start: "2026-12-19T17:00:00-05:00"
+    end: "2026-12-19T21:00:00-05:00"
+    country: USA
+    state: VA
+    city: Sperryville
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $5-$20
+    organisation: Piedmont Historical Dancers
+    source: events/usa/cdss.yaml
   - name: Dudley Laufman Memorial Christmas Dance
     details: "For nearly 40 years, Dudley Laufman led every December Concord Contra Dance, better know as the Dudley Christmas Dance.  \nWe are determined to continue that tradition, in honor and celebration of the man who preserved and protected beloved pieces of American history and culture.  \nThis year’s dance will be a memorial shindig, filled with dance and song and snacks and memories.  \nIf you have been personally impacted by Dudley and would like to be involved in playing music, calling, morris dancing or otherwise, or wish to volunteer for this dance, please contact Liberty Mildner at concordnhcontra@gmail.com or 603-817-1248. \nLocation TBD"
     links:
@@ -337705,6 +337724,78 @@ events:
     social: true
     organisation: TanzhausFolk
     source: events/germany/tanzhaus.yaml
+  - name: North Jersey English Country Dancers
+    details: "Our dances are on the second and fourth Sunday of every month, always with live music and friendly dancers. No partner needed – come alone or with a friend! Introduction for newcomers at 1:50 pm. In the summer, we enjoy ice cream during the break. \nOur Fabulous Callers:\nAlex Deis-Lauby\nDorothy Cummings\nDaniel Popowich\nHelen White\nJudi Rivkin\nMargaret Bary\nOrly Krasner\nPaul Ross \nOur Tiny Orchestra:\nDiane Fedora – bassoon\nDominik Landowne – violin, viola\nDonn Williams – mandolin\nNorma Castle – flute, percussion\nRobin Russell – piano \nSometimes with:\nDanny Elias – clarinet\nLisa Terry – viola da gamba\nMarnen Laibow-Koser -​ various"
+    links:
+      - "https://www.northjerseyenglishcountrydancers.org/"
+      - "https://cdss.org/event/north-jersey-english-country-dancers-2nd-and-4th-sundays/2026-12-27/"
+    start: "2026-12-27T13:50:00-05:00"
+    end: "2026-12-27T17:00:00-05:00"
+    country: USA
+    state: NJ
+    city: Ridgewood
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    callers:
+      - Judi Rivkin
+    price: $20
+    organisation: North Jersey English Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Louisville English Country Dance
+    details: Louisville English Country Dance meets on the 2nd and last Sundays of most months. Please check our website for details.
+    links:
+      - "https://www.louisvilleecd.org/"
+      - "https://cdss.org/event/louisville-english-country-dance/2026-12-27/"
+    start: "2026-12-27T15:00:00-05:00"
+    end: "2026-12-27T17:00:00-05:00"
+    country: USA
+    state: KY
+    city: Louisville
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $5
+    organisation: Louisville English Country Dancers
+    source: events/usa/cdss.yaml
+  - name: English Country Dance
+    details: "All are welcome to join us for another very fine afternoon of English Country Dance using mostly positional language. Spread the word and bring all your friends, family, and neighbors! 3:30 pm, Skills Session. Dance: 4:00 pm-6:00."
+    links:
+      - "https://oldfarmersball.com/events/english-country-dance-leaders-tba-music-cathy-arps-violin-linda-block-recorders-percussion-tba-piano/"
+      - "https://cdss.org/event/asheville-sunday-afternoon-english-country-dance/2026-12-27/"
+    start: "2026-12-27T15:30:00-05:00"
+    end: "2026-12-27T18:15:00-05:00"
+    country: USA
+    state: NC
+    city: Asheville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: $10-$12
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: 4th Sunday Albuquerque Contra Dance
+    details: "Everyone is welcome at contra dancing, no partner required. For more details about contra or FolkMADS organization, see our website at folkmads.org \nAll dances are Pay What You Want – suggested $10/person, $10-20/family."
+    links:
+      - "https://folkmads.org/events/"
+      - "https://cdss.org/event/4th-sunday-monthly-albuquerque-nm-contra-dance-6/2026-12-27/"
+    start: "2026-12-27T14:00:00-07:00"
+    end: "2026-12-27T17:00:00-07:00"
+    country: USA
+    state: NM
+    city: Albuquerque
+    styles:
+      - contra
+    workshop: false
+    social: true
+    bands:
+      - The Adobe Brothers
+    price: $10
+    organisation: New Mexico Folk Music &amp%3B Dance Society
+    source: events/usa/cdss.yaml
   - name: Scottish Country Dance
     details: Social dance of Scotland. Does not require a partner
     links:
@@ -337737,6 +337828,41 @@ events:
     price: €80-€120
     organisation: Folk Marathon
     source: events/germany/tubingen.yaml
+  - name: Hayward Contra
+    details: "Hayward Contra presents contra dancing on 2nd & 4th Sunday afternoons, 4pm-7pm in Hayward (SF Bay Area).  Check the website for details, including how to find carpools or arrange for a pickup from BART (advanced registration)."
+    links:
+      - "https://sfbaycontra.org/"
+      - "https://cdss.org/event/hayward-ca-contra/2026-12-27/"
+    start: "2026-12-27T16:00:00-08:00"
+    end: "2026-12-27T19:00:00-08:00"
+    country: USA
+    state: CA
+    city: Hayward
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $15-$20
+    organisation: Hayward Contra
+    cancelled: true
+    source: events/usa/cdss.yaml
+  - name: English Country Dance at Tapestry Folkdance Center
+    details: "Every Sunday \nSmall Studio\n7:00 – 9:00 pm \n\n\n\n\n\n\n\n2nd Sunday of the Month\nLive Music with Anytime English Players | 6:30 – 9:00 pm \n​Cost:\n​Recorded Music:  $12 General Admission | $9 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\nLive Music: $15 General Admission | $12 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\n\n​“Pay What You Choose” first seven days of every month (1st through the 7th) – Newcomers especially encouraged to attend! \n\n\n\n\n\n\n\nEnglish country dancing is an accessible social dance form with a history going back several centuries. This is the dancing of Queen Elizabeth I, of Jane Austen, and a living tradition that inspires musical compositions and choreographies today. The music can be stately or spritely, traditional or modern, recorded or live. It is danced with simple walking or skipping steps in time to the music. All dances are taught and are usually done in “long-ways sets” with partners facing in lines down the hall. After a walk-through, the easy-to-learn figures are called throughout the dance as you interact with other couples in your set and then move on to the next and repeat.\n​\nYou can come by yourself and be assured of dancing throughout the evening, since our tradition is to welcome and teach beginners and change partners for each dance. Anyone can invite anyone else to dance, regardless of gender or experience.  English country dance will satisfy your wish for pleasurable exercise, a warm social community, mental stimulation, or even transcendent aesthetic experiences. We invite you to join us!"
+    links:
+      - "https://www.tapestryfolkdance.org/english-country-dance"
+      - "https://cdss.org/event/english-country-dance-at-tapestry-folkdance-center-3/2026-12-27/"
+    start: "2026-12-27T18:30:00-06:00"
+    end: "2026-12-27T21:00:00-06:00"
+    country: USA
+    state: MN
+    city: Minneapolis
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $4-$15
+    organisation: Tapestry Folkdance Center
+    source: events/usa/cdss.yaml
   - name: Ball dels innocents Qrambla
     details: "🎶 Ball dels innocents! Una tarda de folk amb Hartwin! 🪗\n\nDes de Flandes arriba Hartwin, acordionista i compositor amb un estil molt personal que combina la senzillesa i la bellesa de la música folk.\n\nAmb el seu acordió diatònic, Hartwin crea moments sonors plens d'emoció, sensibilitat i atmosfera. La seva música ens convida a viatjar, deixar-nos portar i connectar amb les emocions a través de cada melodia.\n\nUna jornada per descobrir la seva música de ben a prop, aprendre i, sobretot, compartir la passió pel folk!\n\n🪗 TALLER D'ACORDIÓ\n\n\nDe 15:00 a 17:45 h\nUna oportunitat per aprendre de la mà de Hartwin, descobrir el seu univers musical i aprofundir en les possibilitats de l'acordió diatònic.\nInscripcions a info@qrambla.com - 25€/persona\n\n💃 CONCERT BALFOLK\n\n\nDe 19:00 a 22:00 h\nPrepareu-vos per gaudir d'una vetllada de música folk i dansa, amb les melodies de Hartwin com a protagonistes. Una invitació a ballar, escoltar i compartir!\n\n📍 Lloc: Centre Cívic Barri Vell - Mercadal, Girona\n\nVeniu a gaudir d'una jornada plena de música, aprenentatge i ball! ❤️\n\nMés info a qrambla.cat"
     links:
@@ -337755,6 +337881,23 @@ events:
     price: donation
     organisation: QRambla
     source: events/spain/spain.yaml
+  - name: Nashville Monday Night English Country Dance Class
+    details: "Sevier Park Community Center. Parking and entrance to the building are at 3021 Lealand Lane. \nNote: Sevier Park Community Center is closed on Government Holidays. If in doubt, call 615-862-8466 (Park Office) to check. \nWe welcome experienced and beginning dancers. This is an excellent opportunity for beginners. \nCost: free. \nNo registration is required. Please sign in at the front desk when you enter."
+    links:
+      - "https://www.nashvillecountrydancers.org/english-country-dances"
+      - "https://cdss.org/event/nashville-monday-night-english-country-dance-class/2026-12-28/"
+    start: "2026-12-28T18:00:00-06:00"
+    end: "2026-12-28T19:30:00-06:00"
+    country: USA
+    state: TN
+    city: Nashville
+    styles:
+      - ecd
+    workshop: true
+    social: false
+    price: free
+    organisation: Nashville Country Dancers
+    source: events/usa/cdss.yaml
   - name: Réveillon des PasSages
     links:
       - "https://agendatrad.org/e_2026-12/reveillon-des-passages.x79bs5px"
@@ -337856,7 +337999,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5285"
+      - "https://folkbalbende.be/event/5286"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -340116,7 +340259,7 @@ events:
     organisation: TryContra
     source: events/usa/trycontra.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Bearded Dragons with calling from Louise Siddons.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-01/\nhttps://www.facebook.com/events/4040938946048240/"
+    details: "Join us for our contra dance with Bearded Dragons with calling from Louise Siddons.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-01/\nhttps://www.facebook.com/events/4040938946048240/"
     links:
       - "https://revelcontra.uk/events/2027-01/"
       - "https://www.plug.events/event/revel-contra-dance"
@@ -340133,7 +340276,7 @@ events:
       - Bearded Dragons
     callers:
       - Louise Siddons
-    price: £10-£25
+    price: £10-£26
     organisation: Revel Contra
     source: events/uk/revel.yaml
   - name: "P'tit bal du Harby"
@@ -341281,6 +341424,20 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Hordaringen dansekveld
+    details: "Hordaringen dansar kvar torsdag i Halli kl 19.15-21.45. Vi er eit danselag som dansar det meste som går under fellesnavnet norsk folkedans (gammaldans, tur- og rekkjedans, bygdedans og songdans). \nVi held ein høg sosial profil, og legg lista i samsvar med nivået til dei som dansar til ei kvar tid. \nKanskje ser vi deg snart, med eller utan erfaring, men med lyst til å kjenne dansegleda. Kom gjerne åleine. \nSjå heile terminlista her."
+    links:
+      - "https://www.bls.no/hending/hordaringen-dansekveld/2027-02-04/"
+    start: "2027-02-04T19:15:00+01:00"
+    end: "2027-02-04T21:45:00+01:00"
+    country: Norway
+    city: Oslo
+    styles:
+      - scandi
+    workshop: false
+    social: true
+    organisation: Hordaringen  i  Oslo
+    source: events/norway/bls.yaml
   - name: Socialles 401 - bourrée planière
     details: "De bourrée planière is een groepsdans uit de Gascogne die in twee rijen tegenover elkaar gedanst wordt waarbij je continu doorschuift en een andere partner tegenover je hebt. Op Boombalfestival en andere grotere festivals komt-'ie wel eens langs, maar meestal wordt er daarbij erg slordig gedanst. Hopelijk merken we vanavond dat de dans een stuk fijner wordt als je je aan een paar regels houdt. Als bonus zijn er een paar rekenkundige aspecten voor de nerds. Al er tijd over is, spelen we nog even door met de bourrée! De docent deze week is Gerben Vos."
     links:
@@ -341538,6 +341695,21 @@ events:
       - Duo Clercx
     organisation: ~
     source: events/belgium/folkbalbende.yaml
+  - name: Søndagsdans vår
+    details: "Søndagsdansen er samarbeid mellom BLS og Kom og Dans (KOD)\nBLS arrangerer dansekveld med gammaldans, turdans, bygdedans, og ofte songdans i Storsalen, og KOD arrangerer swing i Halli. Nokre gangar er det også dans i Blåsalen, \nFelles billlett:\nBillettpris: Kr 200 for heile kvelden, kr 150 utan kurs, og kr 100 for studentar uansett når dei kjem.\nKaffi og vaffel er inkludert. \nAlle kan møte, og du treng ikkje dansepartnar. \nVelkommen!"
+    links:
+      - "https://www.bls.no/hending/sondagsdans-var-2027/2027-02-07/"
+    start: "2027-02-07T18:00:00+01:00"
+    end: "2027-02-07T22:00:00+01:00"
+    country: Norway
+    city: Oslo
+    styles:
+      - scandi
+    workshop: true
+    social: true
+    price: 100-200 NOK
+    organisation: BLS
+    source: events/norway/bls.yaml
   - name: Bal-boeuf Folk
     details: Ball
     links:
@@ -345248,7 +345420,7 @@ events:
     organisation: KA-BalFolk
     source: events/germany/kalender.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Contrary Faeries with calling from Rachel Shapiro Wallace.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-04/"
+    details: "Join us for our contra dance with Contrary Faeries with calling from Rachel Shapiro Wallace.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-04/"
     links:
       - "https://revelcontra.uk/events/2027-04/"
     start: "2027-04-03T18:00:00+01:00"
@@ -345261,7 +345433,7 @@ events:
     social: true
     bands:
       - Contrary Faeries
-    price: £10-£25
+    price: £10-£26
     organisation: Revel Contra
     source: events/uk/revel.yaml
   - name: Reis over de Dansvloer
@@ -347607,7 +347779,7 @@ events:
     organisation: Folk en fête
     source: events/belgium/folkbalbende.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-06/"
+    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-06/"
     links:
       - "https://revelcontra.uk/events/2027-06/"
     start: "2027-06-05T18:00:00+01:00"
@@ -347618,7 +347790,7 @@ events:
       - contra
     workshop: true
     social: true
-    price: £10-£25
+    price: £10-£26
     organisation: Revel Contra
     source: events/uk/revel.yaml
   - name: Cabal
@@ -348379,7 +348551,7 @@ events:
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Drinks on the House with calling from Sam Tetley Smith.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-09/"
+    details: "Join us for our contra dance with Drinks on the House with calling from Sam Tetley Smith.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-09/"
     links:
       - "https://revelcontra.uk/events/2027-09/"
     start: "2027-09-04T18:00:00+01:00"
@@ -348392,7 +348564,7 @@ events:
     social: true
     callers:
       - Sam Tetley Smith
-    price: £10-£25
+    price: £10-£26
     organisation: Revel Contra
     source: events/uk/revel.yaml
   - name: Balfolk Voorne Weekend
@@ -349242,7 +349414,7 @@ events:
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £25 for supporters, £15 regular, and £10 community rate (for those who can't afford full price). You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-11/"
+    details: "Join us for our contra dance (band and caller TBC).\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-11/"
     links:
       - "https://revelcontra.uk/events/2027-11/"
     start: "2027-11-20T18:00:00+00:00"
@@ -349253,7 +349425,7 @@ events:
       - contra
     workshop: true
     social: true
-    price: £10-£25
+    price: £10-£26
     organisation: Revel Contra
     source: events/uk/revel.yaml
   - name: Folkbal
