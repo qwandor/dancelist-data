@@ -28548,7 +28548,7 @@ events:
     workshop: false
     social: true
     bands:
-      - "L'air De Rien"
+      - "L'air de Rien"
     organisation: ~
     source: events/belgium/folkbalbende.yaml
   - name: IVFDF 2023
@@ -336024,7 +336024,7 @@ events:
     workshop: false
     social: true
     bands:
-      - Glaneurs de Sons
+      - "L'air de Rien"
     price: donation
     organisation: ~
     source: events/belgium/folkbalbende.yaml
@@ -337881,6 +337881,45 @@ events:
     price: donation
     organisation: QRambla
     source: events/spain/spain.yaml
+  - name: Gainesville English Country Dance
+    details: "This is an open dance group. No experience, special dress or partner needed. Every Monday we dance the dances from Jane Austen period to those being written today. \nWe dance at the United Church of Gainesville, 1624 NW 5th Avenue, Gainesville, FL. \nLesson at 6:00 pm. Dance from 6:30 – 8:30. \nLive music by Hoggetowne Fancy. \nCost is $5 for the room and a similar amount for the band. \nWe have a very welcoming and helpful group."
+    links:
+      - "https://cdss.org/event/english-country-dance-on-mondays-in-gainesville/2026-12-28/"
+    start: "2026-12-28T18:00:00-05:00"
+    end: "2026-12-28T20:30:00-05:00"
+    country: USA
+    state: FL
+    city: Gainesville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    bands:
+      - Hoggetowne Fancy
+    price: $10
+    organisation: Gainesville English Country Dance
+    source: events/usa/cdss.yaml
+  - name: Knoxville Monday Night Contra
+    details: "Contra dancing to live music every Monday evening in Knoxville, TN. The dance begins at 7:30 with a lesson for new folks starting at 7:00. Everyone welcome."
+    links:
+      - "https://www.knoxvillecontra.org/schedule"
+      - "https://cdss.org/event/knoxville-monday-night-contra/2026-12-28/"
+    start: "2026-12-28T19:00:00-05:00"
+    end: "2026-12-28T22:30:00-05:00"
+    country: USA
+    state: TN
+    city: Knoxville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Spring Lizards
+    callers:
+      - Donna Calhoun
+    price: $5-$10
+    organisation: Knoxville Contra Dance
+    source: events/usa/cdss.yaml
   - name: Nashville Monday Night English Country Dance Class
     details: "Sevier Park Community Center. Parking and entrance to the building are at 3021 Lealand Lane. \nNote: Sevier Park Community Center is closed on Government Holidays. If in doubt, call 615-862-8466 (Park Office) to check. \nWe welcome experienced and beginning dancers. This is an excellent opportunity for beginners. \nCost: free. \nNo registration is required. Please sign in at the front desk when you enter."
     links:
@@ -337897,6 +337936,40 @@ events:
     social: false
     price: free
     organisation: Nashville Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Chicago Contra Dance
+    details: "The Chicago Barn Dance Company sponsors and supports contra dance, traditional square dance, and old-time music in the Chicago area. Our dances are held every Monday night, except holidays, in the beautiful fourth-floor Erin Ballroom at Chicago’s Irish American Heritage Center. The dance venue is near the Montrose Blue Line stop, or you can park in the large FREE parking lot on site. \nAdmission is $7-$10 for adults, $5 for seniors and students. Come at 6:30pm if you would like a beginner/refresher lesson."
+    links:
+      - "https://www.chicagobarndance.org/calendar/"
+      - "https://cdss.org/event/chicago-contra-dance/2026-12-28/"
+    start: "2026-12-28T18:30:00-06:00"
+    end: "2026-12-28T21:40:00-06:00"
+    country: USA
+    state: IL
+    city: Chicago
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$10
+    organisation: Chicago Barn Dance Company
+    source: events/usa/cdss.yaml
+  - name: Austin English Country Dance
+    details: "Join us for our weekly Monday English country dance. All levels welcome on regular Mondays, but first-time dancers should arrive at 7:15pm for an intro session. We dance more challenging dances in the second half of the evening. Check our calendar for special events (live music!) or facility closures. Please sign in upon arrival; entry is $5 (cash, exact change appreciated)."
+    links:
+      - "https://taada.us/wp/events/"
+      - "https://cdss.org/event/austin-english-country-dance/2026-12-28/"
+    start: "2026-12-28T19:15:00-06:00"
+    end: "2026-12-28T21:30:00-06:00"
+    country: USA
+    state: TX
+    city: Austin
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: $5
+    organisation: CDSS
     source: events/usa/cdss.yaml
   - name: Réveillon des PasSages
     links:
@@ -337999,7 +338072,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5286"
+      - "https://folkbalbende.be/event/5287"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -341726,6 +341799,20 @@ events:
     price: €3
     organisation: Les Boeufs Folk Bruxellois
     source: events/belgium/folkbalbende.yaml
+  - name: Torader (Symradern)
+    details: "Kurs og øving for tre grupper kl 17.00 – 19.00 i Halli, Hulda og Stigelin. \nØving Symradern kl 19.15 – 21.15 i Halli."
+    links:
+      - "https://www.bls.no/hending/torader-symradern-10/2027-02-08/"
+    start: "2027-02-08T17:00:00+01:00"
+    end: "2027-02-08T21:15:00+01:00"
+    country: Norway
+    city: Oslo
+    styles:
+      - scandi
+    workshop: true
+    social: true
+    organisation: BLS
+    source: events/norway/bls.yaml
   - name: Beginner class at Univ Heights Center
     details: "<p><span>The focus is on beginners; advanced dancers are welcome as well.  Singles and couples are welcome.  We change partners frequently, and anybody can do either role.  We cover basic turning skills and variants of Waltz, Pivot, Schottis, Hambo, Rørospols, and other lovely couple turning dances, as well as fun mixers. </span></p><p><span> Bring clean shoes to change into, with smooth soles and low flat heels for easy turning.  If you don't have dance shoes, we have dance socks to help you turn easily.  Show up any time; no need to pre-register.  </span></p><p></p><p></p><span>To get the code to enter the door, text Lisa at 206-258-2580 </span>"
     links:
@@ -347809,6 +347896,7 @@ events:
     bands:
       - Cam&Léo
       - Trio MD&A
+    price: €20-€25
     organisation: CaBal
     source: events/belgium/folkbalbende.yaml
   - name: Tanztag am Bodensee
@@ -348597,6 +348685,7 @@ events:
     bands:
       - Accordzéâm
       - Geronimo
+    price: €20-€25
     organisation: CaBal
     source: events/belgium/folkbalbende.yaml
   - name: London Barndance
@@ -348995,7 +349084,7 @@ events:
       - Drøn
       - Duo Clercx
       - Novar
-    price: €22
+    price: €35-€40
     organisation: CaBal
     source: events/belgium/folkbalbende.yaml
   - name: London Barndance
@@ -349494,6 +349583,7 @@ events:
     bands:
       - Fahrenheit
       - Hot Griselda
+    price: €20-€25
     organisation: CaBal
     source: events/belgium/folkbalbende.yaml
   - name: Friday Folk Saturday Special
