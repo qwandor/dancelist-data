@@ -1,35 +1,5 @@
 # yaml-language-server: $schema=../../events_schema.json
 events:
-  - name: Catsfield Steamers in Robertsbridge
-    links:
-      - "http://catsfieldsteamers.co.uk/index.php/bookings/"
-    start_date: 2026-09-12
-    end_date: 2026-09-12
-    country: UK
-    city: Robertsbridge
-    styles:
-      - e-ceilidh
-    workshop: false
-    social: true
-    bands:
-      - Catsfield Steamers
-    organisation: Webfeet
-  - name: Box of Frogs in Englefield Green
-    links:
-      - "http://www.ashfordfolkdancers.org.uk/contra_dances/"
-    start_date: 2026-09-13
-    end_date: 2026-09-13
-    country: UK
-    city: Englefield Green
-    styles:
-      - contra
-    workshop: false
-    social: true
-    bands:
-      - Box of Frogs
-    callers:
-      - Nicola Scott
-    organisation: Webfeet
   - name: Dodging Pheasants in Cardiff
     links:
       - "https://ruffceilidhs.org/"
@@ -251,66 +221,6 @@ events:
     callers:
       - Barry Goodman
     organisation: Webfeet
-  - name: live music in Bath
-    links:
-      - "http://mister.red/dance/bath.htm#D.AM.20261125"
-    start_date: 2026-11-25
-    end_date: 2026-11-25
-    country: UK
-    city: Bath
-    styles:
-      - ecd
-    workshop: false
-    social: true
-    bands:
-      - live music
-    organisation: Webfeet
-  - name: Banjacs in Sytchampton
-    links:
-      - "http://mister.red/dance/worcester.htm#D.LA.20261125"
-    start_date: 2026-11-25
-    end_date: 2026-11-25
-    country: UK
-    city: Sytchampton
-    styles:
-      - contra
-    workshop: false
-    social: true
-    bands:
-      - Banjacs
-    organisation: Webfeet
-  - name: Bees Knees in Witcombe
-    links:
-      - "http://mister.red/dance/gloucester.htm#D.VK.20261125"
-    start_date: 2026-11-25
-    end_date: 2026-11-25
-    country: UK
-    city: Witcombe
-    styles:
-      - e-ceilidh
-    workshop: false
-    social: true
-    bands:
-      - Bees Knees
-    callers:
-      - Brian Stanton
-    organisation: Webfeet
-  - name: "Contriosaurus in Bristol Contra, Bristol"
-    links:
-      - "http://mister.red/dance/bristol.htm#D.1@.20261127"
-    start_date: 2026-11-27
-    end_date: 2026-11-27
-    country: UK
-    city: "Bristol Contra, Bristol"
-    styles:
-      - contra
-    workshop: false
-    social: true
-    bands:
-      - Contriosaurus
-    callers:
-      - Charlie Brown
-    organisation: Webfeet
   - name: Arish Mel in Kimmeridge
     links:
       - "http://www.earwicker.org/about_arish_mel.htm"
@@ -326,67 +236,6 @@ events:
       - Arish Mel
     callers:
       - Malcolm Churchill
-    organisation: Webfeet
-  - name: Nozzy in Kennington
-    links:
-      - "http://mister.red/dance/oxford.htm#D.FR.20261128"
-    start_date: 2026-11-28
-    end_date: 2026-11-28
-    country: UK
-    city: Kennington
-    styles:
-      - e-ceilidh
-    workshop: false
-    social: true
-    bands:
-      - Nozzy
-    callers:
-      - Charlotte Rich-Griffin
-    organisation: Webfeet
-  - name: Bristol Spelmanslag in Bristol
-    links:
-      - "http://mister.red/dance/bristol.htm#D.AS.20261129"
-    start_date: 2026-11-29
-    end_date: 2026-11-29
-    country: UK
-    city: Bristol
-    styles:
-      - scandi
-    workshop: false
-    social: true
-    bands:
-      - Bristol Spelmanslag
-    organisation: Webfeet
-  - name: Dampiers in Sytchampton
-    links:
-      - "http://mister.red/dance/worcester.htm#D.LB.20261202"
-    start_date: 2026-12-02
-    end_date: 2026-12-02
-    country: UK
-    city: Sytchampton
-    styles:
-      - contra
-    workshop: false
-    social: true
-    bands:
-      - Dampiers
-    organisation: Webfeet
-  - name: Freedom Fields Ceilidh Band in Exeter
-    links:
-      - "http://www.johnculf.co.uk/hfolk/ceilidhs.htm"
-      - "http://devonfolk.org/events-diary/"
-    start_date: 2026-12-04
-    end_date: 2026-12-04
-    country: UK
-    city: Exeter
-    styles:
-      - e-ceilidh
-    workshop: false
-    social: true
-    bands:
-      - Freedom Fields Ceilidh Band
-    callers:
-      - Christian Mayne
     organisation: Webfeet
   - name: Banter in Waterloo
     links:
@@ -418,37 +267,6 @@ events:
     bands:
       - Larkrise Ranters
     organisation: Webfeet
-  - name: Whiffeldy in Hereford
-    links:
-      - "http://mister.red/dance/hereford.htm#D.AT.20261205"
-    start_date: 2026-12-05
-    end_date: 2026-12-05
-    country: UK
-    city: Hereford
-    styles:
-      - e-ceilidh
-    workshop: false
-    social: true
-    bands:
-      - Whiffeldy
-    callers:
-      - Rob Eddon
-    organisation: Webfeet
-  - name: Venn in Horsley
-    links:
-      - "https://balfolkstroud.uk/cps/gigs/venn-5f828f.php"
-      - "http://mister.red/dance/horsley.htm#D.TD.20261205"
-    start_date: 2026-12-05
-    end_date: 2026-12-05
-    country: UK
-    city: Horsley
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - Venn
-    organisation: Webfeet
   - name: Pump Action in Shrewsbury
     links:
       - "https://www.areyoudancing.com/dance-event/819141/"
@@ -462,36 +280,6 @@ events:
     social: true
     bands:
       - Pump Action
-    organisation: Webfeet
-  - name: "Brian, Meg & Mike in Alcester"
-    links:
-      - "http://mister.red/dance/alcester.htm#D.3N.20261206"
-    start_date: 2026-12-06
-    end_date: 2026-12-06
-    country: UK
-    city: Alcester
-    styles:
-      - contra
-    workshop: false
-    social: true
-    bands:
-      - "Brian, Meg & Mike"
-    callers:
-      - Francis Richardson
-    organisation: Webfeet
-  - name: "sessionista in Bath French, Bath"
-    links:
-      - "http://mister.red/dance/bath.htm#D.AK.20261206"
-    start_date: 2026-12-06
-    end_date: 2026-12-06
-    country: UK
-    city: "Bath French, Bath"
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - sessionista
     organisation: Webfeet
   - name: live music in Bath
     links:
@@ -507,26 +295,9 @@ events:
     bands:
       - live music
     organisation: Webfeet
-  - name: GC music by Dave Yeomans & in Frenchay
-    details: "[To Be Confirmed]"
-    links:
-      - "http://mister.red/dance/bristol.htm#D.AC.20261209"
-    start_date: 2026-12-09
-    end_date: 2026-12-09
-    country: UK
-    city: Frenchay
-    styles:
-      - ecd
-    workshop: false
-    social: true
-    bands:
-      - GC music by Dave Yeomans &
-    callers:
-      - Geoff Elwell
-    organisation: Webfeet
   - name: Dampiers in Sytchampton
     links:
-      - "http://mister.red/dance/worcester.htm#D.LC.20261209"
+      - "http://mister.red/dance/worcester.htm#D.LA.20261209"
     start_date: 2026-12-09
     end_date: 2026-12-09
     country: UK
@@ -556,9 +327,22 @@ events:
     callers:
       - Karen and Sue
     organisation: Webfeet
+  - name: English Country Dance Band in Box
+    links:
+      - "http://www.mustrad.org.uk/english.htm"
+    start_date: 2026-12-10
+    end_date: 2026-12-10
+    country: UK
+    city: Box
+    styles:
+      - e-ceilidh
+    workshop: false
+    social: true
+    bands:
+      - English Country Dance Band
+    organisation: Webfeet
   - name: Fleece Ceilidh Band in Bretforton
     links:
-      - "https://www.efdss.org/calendar-events/16144-a85edfa24307bad582dbfb9713d7eb6b"
       - "http://mister.red/dance/evesham.htm#D.MA.20261210"
     start_date: 2026-12-10
     end_date: 2026-12-10
@@ -569,11 +353,9 @@ events:
     workshop: false
     social: true
     bands:
-      - Cotteswolde Country Dance Band
       - Fleece Ceilidh Band
     callers:
       - Tina
-      - Tina Morris
     organisation: Webfeet
   - name: Token Women in Kennington
     links:
@@ -637,9 +419,11 @@ events:
       - Mike Courthold
     organisation: Webfeet
   - name: The Bismarcks in Stroud
+    details: "[Sold Out]"
     links:
       - "http://mister.red/dance/stroud.htm#D.AR.20261212"
-      - "http://mister.red/dance/stroud.htm#D.AV.20261212"
+      - "http://mister.red/dance/stroud.htm#D.AU.20261212"
+      - "https://stroud.dance/ceilidh/cps/gigs/fittygomash-3a6047.php"
       - "https://www.areyoudancing.com/dance-event/791420/"
       - "https://eceilidh.org.uk/cps/gigs/thebismarcks-3016a6.php"
       - "https://stroud.dance/ceilidh/cps/gigs/thebismarcks-595be0.php"
@@ -660,7 +444,7 @@ events:
     organisation: Webfeet
   - name: Falconers in Sytchampton
     links:
-      - "http://mister.red/dance/worcester.htm#D.LD.20261212"
+      - "http://mister.red/dance/worcester.htm#D.LB.20261212"
     start_date: 2026-12-12
     end_date: 2026-12-12
     country: UK
@@ -688,9 +472,23 @@ events:
     callers:
       - Charlie Turner
     organisation: Webfeet
+  - name: Dobunni in Stroud
+    links:
+      - "http://mister.red/dance/stroud.htm#D.AW.20261213"
+    start_date: 2026-12-13
+    end_date: 2026-12-13
+    country: UK
+    city: Stroud
+    styles:
+      - e-ceilidh
+    workshop: false
+    social: true
+    bands:
+      - Dobunni
+    organisation: Webfeet
   - name: Banjacs in Sytchampton
     links:
-      - "http://mister.red/dance/worcester.htm#D.LE.20261216"
+      - "http://mister.red/dance/worcester.htm#D.LC.20261216"
     start_date: 2026-12-16
     end_date: 2026-12-16
     country: UK
@@ -768,7 +566,7 @@ events:
     organisation: Webfeet
   - name: Will Power in Bristol
     links:
-      - "http://mister.red/dance/bristol.htm#D.AW.20261220"
+      - "http://mister.red/dance/bristol.htm#D.AV.20261220"
       - "http://mister.red/dance/bristol.htm#D.AH.20261220"
     start_date: 2026-12-20
     end_date: 2026-12-20
@@ -1029,6 +827,7 @@ events:
     organisation: Webfeet
   - name: Banter in Melksham
     links:
+      - "http://mister.red/dance/melksham.htm#D.AX.20270116"
       - "https://www.banter.band/gigs/"
     start_date: 2027-01-16
     end_date: 2027-01-16
@@ -1040,6 +839,8 @@ events:
     social: true
     bands:
       - Banter
+    callers:
+      - Tim Walker
     organisation: Webfeet
   - name: Will Power in Bristol
     links:
@@ -1113,6 +914,22 @@ events:
     bands:
       - Arish Mel
     organisation: Webfeet
+  - name: Mad Hatters in Grove
+    links:
+      - "https://www.areyoudancing.com/dance-event/826358/"
+    start_date: 2027-01-30
+    end_date: 2027-01-30
+    country: UK
+    city: Grove
+    styles:
+      - e-ceilidh
+    workshop: false
+    social: true
+    bands:
+      - Mad Hatters
+    callers:
+      - Mike Courthold
+    organisation: Webfeet
   - name: Striding Edge in Hest Bank
     links:
       - "http://www.striding-edge.org/diary/"
@@ -1141,20 +958,33 @@ events:
     bands:
       - Spinach for Norman
     organisation: Webfeet
-  - name: Climax Ceilidh Band & Third Beat Dance Collective in Halsway Manor
+  - name: live music in Bath
     links:
-      - "http://www.sadfolk.co.uk/listings.php"
-    start_date: 2027-02-01
-    end_date: 2027-02-05
+      - "http://mister.red/dance/bath.htm#D.AM.20270203"
+    start_date: 2027-02-03
+    end_date: 2027-02-03
     country: UK
-    city: Halsway Manor
+    city: Bath
     styles:
-      - e-ceilidh
+      - ecd
     workshop: false
     social: true
     bands:
-      - Climax Ceilidh Band
-      - Third Beat Dance Collective
+      - live music
+    organisation: Webfeet
+  - name: "sessionista in Bath French, Bath"
+    links:
+      - "http://mister.red/dance/bath.htm#D.AK.20270207"
+    start_date: 2027-02-07
+    end_date: 2027-02-07
+    country: UK
+    city: "Bath French, Bath"
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - sessionista
     organisation: Webfeet
   - name: WillPower in Baldock
     links:
@@ -1237,7 +1067,7 @@ events:
     organisation: Webfeet
   - name: Chaotic Good in Morganstown
     links:
-      - "http://mister.red/dance/cardiff.htm#D.AQ.20270220"
+      - "http://mister.red/dance/cardiff.htm#D.AP.20270220"
       - "https://ruffceilidhs.org/"
     start_date: 2027-02-20
     end_date: 2027-02-20
@@ -1572,6 +1402,20 @@ events:
     bands:
       - "Monkey See, Monkey Do"
     organisation: Webfeet
+  - name: Deux Sans Frontieres in Horsley
+    links:
+      - "http://mister.red/dance/horsley.htm#D.TF.20270410"
+    start_date: 2027-04-10
+    end_date: 2027-04-10
+    country: UK
+    city: Horsley
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Deux Sans Frontieres
+    organisation: Webfeet
   - name: WillPower in Halsway Manor
     links:
       - "http://www.sadfolk.co.uk/listings.php"
@@ -1620,7 +1464,7 @@ events:
     organisation: Webfeet
   - name: Box of Frogs in Morganstown
     links:
-      - "http://mister.red/dance/cardiff.htm#D.AR.20270417"
+      - "http://mister.red/dance/cardiff.htm#D.AQ.20270417"
     start_date: 2027-04-17
     end_date: 2027-04-17
     country: UK
@@ -1917,6 +1761,34 @@ events:
     callers:
       - Hannah Moore
     organisation: Webfeet
+  - name: Becci & Marcus Pamely-Best in Horsley
+    links:
+      - "http://mister.red/dance/horsley.htm#D.TG.20270925"
+    start_date: 2027-09-25
+    end_date: 2027-09-25
+    country: UK
+    city: Horsley
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Becci & Marcus Pamely-Best
+    organisation: Webfeet
+  - name: Syzewell Gap in Norwich
+    links:
+      - "http://www.mardles.org/mardles/ceilidhs/"
+    start_date: 2027-10-08
+    end_date: 2027-10-08
+    country: UK
+    city: Norwich
+    styles:
+      - e-ceilidh
+    workshop: false
+    social: true
+    bands:
+      - Syzewell Gap
+    organisation: Webfeet
   - name: The Linda Game Band in Englefield Green
     links:
       - "http://www.ashfordfolkdancers.org.uk/contra_dances/"
@@ -1944,6 +1816,34 @@ events:
     social: true
     bands:
       - Bearded Dragons
+    organisation: Webfeet
+  - name: Metheglin in Horsley
+    links:
+      - "http://mister.red/dance/horsley.htm#D.TH.20271023"
+    start_date: 2027-10-23
+    end_date: 2027-10-23
+    country: UK
+    city: Horsley
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Metheglin
+    organisation: Webfeet
+  - name: Willowspin in Norwich
+    links:
+      - "http://www.mardles.org/mardles/ceilidhs/"
+    start_date: 2027-11-12
+    end_date: 2027-11-12
+    country: UK
+    city: Norwich
+    styles:
+      - e-ceilidh
+    workshop: false
+    social: true
+    bands:
+      - Willowspin
     organisation: Webfeet
   - name: Box of Frogs in Englefield Green
     links:
