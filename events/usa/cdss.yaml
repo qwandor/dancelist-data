@@ -50076,7 +50076,7 @@ events:
     links:
       - "https://www.cincinnaticontradance.org/dance-schedule"
       - "https://cdss.org/event/monday-night-contra/2026-12-28/"
-    start: "2026-12-28T19:30:00-05:00"
+    start: "2026-12-28T19:00:00-05:00"
     end: "2026-12-28T21:30:00-05:00"
     country: USA
     state: OH
@@ -50085,6 +50085,10 @@ events:
       - contra
     workshop: true
     social: true
+    bands:
+      - Rosenthorns
+    callers:
+      - Kenny Greer
     price: $2-$5
     organisation: Cincinnati Contra Dance
   - name: Chicago Contra Dance
@@ -50108,7 +50112,7 @@ events:
     links:
       - "https://www.louisvillecountrydancers.org/dance-with-us-1"
       - "https://cdss.org/event/louisville-contra-dance/2026-12-28/"
-    start: "2026-12-28T20:00:00-05:00"
+    start: "2026-12-28T19:30:00-05:00"
     end: "2026-12-28T22:30:00-05:00"
     country: USA
     state: KY
@@ -50119,6 +50123,7 @@ events:
     social: true
     bands:
       - Monday Night All Stars
+    price: $5-$10
     organisation: Louisville Country Dancers
   - name: Austin English Country Dance
     details: "Join us for our weekly Monday English country dance. All levels welcome on regular Mondays, but first-time dancers should arrive at 7:15pm for an intro session. We dance more challenging dances in the second half of the evening. Check our calendar for special events (live music!) or facility closures. Please sign in upon arrival; entry is $5 (cash, exact change appreciated)."
@@ -50157,7 +50162,7 @@ events:
     links:
       - "https://oldfarmersball.com/english-country-dance/"
       - "https://cdss.org/event/asheville-english-country-dance-for-all/2026-12-30/"
-    start: "2026-12-30T18:30:00-05:00"
+    start: "2026-12-30T18:15:00-05:00"
     end: "2026-12-30T20:30:00-05:00"
     country: USA
     state: NC
@@ -50166,6 +50171,7 @@ events:
       - ecd
     workshop: true
     social: true
+    price: free
     organisation: CDSS
   - name: English Country Dance at Guiding Star Grange
     details: "Join us in Greenfield for an evening of English Country Dancing. Lively, elegant, and fun: English country dances from 1650 to today, with a rotating cast of stellar musicians and callers.   \nCost: $10-$20, sliding scale. \nSee venue website for this month’s details and Covid policy."
@@ -50204,15 +50210,20 @@ events:
     links:
       - "https://www.princetoncountrydancers.org/"
       - "https://cdss.org/event/princeton-country-dancers-contra-dance/2026-12-30/"
-    start: "2026-12-30T20:00:00-05:00"
+    start: "2026-12-30T19:30:00-05:00"
     end: "2026-12-30T22:30:00-05:00"
     country: USA
     state: NJ
     city: Princeton
     styles:
       - contra
-    workshop: false
+    workshop: true
     social: true
+    bands:
+      - Unbowed
+    callers:
+      - Sue Gola
+    price: $15
     organisation: CDSS
   - name: Weekly Austin Contra Dance
     details: "A free weekly dance at Hancock Recreation Center, with music by the jam/pickup band, Local On-Call Orchestra (LOCO). We dance every week that Hancock Recreation Center is open. A brief beginners session is taught at 7:30, before the dance program begins. Dance ends about 9:30. Free parking lot.\n \n\nWe welcome beginners. If you can walk to a beat, you can contra dance! All dances are taught and called. No partner necessary. Dance either role – or both. Everyone is welcome. \n \nSober event. Family-friendly. LGBTQ+"
@@ -50231,6 +50242,8 @@ events:
     social: true
     bands:
       - Local On-Call Orchestra
+    callers:
+      - Dale Rempert
     price: free
     organisation: CDSS
   - name: Spokane Folklore Society Contra Dance
@@ -50247,11 +50260,12 @@ events:
       - contra
     workshop: true
     social: true
-    price: $10
+    price: $7-$10
     organisation: Spokane Folklore Society
-  - name: Berkeley Contra or English Dance
+  - name: Berkeley Contra Dance
     details: "BACDS presents a dance every Wednesday (contra on 1st/3rd/5th Wed 8pm-10:30pm; English on 2nd/4th Wed 7:45pm-10pm) at Christ Church East Bay, 2138 Cedar St. (near Oxford), Berkeley. Both series include an introductory lesson about 15-20 minutes before the dance start time."
     links:
+      - "https://bacds.org/series/contra/berkeley_wed/"
       - "https://cdss.org/event/berkeley-contra-or-english-dance/2026-12-30/"
     start: "2026-12-30T19:30:00-08:00"
     end: "2026-12-30T22:30:00-08:00"
@@ -50260,15 +50274,18 @@ events:
     city: Berkeley
     styles:
       - contra
-      - ecd
     workshop: true
     social: true
+    callers:
+      - Andy Shore
+    price: $6-$25
     organisation: Bay Area Country Dance Society
-  - name: "San Marcos New Year's Eve Afternoon Contra Dance"
+  - name: "New Year's Eve Afternoon Contra Dance"
     details: "Celebrate the coming of the New Year with potluck, friends and contra dancing! Eat, dance, and get home safely before midnight and traffic! \n\nPotluck: 1-2pm\nContra dance: 2-5pm\nMusic: TBD\nCaller: TBD\n\nPlease attend this dance fragrance-free for the comfort of all dancers.  \nFor more info (talent will be updated), please see our calendar."
     links:
+      - "https://sites.google.com/site/smcdtx/"
       - "https://cdss.org/event/san-marcos-new-years-eve-afternoon-contra-dance/"
-    start: "2026-12-31T12:00:00-06:00"
+    start: "2026-12-31T13:00:00-06:00"
     end: "2026-12-31T17:00:00-06:00"
     country: USA
     state: TX
@@ -50277,10 +50294,16 @@ events:
       - contra
     workshop: false
     social: true
+    bands:
+      - Contraverts
+    callers:
+      - Ann Jenneman
+    price: $10
     organisation: CDSS
-  - name: "Ashokan Center New Year's Eve Dinner & Dance 2027"
+  - name: "Ashokan Center New Year's Eve Dinner & Dance"
     details: "Dec. 31 2026–Jan. 1, 2027\nNew Year’s Eve Dance Party & Gala — A Night to Remember! \nWe invite you to ring in the New Year at the Ashokan Center with great live dance music, a sumptuous spread of late-night snacks, and a friendly, fun-loving crowd! \nDance the night away with Jay & Molly with Swingology, playing swing, contras, and squares — with more musicians and bands to be announced soon! \nCash bar featuring local beers and wines, plus non-alcoholic beverages. Complimentary coffee, tea, lemonade, and ice water will be available all night long. \nAlready signed up for New Year’s Winter Camp? Your dinner and dance are included with your camp registration! \nWant to stay overnight? Bunks in the Longhouse are available for guests to rent on NYE – subject to availability. \nTentative Schedule\nDoors Open: 5:30 PM\nDinner: 6:00–7:00 PM\nSing-Along: 7:00 PM\nDancing in 2 Halls: 7:15 PM–late \nMenu—Will be announced in late December"
     links:
+      - "https://ashokancenter.org/event-reg/?id=76294"
       - "https://cdss.org/event/ashokan-center-new-years-eve-dinner-dance-2027/"
     start: "2026-12-31T17:30:00-05:00"
     end: "2027-01-01T01:00:00-05:00"
@@ -50293,7 +50316,12 @@ events:
     workshop: false
     social: true
     bands:
+      - Spintuition
       - Swingology
+    callers:
+      - John Krumm
+      - Will Mentor
+    price: $25-$75
     organisation: The Ashokan Center
   - name: "Fiddler's Dream"
     details: "This all-volunteer event is a 3-day/3-night weekend for callers, dancers, and traditional musicians to enjoy one another’s talents and company in a camp setting. The focus is contra dance and related music. The content of the schedule is largely dependent upon the skills of and suggestions made by those attending, via the registration form. You help fill in the schedule with dance, music, or other workshops."
@@ -50314,6 +50342,7 @@ events:
   - name: "New Year's Eve with CDW"
     details: "Out with the old, in with the new. Do it in style by spending your New Year’s Eve with the Country Dancers of Westchester. We’ll be joined for one last time by the renowned band The Flying Romanos, with Dorothy Cummings and Paul Ross leading the festivities. Dance up a storm, raise a glass to 2027, and join our loving circle as we sing Auld Lang Syne at midnight.  \n$25 members; $30 non-members"
     links:
+      - "https://sites.google.com/site/countrydancersofwestchester/special-events-2021-22/123126-new-years-eve?"
       - "https://cdss.org/event/new-years-eve-with-cdw/"
     start: "2026-12-31T20:30:00-05:00"
     end: "2027-01-01T00:30:00-05:00"
@@ -50334,10 +50363,10 @@ events:
   - name: English Country Dancing
     details: "We invite you to dance with us on the first Friday of each month at Massanutten Presbyterian Church. It’s free and open to the public; most appropriate for people 10 years old and up; no experience needed; no partner needed. Wear casual clothes and comfortable shoes. \nTom Mack is the caller and we dance to recorded music enjoying dances from the 1700’s and 1800’s: lines, circles and squares. \nHealth issues: If you feel sick, stay home."
     links:
-      - "https://sites.google.com/site/svcwed/home-1/practice-schedule-2026"
+      - "https://sites.google.com/site/svcwed/home-1/2027-monthly-dances"
       - "https://cdss.org/event/english-country-dancing/2027-01-01/"
-    start: "2027-01-01T18:30:00-05:00"
-    end: "2027-01-01T21:00:00-05:00"
+    start: "2027-01-01T13:00:00-05:00"
+    end: "2027-01-01T17:00:00-05:00"
     country: USA
     state: VA
     city: Penn Laird
@@ -50363,6 +50392,10 @@ events:
       - contra
     workshop: true
     social: true
+    bands:
+      - Treble Play
+    callers:
+      - Jake Copp
     price: $10-$20
     organisation: Seacoast Contra
   - name: Friday Contra Dance
@@ -50379,11 +50412,14 @@ events:
       - contra
     workshop: true
     social: true
+    callers:
+      - Rachel Bergin
     price: $7-$25
     organisation: Nashville Country Dancers
   - name: Friday Night English Dance
     details: "For details about venue, callers, or musicians, please go to our website, or email ecd-chair@portlandcountrydance.org \nSliding scale: $7 – $20."
     links:
+      - "https://portlandcountrydance.org/calendar/?mc_id=6727"
       - "https://cdss.org/event/pcdc-friday-night-english-dance-2/2027-01-01/"
     start: "2027-01-01T19:30:00-08:00"
     end: "2027-01-01T22:30:00-08:00"
@@ -50410,6 +50446,9 @@ events:
       - ecd
     workshop: false
     social: true
+    callers:
+      - Carmen Giunta
+    price: $5-$15
     organisation: Syracuse Country Dancers
   - name: Scissortail English Country Dance
     details: "Scissortail English Country Dance in Oklahoma City, first Saturday of the month. Check our Facebook or our website for more details!"
@@ -50425,10 +50464,12 @@ events:
       - ecd
     workshop: false
     social: true
+    price: $15
     organisation: Scissortail Traditional Dance Society
   - name: Contra dance with live music and caller
     details: "Goshen Community Contra Dancing Celebrates its 25th! Season of Dancing Contras, Squares, Reels, Circles & Waltzes in Downtown Goshen. \n\nNo experience or partner needed. New dancers are always welcome and are invited to the beginners’ workshop at 6:30pm. The dance will follow immediately from 7:00-10:00pm.\nAlways live local and regional bands, and all dances are led by experienced callers.\nSee the full schedule on our website.\nWear layers of comfortable, lightweight clothing and shoes for active movement.\nYou’ll be dancing on a springy wood floor!\n\nDances held every first Saturday of the month September–June.  \nAdmission: Pay what you can. $5-$20 suggested donation.\nChildren under 12: Free"
     links:
+      - "https://godancing.org/"
       - "https://cdss.org/event/contra-dance-with-live-music-and-caller/2027-01-02/"
     start: "2027-01-02T18:30:00-05:00"
     end: "2027-01-02T22:00:00-05:00"
@@ -50439,6 +50480,10 @@ events:
       - contra
     workshop: true
     social: true
+    bands:
+      - Soltre
+    callers:
+      - Nicole King
     price: $5-$20
     organisation: Goshen Community Contra Dance
   - name: Carrboro First Saturday Contra Dance
@@ -50455,6 +50500,7 @@ events:
       - contra
     workshop: false
     social: true
+    price: $10-$20
     organisation: CDSS
   - name: "Swingin' Tern Contra Dance"
     details: "Our contra dances are held every first and third Saturday evening year-round from 7:30pm–10:30pm with a beginners’ workshop at 7pm.  We have occasional double dances along with a New Year’s Eve dance. \nOur full calendar \nUseful Information:\n\nNewcomers are welcome to come at 7pm for an introductory lesson on the basics of contra dancing. No partner is necessary. All dances are taught with a “walk-through” by the caller.\nWe no longer require vaccination. Masks are optional.\nAll dances at Swingin’ Tern are called to the gender-neutral terms Larks & Robins. Dance whatever role you’re comfortable in.\nWe are air-conditioned. We have windows on three sides when we want to let the breeze come in.\nOur dance is two blocks from the Chatham station on the Morris/Essex line out of Penn Station, NYC.\nWe welcome contributions of home-baked [or not] goodies to share at the break.\nPlease bring your own water bottle. Water bottles may be filled at the kitchen sink.\nWear comfortable clothing. Contra dancing is aerobic. We prefer you carry in your shoes.\nWe are a friendly, inclusive group. Pack plenty of smiles!\n\n$15 adults/$5 students"
@@ -50486,6 +50532,7 @@ events:
       - contra
     workshop: false
     social: true
+    price: $5-$15
     organisation: Syracuse Country Dancers
   - name: Buena Vista Community Contra Dance
     details: "Step lively and have fun at AVMAD’s community contra! \nFirst Saturday of every month, from September thru May. \n\nSeptember 5, 2026 (potluck)\nOctober 3, 2026\nNovember 7, 2026\nDecember 5, 2026 (potluck)\nJanuary 2, 2027\nFebruary 6, 2027\nMarch 6, 2027\nApril 3, 2027\nMay 1, 2027 (potluck)\n\nBand Jam: 5:30 PM \nDancing: 7-9:00 PM \nPotluck starting at 6pm in September, December and May. \nCome join us for an evening of Live Music, Lively Dancing & great Community Spirit. \nNo partner or experience needed—just bring your enthusiasm and comfortable shoes! $10 suggested donation (but all are welcome!) \nMore info, email ArkValleyMusicAndDance@gmail.com, or call 719-395-8386 or 210-275-3355 or visit our website."
@@ -50524,7 +50571,7 @@ events:
     links:
       - "https://birdsborocontra.org/our-schedule/"
       - "https://cdss.org/event/birdsboro-contra-dance/2027-01-02/"
-    start: "2027-01-02T19:30:00-05:00"
+    start: "2027-01-02T19:10:00-05:00"
     end: "2027-01-02T22:30:00-05:00"
     country: USA
     state: PA
@@ -50533,6 +50580,10 @@ events:
       - contra
     workshop: true
     social: true
+    bands:
+      - CLaM
+    callers:
+      - Christine Merryman
     price: $10-$20
     organisation: Jamey Hutchinson
   - name: Montpelier Contra Dance
@@ -50572,7 +50623,7 @@ events:
     links:
       - "https://www.tapestryfolkdance.org/contra"
       - "https://cdss.org/event/contra-dance-at-tapestry-folkdance-center/2027-01-02/"
-    start: "2027-01-02T20:00:00-06:00"
+    start: "2027-01-02T19:30:00-06:00"
     end: "2027-01-02T23:00:00-06:00"
     country: USA
     state: MN
@@ -50581,8 +50632,6 @@ events:
       - contra
     workshop: true
     social: true
-    callers:
-      - Beau Farmer
     price: $4-$15
     organisation: Tapestry Folkdance Center
   - name: Santa Fe Contra Dance
@@ -50590,7 +50639,7 @@ events:
     links:
       - "https://folkmads.org/events/"
       - "https://cdss.org/event/santa-fe-contra-dance/2027-01-02/"
-    start: "2027-01-02T19:00:00-07:00"
+    start: "2027-01-02T18:30:00-07:00"
     end: "2027-01-02T22:00:00-07:00"
     country: USA
     state: NM
@@ -50615,7 +50664,7 @@ events:
       - ecd
     workshop: true
     social: true
-    price: $12-$88
+    price: $12-$15
     organisation: Capital English Country Dancers
   - name: Pikes Peak Contra Dance
     details: "Beginner lesson 1:30 pm; Dance 2-4:30 pm.  \n$10 adults; $5 students; children under 13 free with a paying adult."
@@ -50670,7 +50719,7 @@ events:
     links:
       - "https://www.tapestryfolkdance.org/english-country-dance"
       - "https://cdss.org/event/english-country-dance-at-tapestry-folkdance-center-3/2027-01-03/"
-    start: "2027-01-03T19:00:00-06:00"
+    start: "2027-01-03T18:30:00-06:00"
     end: "2027-01-03T21:00:00-06:00"
     country: USA
     state: MN
@@ -50679,9 +50728,10 @@ events:
       - ecd
     workshop: false
     social: true
-    bands:
-      - Anytime English Players
-    price: $4-$15
+    callers:
+      - Barbara Rice
+      - Margaret Cummings
+    price: $4-$12
     organisation: Tapestry Folkdance Center
   - name: Petaluma Contra Dance
     details: Join us for a contra dance in the North Bay!
@@ -50696,6 +50746,7 @@ events:
       - contra
     workshop: false
     social: true
+    price: $20
     organisation: North Bay Country Dance Society
   - name: Gainesville English Country Dance
     details: "This is an open dance group. No experience, special dress or partner needed. Every Monday we dance the dances from Jane Austen period to those being written today. \nWe dance at the United Church of Gainesville, 1624 NW 5th Avenue, Gainesville, FL. \nLesson at 6:00 pm. Dance from 6:30 – 8:30. \nLive music by Hoggetowne Fancy. \nCost is $5 for the room and a similar amount for the band. \nWe have a very welcoming and helpful group."
