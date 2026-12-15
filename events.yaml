@@ -335181,7 +335181,7 @@ events:
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
   - name: Balfolk dansavond Doetinchem
-    details: "Sinds kort zijn we in Doetinchem van start gegaan gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is absoluut niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden via: balfolk@icloud.com"
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
     links:
       - "https://www.plug.events/event/balfolk-dansavond-doetinchem156"
     start: "2026-12-14T19:30:00+01:00"
@@ -335191,7 +335191,8 @@ events:
     styles:
       - balfolk
     workshop: true
-    social: false
+    social: true
+    price: donation
     organisation: Balfolk Doetinchem
     source: events/netherlands/plug_balfolk.yaml
   - name: Sociales - Oefenbal
@@ -335850,6 +335851,24 @@ events:
     price: $6-$25
     organisation: Bay Area Country Dance Society
     source: events/usa/cdss.yaml
+  - name: Folkbal
+    details: Ball
+    links:
+      - "https://www.canardfolk.be/agenda/"
+      - "https://folkbalbende.be/event/5288"
+    start: "2026-12-17T13:00:00+01:00"
+    end: "2026-12-17T14:30:00+01:00"
+    country: Belgium
+    city: Marche-en-Famenne
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Des Cordes et du Vent
+    price: donation
+    organisation: ~
+    source: events/belgium/folkbalbende.yaml
   - name: Dance Class Level 6 Fun
     details: Course
     links:
@@ -336024,7 +336043,7 @@ events:
     workshop: false
     social: true
     bands:
-      - "L'air de Rien"
+      - Glaneurs de Sons
     price: donation
     organisation: ~
     source: events/belgium/folkbalbende.yaml
@@ -336789,7 +336808,7 @@ events:
     organisation: 3...4
     source: events/belgium/folkbalbende.yaml
   - name: Kerstspecial in de Mezrab
-    details: "Een extra speciaal feestje bij Balfolk Amsterdam met dit maal een propvol podium met nieuw en oud lokaal talent en natuurlijk een sfeervol gedecoreerde Mezrab\r\nHet bal wordt feestelijk geopend door legendarische Nederlandse droneformatie Chardon, die in de Mezrab hun terugkeer maken. Daarna kunnen de voetjes nogmaals los op Baftig Constellation, waarin het jonge folkbloed van Duo Baftig en Celtic Constellation samenkruipt voor een zeskoppig ensemble. \r\n\r\nLET OP: Vanwege de kerstspecial zal er deze keer GEEN workshop voor beginners zijn. Kom op tijd!"
+    details: "Een extra speciaal feestje bij Balfolk Amsterdam met dit maal een propvol podium met nieuw en oud lokaal talent en natuurlijk een sfeervol gedecoreerde Mezrab\r\nHet bal wordt feestelijk geopend door legendarische Nederlandse droneformatie Chardon, die in de Mezrab hun terugkeer maken. Daarna kunnen de voetjes nogmaals los op Baftig Constellation, waarin het jonge folkbloed van Duo Baftig en Celtic Constellation samenkruipt voor een zeskoppig ensemble. \r\n\r\nLET OP:\r\nWe zijn uitverkocht, maar er is een wachtlijst"
     links:
       - "https://balfolkamsterdam.nl/balfolk-social-december"
       - "https://www.plug.events/event/kerstspecial-in-de-mezrab"
@@ -337899,6 +337918,27 @@ events:
     price: $10
     organisation: Gainesville English Country Dance
     source: events/usa/cdss.yaml
+  - name: Cincinnati Monday Night Contra
+    details: "Cincinnati Contra Dance Local dancing at the Wyoming Arts Center \nMonday dances start at 7:30 pm with a free intro session at 7:00 pm. The dances run from 7:30 pm to 9:30 pm. \nSuggested donation:\n$2 Full time students\nChildren 12 & under free\n$5 Adults\nAll are welcome! \nAny donation is much appreciated to help sustain our dance.\nLarger donations can be tax deductible if you inform Larry Lankford, CCD"
+    links:
+      - "https://www.cincinnaticontradance.org/dance-schedule"
+      - "https://cdss.org/event/monday-night-contra/2026-12-28/"
+    start: "2026-12-28T19:00:00-05:00"
+    end: "2026-12-28T21:30:00-05:00"
+    country: USA
+    state: OH
+    city: Wyoming
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Rosenthorns
+    callers:
+      - Kenny Greer
+    price: $2-$5
+    organisation: Cincinnati Contra Dance
+    source: events/usa/cdss.yaml
   - name: Knoxville Monday Night Contra
     details: "Contra dancing to live music every Monday evening in Knoxville, TN. The dance begins at 7:30 with a lesson for new folks starting at 7:00. Everyone welcome."
     links:
@@ -337953,6 +337993,25 @@ events:
     social: true
     price: $5-$10
     organisation: Chicago Barn Dance Company
+    source: events/usa/cdss.yaml
+  - name: Louisville Contra Dance
+    details: "Louisville, Kentucky’s weekly Monday night contra dance, always featuring live music from the Monday Night All Stars open band! Dancing is 8:00-10:30pm with a beginner’s lesson at 7:30pm. Waltzing and snacks available at the break. Check out our website for details on the caller and special performances. Open calling on 5th Mondays!"
+    links:
+      - "https://www.louisvillecountrydancers.org/dance-with-us-1"
+      - "https://cdss.org/event/louisville-contra-dance/2026-12-28/"
+    start: "2026-12-28T19:30:00-05:00"
+    end: "2026-12-28T22:30:00-05:00"
+    country: USA
+    state: KY
+    city: Louisville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Monday Night All Stars
+    price: $5-$10
+    organisation: Louisville Country Dancers
     source: events/usa/cdss.yaml
   - name: Austin English Country Dance
     details: "Join us for our weekly Monday English country dance. All levels welcome on regular Mondays, but first-time dancers should arrive at 7:15pm for an intro session. We dance more challenging dances in the second half of the evening. Check our calendar for special events (live music!) or facility closures. Please sign in upon arrival; entry is $5 (cash, exact change appreciated)."
@@ -338025,6 +338084,23 @@ events:
     price: €5
     organisation: Balfolk Zeist
     source: events/netherlands/plug_balfolk.yaml
+  - name: English Country Dance for all
+    details: "Join us on Tuesdays in the West Village for a friendly evening of social dance. Our programs include early dances circa 1651 to contemporary choreographies. English Country Dance (ECD) has been enjoyed by the likes of Jane Austen and Thomas Jefferson, and you are invited to join in the pleasures of this community social dance. English dances and their tunes vary from elegant to energetic and from stately to boisterous, and you will experience all these facets of English Country Dance in an evening as you dance to live music. You can see many examples of ECD at Childgrove on YouTube. \nNewcomers are always welcome at CDNY, where all dances are taught. A skills session is offered after the third dance of the evening for English Country dances. If you choose to participate, you will receive more in-depth teaching of terms and dance figures, then rejoin the group. \nThe steps are simple: generally walking or skipping. You can come by yourself and be assured of dancing throughout the evening, since our tradition is to change partners for each dance. Anyone can invite anyone else to dance, regardless of gender or experience. ECD will satisfy your wish for an artistic outlet, pleasurable exercise, a warm social community, mental stimulation, and transcendent aesthetic experiences. We invite you to join us! \nAdmission to our dances is on a sliding scale: \nMembers: $15-20; \nNon-members: $20-25; \nFull-time Students: $10"
+    links:
+      - "https://cdny.org/calendar-events"
+      - "https://cdss.org/event/english-country-dance-for-all/2026-12-29/"
+    start: "2026-12-29T19:00:00-05:00"
+    end: "2026-12-29T22:00:00-05:00"
+    country: USA
+    state: NY
+    city: New York
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: $10-$25
+    organisation: Country Dance * New York
+    source: events/usa/cdss.yaml
   - name: Bash on Vashon
     links:
       - "https://bashonvashon.org/"
@@ -338053,6 +338129,157 @@ events:
     price: €10-€20
     organisation: Tanzhaus Innsbruck
     source: events/austria/innsbruck.yaml
+  - name: English Country Dance for All
+    details: "English Country Dance. All levels welcome, newcomers through advanced dancers. Skills session at 6:15 pm. Occasional live music. Please bring clean, soft-soled shoes and a sunny disposition."
+    links:
+      - "https://oldfarmersball.com/english-country-dance/"
+      - "https://cdss.org/event/asheville-english-country-dance-for-all/2026-12-30/"
+    start: "2026-12-30T18:15:00-05:00"
+    end: "2026-12-30T20:30:00-05:00"
+    country: USA
+    state: NC
+    city: Asheville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: free
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: English Country Dance at Guiding Star Grange
+    details: "Join us in Greenfield for an evening of English Country Dancing. Lively, elegant, and fun: English country dances from 1650 to today, with a rotating cast of stellar musicians and callers.   \nCost: $10-$20, sliding scale. \nSee venue website for this month’s details and Covid policy."
+    links:
+      - "https://www.guidingstargrange.org/events.html"
+      - "https://cdss.org/event/second-fourth-wednesday-english-country-dance-at-guiding-star-grange/2026-12-30/"
+    start: "2026-12-30T19:00:00-05:00"
+    end: "2026-12-30T21:30:00-05:00"
+    country: USA
+    state: MA
+    city: Greenfield
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $10-$20
+    organisation: Graham Christian
+    source: events/usa/cdss.yaml
+  - name: Princeton Country Dancers’ Contra Dance
+    details: "Weekly contra dance on Wednesday nights, 8:00-10:30."
+    links:
+      - "https://www.princetoncountrydancers.org/"
+      - "https://cdss.org/event/princeton-country-dancers-contra-dance/2026-12-30/"
+    start: "2026-12-30T19:30:00-05:00"
+    end: "2026-12-30T22:30:00-05:00"
+    country: USA
+    state: NJ
+    city: Princeton
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Unbowed
+    callers:
+      - Sue Gola
+    price: $15
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: Richmond English Country Dance
+    details: "Please join us for our weekly English Country Dancing Wednesday night social at 7:30 p.m. All dances are taught, walked through, and called. No experience or partner are required, just a pair of comfortable shoes. New dancers are asked to please come at at least 10 minutes before the start of the session. The first night is free; after that $2 per evening."
+    links:
+      - "https://colonialdanceclubofrichmond.com/english-dance-calendar"
+      - "https://cdss.org/event/richmond-va-english-country-dance-2-2/2026-12-30/"
+    start: "2026-12-30T19:30:00-05:00"
+    end: "2026-12-30T21:30:00-05:00"
+    country: USA
+    state: VA
+    city: Richmond
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $2
+    organisation: Colonial Dance Club of Richmond
+    source: events/usa/cdss.yaml
+  - name: Weekly Austin Contra Dance
+    details: "A free weekly dance at Hancock Recreation Center, with music by the jam/pickup band, Local On-Call Orchestra (LOCO). We dance every week that Hancock Recreation Center is open. A brief beginners session is taught at 7:30, before the dance program begins. Dance ends about 9:30. Free parking lot.\n \n\nWe welcome beginners. If you can walk to a beat, you can contra dance! All dances are taught and called. No partner necessary. Dance either role – or both. Everyone is welcome. \n \nSober event. Family-friendly. LGBTQ+"
+    links:
+      - "https://austinbarndancers.org/"
+      - "https://taada.us/wp/events/"
+      - "https://cdss.org/event/weekly-austin-contra-dance/2026-12-30/"
+    start: "2026-12-30T19:30:00-06:00"
+    end: "2026-12-30T21:30:00-06:00"
+    country: USA
+    state: TX
+    city: Austin
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Local On-Call Orchestra
+    callers:
+      - Dale Rempert
+    price: free
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: Spokane Folklore Society Contra Dance
+    details: "Join us for rousing good time. SFS has been dancing on Wednesdays for nearly 40 years at the historic Woman’s Club hall. A long time favorite, the hall features wood paned windows on both sides of a rectangular room and wood floor. Six local callers and six bands rotate over the season, which begins September and ends in June. \nNewcomer session begins at 7:15PM with the two-hour dancing following at 7:30. General admission is $10. For more information, see our website."
+    links:
+      - "https://spokanefolklore.org/"
+      - "https://cdss.org/event/spokane-folklore-societys-1st-3rd-and-5th-wednesday-contra-dances/2026-12-30/"
+    start: "2026-12-30T19:15:00-08:00"
+    end: "2026-12-30T21:30:00-08:00"
+    country: USA
+    state: WA
+    city: Spokane
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $7-$10
+    organisation: Spokane Folklore Society
+    source: events/usa/cdss.yaml
+  - name: Berkeley Contra Dance
+    details: "BACDS presents a dance every Wednesday (contra on 1st/3rd/5th Wed 8pm-10:30pm; English on 2nd/4th Wed 7:45pm-10pm) at Christ Church East Bay, 2138 Cedar St. (near Oxford), Berkeley. Both series include an introductory lesson about 15-20 minutes before the dance start time."
+    links:
+      - "https://bacds.org/series/contra/berkeley_wed/"
+      - "https://cdss.org/event/berkeley-contra-or-english-dance/2026-12-30/"
+    start: "2026-12-30T19:30:00-08:00"
+    end: "2026-12-30T22:30:00-08:00"
+    country: USA
+    state: CA
+    city: Berkeley
+    styles:
+      - contra
+    workshop: true
+    social: true
+    callers:
+      - Andy Shore
+    price: $6-$25
+    organisation: Bay Area Country Dance Society
+    source: events/usa/cdss.yaml
+  - name: "New Year's Eve ComSiBal"
+    details: Ball
+    links:
+      - "https://comsibal.be/en/events/folkbal_2026_12_31/details"
+      - "https://www.facebook.com/events/1030156132789908/"
+      - "https://folkbalbende.be/event/4939"
+    start: "2026-12-31T18:00:00+01:00"
+    end: "2027-01-01T04:00:00+01:00"
+    country: Belgium
+    city: Lubbeek
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Trio MD&A
+      - Fyndus
+      - Kabál
+    price: €30
+    organisation: ComSiBal
+    source: events/belgium/folkbalbende.yaml
   - name: Silvesterball
     details: "Silvester Bal-Folk bei Siebenschritts \nim großen Saal Haus 37 im Vauban \nStart um 18:00 \nGroßes Mitbringbuffet ab 19:00 \noffene Bühne ab 20:00"
     links:
@@ -338072,7 +338299,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5287"
+      - "https://folkbalbende.be/event/5290"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -338085,27 +338312,6 @@ events:
       - Pink Folk
     price: €27
     organisation: ~
-    source: events/belgium/folkbalbende.yaml
-  - name: "New Year's Eve ComSiBal"
-    details: Ball
-    links:
-      - "https://comsibal.be/en/newsletters/202604/"
-      - "https://www.facebook.com/profile.php?id=100067741125219"
-      - "https://folkbalbende.be/event/4939"
-    start: "2026-12-31T19:20:00+01:00"
-    end: "2027-01-01T03:00:00+01:00"
-    country: Belgium
-    city: Lubbeek
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - Fyndus
-      - Kabál
-      - Trio MD&A
-    price: €30
-    organisation: ComSiBal
     source: events/belgium/folkbalbende.yaml
   - name: "New Year's Eve Contra"
     links:
@@ -338166,6 +338372,27 @@ events:
     price: €33.25-€40
     organisation: Boombal
     source: events/belgium/folkbalbende.yaml
+  - name: "New Year's Eve Afternoon Contra Dance"
+    details: "Celebrate the coming of the New Year with potluck, friends and contra dancing! Eat, dance, and get home safely before midnight and traffic! \n\nPotluck: 1-2pm\nContra dance: 2-5pm\nMusic: TBD\nCaller: TBD\n\nPlease attend this dance fragrance-free for the comfort of all dancers.  \nFor more info (talent will be updated), please see our calendar."
+    links:
+      - "https://sites.google.com/site/smcdtx/"
+      - "https://cdss.org/event/san-marcos-new-years-eve-afternoon-contra-dance/"
+    start: "2026-12-31T13:00:00-06:00"
+    end: "2026-12-31T17:00:00-06:00"
+    country: USA
+    state: TX
+    city: San Marcos
+    styles:
+      - contra
+    workshop: false
+    social: true
+    bands:
+      - Contraverts
+    callers:
+      - Ann Jenneman
+    price: $10
+    organisation: CDSS
+    source: events/usa/cdss.yaml
   - name: "New Year's Eve Party Ceilidh"
     links:
       - "https://www.facebook.com/events/1135532545946470/"
@@ -338181,6 +338408,30 @@ events:
     price: £12-£15
     organisation: Weedon Folk
     source: events/uk/weedon_bec.yaml
+  - name: "Ashokan Center New Year's Eve Dinner & Dance"
+    details: "Dec. 31 2026–Jan. 1, 2027\nNew Year’s Eve Dance Party & Gala — A Night to Remember! \nWe invite you to ring in the New Year at the Ashokan Center with great live dance music, a sumptuous spread of late-night snacks, and a friendly, fun-loving crowd! \nDance the night away with Jay & Molly with Swingology, playing swing, contras, and squares — with more musicians and bands to be announced soon! \nCash bar featuring local beers and wines, plus non-alcoholic beverages. Complimentary coffee, tea, lemonade, and ice water will be available all night long. \nAlready signed up for New Year’s Winter Camp? Your dinner and dance are included with your camp registration! \nWant to stay overnight? Bunks in the Longhouse are available for guests to rent on NYE – subject to availability. \nTentative Schedule\nDoors Open: 5:30 PM\nDinner: 6:00–7:00 PM\nSing-Along: 7:00 PM\nDancing in 2 Halls: 7:15 PM–late \nMenu—Will be announced in late December"
+    links:
+      - "https://ashokancenter.org/event-reg/?id=76294"
+      - "https://cdss.org/event/ashokan-center-new-years-eve-dinner-dance-2027/"
+    start: "2026-12-31T17:30:00-05:00"
+    end: "2027-01-01T01:00:00-05:00"
+    country: USA
+    state: NY
+    city: Olivebridge
+    styles:
+      - contra
+      - ecd
+    workshop: false
+    social: true
+    bands:
+      - Spintuition
+      - Swingology
+    callers:
+      - John Krumm
+      - Will Mentor
+    price: $25-$75
+    organisation: The Ashokan Center
+    source: events/usa/cdss.yaml
   - name: "Fiddler's Dream"
     details: "This all-volunteer event is a 3-day/3-night weekend for callers, dancers, and traditional musicians to enjoy one another’s talents and company in a camp setting. The focus is contra dance and related music. The content of the schedule is largely dependent upon the skills of and suggestions made by those attending, via the registration form. You help fill in the schedule with dance, music, or other workshops."
     links:
@@ -338197,6 +338448,28 @@ events:
     workshop: true
     social: true
     organisation: North Texas Traditional Dance Society (NTTDS)
+    source: events/usa/cdss.yaml
+  - name: "New Year's Eve with CDW"
+    details: "Out with the old, in with the new. Do it in style by spending your New Year’s Eve with the Country Dancers of Westchester. We’ll be joined for one last time by the renowned band The Flying Romanos, with Dorothy Cummings and Paul Ross leading the festivities. Dance up a storm, raise a glass to 2027, and join our loving circle as we sing Auld Lang Syne at midnight.  \n$25 members; $30 non-members"
+    links:
+      - "https://sites.google.com/site/countrydancersofwestchester/special-events-2021-22/123126-new-years-eve?"
+      - "https://cdss.org/event/new-years-eve-with-cdw/"
+    start: "2026-12-31T20:30:00-05:00"
+    end: "2027-01-01T00:30:00-05:00"
+    country: USA
+    state: NY
+    city: White Plains
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    bands:
+      - Flying Romanos
+    callers:
+      - Dorothy Cummings
+      - Paul Ross
+    price: $25-$30
+    organisation: Country Dancers of Westchester
     source: events/usa/cdss.yaml
   - name: "Viens on S'em"
     links:
@@ -338219,6 +338492,25 @@ events:
     price: €17-€20
     organisation: Associtation Feuille Musicale
     source: events/france/les_eyzies.yaml
+  - name: English Country Dancing
+    details: "We invite you to dance with us on the first Friday of each month at Massanutten Presbyterian Church. It’s free and open to the public; most appropriate for people 10 years old and up; no experience needed; no partner needed. Wear casual clothes and comfortable shoes. \nTom Mack is the caller and we dance to recorded music enjoying dances from the 1700’s and 1800’s: lines, circles and squares. \nHealth issues: If you feel sick, stay home."
+    links:
+      - "https://sites.google.com/site/svcwed/home-1/2027-monthly-dances"
+      - "https://cdss.org/event/english-country-dancing/2027-01-01/"
+    start: "2027-01-01T13:00:00-05:00"
+    end: "2027-01-01T17:00:00-05:00"
+    country: USA
+    state: VA
+    city: Penn Laird
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Tom Mack
+    price: free
+    organisation: Shenandoah Valley Civil War Era Dancers
+    source: events/usa/cdss.yaml
   - name: Mixed Dance
     details: Special New Year’s Day English Country Dance. No lesson. Stay for a potluck afterward.
     links:
@@ -338241,6 +338533,63 @@ events:
     price: free
     organisation: Colorado Friends of Old Time Music and Dance
     source: events/usa/boulder.yaml
+  - name: Seacoast Contra Dance
+    details: "Join us for music, movement, and community at First Fridays at Seacoast Contra! \nSchedule\n7:30 PM – Newcomer Lesson\n8:00–10:30 PM – Dancing\nAll dances are taught. No partner or experience needed. \nAdmission\nAdults: Sliding Scale $12–$20\nStudents: $10\nFamilies: $20\nChildren under 12: Free \nDance First, Pay Never!\nIf money’s tight, you can dance for free by volunteering:\nDoor greeting\nSetup or cleanup\nDance Angel for newcomers\nVolunteer sign-up \nCome dance, make new friends, and kick off the new year with us at Seacoast Contra!"
+    links:
+      - "https://seacoastcontra.com/"
+      - "https://cdss.org/event/seacoast-contra-dance-2/2027-01-01/"
+    start: "2027-01-01T19:30:00-05:00"
+    end: "2027-01-01T22:30:00-05:00"
+    country: USA
+    state: NH
+    city: Newfields
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Treble Play
+    callers:
+      - Jake Copp
+    price: $10-$20
+    organisation: Seacoast Contra
+    source: events/usa/cdss.yaml
+  - name: Friday Contra Dance
+    details: "All are welcome to come and dance! You don’t need to bring a partner. Contra dancing is easy to learn. We have beginners’ lessons for anyone who hasn’t done it before, or wants a reminder. \n$7 – $25, pay what you can."
+    links:
+      - "https://www.nashvillecountrydancers.org/contra-dances"
+      - "https://cdss.org/event/friday-contra-dance-nashville-tn-2/2027-01-01/"
+    start: "2027-01-01T19:30:00-06:00"
+    end: "2027-01-01T22:30:00-06:00"
+    country: USA
+    state: TN
+    city: Nashville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    callers:
+      - Rachel Bergin
+    price: $7-$25
+    organisation: Nashville Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Friday Night English Dance
+    details: "For details about venue, callers, or musicians, please go to our website, or email ecd-chair@portlandcountrydance.org \nSliding scale: $7 – $20."
+    links:
+      - "https://portlandcountrydance.org/calendar/?mc_id=6727"
+      - "https://cdss.org/event/pcdc-friday-night-english-dance-2/2027-01-01/"
+    start: "2027-01-01T19:30:00-08:00"
+    end: "2027-01-01T22:30:00-08:00"
+    country: USA
+    state: OR
+    city: Portland
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $7-$20
+    organisation: Portland Country Dance Community
+    source: events/usa/cdss.yaml
   - name: Skandia First Friday LIVE
     details: "<html-blob><u></u><span><strong>Skandia members, $10; nonmembers, $15; kids, free  The price of admission includes a free dance class.</strong></span><br><br>Teaching: 7:30-8:30 p.m. No partner is required. </html-blob><br><html-blob><br><u></u></html-blob>"
     links:
@@ -338257,6 +338606,237 @@ events:
     price: $10-$15
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
+  - name: Syracuse Country Dancers ECD
+    details: English country dance every 1st and 3rd Saturday.
+    links:
+      - "https://syracusecountrydancers.org/upcoming-dances/"
+      - "https://cdss.org/event/syracuse-country-dancers-ecd-5/2027-01-02/"
+    start: "2027-01-02T14:00:00-05:00"
+    end: "2027-01-02T17:00:00-05:00"
+    country: USA
+    state: NY
+    city: Fayetteville
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Carmen Giunta
+    price: $5-$15
+    organisation: Syracuse Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Scissortail English Country Dance
+    details: "Scissortail English Country Dance in Oklahoma City, first Saturday of the month. Check our Facebook or our website for more details!"
+    links:
+      - "https://scissortail.org/calendar/"
+      - "https://cdss.org/event/scissortail-english-country-dance-in-oklahoma-city-2/2027-01-02/"
+    start: "2027-01-02T13:30:00-06:00"
+    end: "2027-01-02T15:30:00-06:00"
+    country: USA
+    state: OK
+    city: Oklahoma City
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $15
+    organisation: Scissortail Traditional Dance Society
+    source: events/usa/cdss.yaml
+  - name: Contra dance with live music and caller
+    details: "Goshen Community Contra Dancing Celebrates its 25th! Season of Dancing Contras, Squares, Reels, Circles & Waltzes in Downtown Goshen. \n\nNo experience or partner needed. New dancers are always welcome and are invited to the beginners’ workshop at 6:30pm. The dance will follow immediately from 7:00-10:00pm.\nAlways live local and regional bands, and all dances are led by experienced callers.\nSee the full schedule on our website.\nWear layers of comfortable, lightweight clothing and shoes for active movement.\nYou’ll be dancing on a springy wood floor!\n\nDances held every first Saturday of the month September–June.  \nAdmission: Pay what you can. $5-$20 suggested donation.\nChildren under 12: Free"
+    links:
+      - "https://godancing.org/"
+      - "https://cdss.org/event/contra-dance-with-live-music-and-caller/2027-01-02/"
+    start: "2027-01-02T18:30:00-05:00"
+    end: "2027-01-02T22:00:00-05:00"
+    country: USA
+    state: IN
+    city: Goshen
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Soltre
+    callers:
+      - Nicole King
+    price: $5-$20
+    organisation: Goshen Community Contra Dance
+    source: events/usa/cdss.yaml
+  - name: Carrboro First Saturday Contra Dance
+    details: "Every first Saturday at the Carrboro Century Center. Gender-neutral calling.  \nCheck our website for details—it’s occasionally a Rushfest!"
+    links:
+      - "https://firstsaturdaycontra.com/"
+      - "https://cdss.org/event/carrboro-first-saturday-contra-dance/2027-01-02/"
+    start: "2027-01-02T19:00:00-05:00"
+    end: "2027-01-02T22:30:00-05:00"
+    country: USA
+    state: NC
+    city: Carrboro
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $10-$20
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: "Swingin' Tern Contra Dance"
+    details: "Our contra dances are held every first and third Saturday evening year-round from 7:30pm–10:30pm with a beginners’ workshop at 7pm.  We have occasional double dances along with a New Year’s Eve dance. \nOur full calendar \nUseful Information:\n\nNewcomers are welcome to come at 7pm for an introductory lesson on the basics of contra dancing. No partner is necessary. All dances are taught with a “walk-through” by the caller.\nWe no longer require vaccination. Masks are optional.\nAll dances at Swingin’ Tern are called to the gender-neutral terms Larks & Robins. Dance whatever role you’re comfortable in.\nWe are air-conditioned. We have windows on three sides when we want to let the breeze come in.\nOur dance is two blocks from the Chatham station on the Morris/Essex line out of Penn Station, NYC.\nWe welcome contributions of home-baked [or not] goodies to share at the break.\nPlease bring your own water bottle. Water bottles may be filled at the kitchen sink.\nWear comfortable clothing. Contra dancing is aerobic. We prefer you carry in your shoes.\nWe are a friendly, inclusive group. Pack plenty of smiles!\n\n$15 adults/$5 students"
+    links:
+      - "https://folkproject.org/swingin-tern/"
+      - "https://cdss.org/event/swingin-tern-contra-dance-7/2027-01-02/"
+    start: "2027-01-02T19:00:00-05:00"
+    end: "2027-01-02T22:30:00-05:00"
+    country: USA
+    state: NJ
+    city: Chatham
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$15
+    organisation: "Swingin' Tern Dances"
+    source: events/usa/cdss.yaml
+  - name: Syracuse Country Dancers Contra Dance
+    details: Contra dancing every 1st and 3rd Saturday.
+    links:
+      - "https://syracusecountrydancers.org/upcoming-dances/"
+      - "https://cdss.org/event/syracuse-country-dancers-contra-dance/2027-01-02/"
+    start: "2027-01-02T19:00:00-05:00"
+    end: "2027-01-02T22:00:00-05:00"
+    country: USA
+    state: NY
+    city: Fayetteville
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $5-$15
+    organisation: Syracuse Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Birdsboro Contra Dance
+    details: "Contra Dance on first Saturday of the month (Except July & August).  \nThe Birdsboro Contra Dance – Brought to you by the Conestoga Dance Association \nPosition terms: Larks & Robins. Beginners and all are welcome."
+    links:
+      - "https://birdsborocontra.org/our-schedule/"
+      - "https://cdss.org/event/birdsboro-contra-dance/2027-01-02/"
+    start: "2027-01-02T19:10:00-05:00"
+    end: "2027-01-02T22:30:00-05:00"
+    country: USA
+    state: PA
+    city: Birdsboro
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - CLaM
+    callers:
+      - Christine Merryman
+    price: $10-$20
+    organisation: Jamey Hutchinson
+    source: events/usa/cdss.yaml
+  - name: Buena Vista Community Contra Dance
+    details: "Step lively and have fun at AVMAD’s community contra! \nFirst Saturday of every month, from September thru May. \n\nSeptember 5, 2026 (potluck)\nOctober 3, 2026\nNovember 7, 2026\nDecember 5, 2026 (potluck)\nJanuary 2, 2027\nFebruary 6, 2027\nMarch 6, 2027\nApril 3, 2027\nMay 1, 2027 (potluck)\n\nBand Jam: 5:30 PM \nDancing: 7-9:00 PM \nPotluck starting at 6pm in September, December and May. \nCome join us for an evening of Live Music, Lively Dancing & great Community Spirit. \nNo partner or experience needed—just bring your enthusiasm and comfortable shoes! $10 suggested donation (but all are welcome!) \nMore info, email ArkValleyMusicAndDance@gmail.com, or call 719-395-8386 or 210-275-3355 or visit our website."
+    links:
+      - "http://www.arkvalleymusicanddance.org/"
+      - "https://cdss.org/event/community-contra-dance-in-buena-vista-co/2027-01-02/"
+    start: "2027-01-02T17:30:00-07:00"
+    end: "2027-01-02T21:00:00-07:00"
+    country: USA
+    state: CO
+    city: Buena Vista
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $10
+    organisation: Arkansas Valley Music and Dance
+    source: events/usa/cdss.yaml
+  - name: Big Scioty Contra Dance
+    details: "Fall 2026 – Spring 2027 Contra Dances \nBeginners’ instruction at 7:30 PM\nContra Dance 8:00-10:30 PM \nAdults $10.00 (Members $7.00)\nAges 12-26 $5.00 (Members $3.00)\nChildren under 12 free"
+    links:
+      - "https://bigscioty.com/dance-schedule/"
+      - "https://cdss.org/event/big-scioty-contra-dance/2027-01-02/"
+    start: "2027-01-02T19:30:00-05:00"
+    end: "2027-01-02T22:30:00-05:00"
+    country: USA
+    state: OH
+    city: Columbus
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $3-$10
+    organisation: Big Scioty Contra Dance
+    source: events/usa/cdss.yaml
+  - name: Montpelier Contra Dance
+    details: "Newcomers lesson at 7:45 pm; gender-neutral role terms used; and all dances taught. Please bring a pair of clean soft-soled shoes. \nPlease don’t come if you are sick. Masks will be available for free at the door if desired. \nPolicy and info at the Montpelier Contra Dance website. \n$12 adults, $5 kids/low-income, $20 dance supporters. \nQuestions? 802-225-8921 or cdu.tim@gmail.com \nDances every 1st, 3rd, and 5th Saturday 8 pm–11pm."
+    links:
+      - "https://www.montpeliercontradance.org/"
+      - "https://cdss.org/event/montpelier-contra-dance-2/2027-01-02/"
+    start: "2027-01-02T19:45:00-05:00"
+    end: "2027-01-02T23:00:00-05:00"
+    country: USA
+    state: VT
+    city: Berlin
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$20
+    organisation: Montpelier Contra Dance
+    source: events/usa/cdss.yaml
+  - name: Tucson Contra Dance
+    details: "Join us for our first and third Saturday contra dance! Doors open at 6:00 pm. Intro lesson at 6:30 pm. Dance from 7:00 pm to 10:00 pm. Check our website for more details."
+    links:
+      - "https://tucsoncontradancers.org/"
+      - "https://cdss.org/event/tucson-contra-dance-2/2027-01-02/"
+    start: "2027-01-02T18:30:00-07:00"
+    end: "2027-01-02T22:00:00-07:00"
+    country: USA
+    state: AZ
+    city: Tucson
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$10
+    organisation: Tucson Friends of Traditional Music%2C Inc.
+    source: events/usa/cdss.yaml
+  - name: Contra Dance at Tapestry Folkdance Center
+    details: "Every Saturday\nLARGE STUDIO\n\n\n\n\n\n\n\n\n7:30 – 8:00 pm  Lesson\n8:00 – 11:00 pm  Dance\n \nCost:\nLive Music: $15 General Admission | $12 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free \n“Pay What You Choose” first seven days of every month (1st through the 7th)\nRecorded Music:  $12 General | $10 Members | $7 Young Adult & Youth (Ages 10 -21) \nWhat is Contra Dance?\nIn a Contra dance, a leader, known as a caller, teaches basic dance steps during an introductory “walk-through” of the dance. Dancers learn by walking through the steps and formations, following the caller’s instructions. The dance figures are similar to those of old-time square dancing except the figures are usually danced in a line, with leaders and followers facing each other. \n​These dances are lively, social, easy to learn, and aerobic. Although you will dance with a partner, it isn’t necessary to come with one. All dances are taught and are usually done in “long-ways sets” (partners facing in long lines down the hall).  Many of the regular Tapestry Folkdance Center Contra bands play old-time music (similar to bluegrass), but the music at any given Saturday night Contra may reflect a range of music traditions, such as New England, French Canadian, Irish, Scottish, Cape Breton and modern compositions. \nHow does Contra Dance Work?\n“A contra dance can be thought of as a triangle of energy with the three vertices being the musicians, the dancers and the caller. Magical evenings occur when all three come together, feeding off of each others’ energy to raise and sustain an atmosphere of fun and joy. The caller’s role in this is paramount. Good music and dancers without a good caller may not be magical. Poor teaching, lack of rapport or inappropriately selected dances can lead to frustration. But a good caller can make even new dancers feel like they are good, and by working with the musicians to match music to dances, set the right tempo, and feed off the energy of everyone in the hall, the caller can help make magic.”\nby Beau Farmer, Tapestry Folkdance Center Contra Caller"
+    links:
+      - "https://www.tapestryfolkdance.org/contra"
+      - "https://cdss.org/event/contra-dance-at-tapestry-folkdance-center/2027-01-02/"
+    start: "2027-01-02T19:30:00-06:00"
+    end: "2027-01-02T23:00:00-06:00"
+    country: USA
+    state: MN
+    city: Minneapolis
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $4-$15
+    organisation: Tapestry Folkdance Center
+    source: events/usa/cdss.yaml
+  - name: Santa Fe Contra Dance
+    details: "Instruction at 6:30 and dancing starts at 7:00PM. Everyone is welcome at contra dancing, no partner required. For more details about contra or the FolkMADS organization, see our website."
+    links:
+      - "https://folkmads.org/events/"
+      - "https://cdss.org/event/santa-fe-contra-dance/2027-01-02/"
+    start: "2027-01-02T18:30:00-07:00"
+    end: "2027-01-02T22:00:00-07:00"
+    country: USA
+    state: NM
+    city: Santa Fe
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $10
+    organisation: FolkMADS
+    source: events/usa/cdss.yaml
   - name: Bal-boeuf Folk
     details: Ball
     links:
@@ -338273,6 +338853,57 @@ events:
     price: €3
     organisation: Les Boeufs Folk Bruxellois
     source: events/belgium/folkbalbende.yaml
+  - name: Capital English Country Dancers
+    details: "Monthly English country dances, first Sunday of the month October–May. Live music, all dances taught; beginners, singles, and couples are welcome. Beginner workshop at 1:30 PM, dance at 2 PM.  \nRegular Dances: $15, $12 CECD Members (Membership: $15) Ice Cream Sunday: $17, $14 CECD Members (includes ice cream sundaes), Season Ticket: $88 \nCapital English Country Dancers Web Page\nDance Videos"
+    links:
+      - "https://www.danceflurry.org/series/capital-english-country-dancers/"
+      - "https://cdss.org/event/capital-english-country-dancers-2-2/2027-01-03/"
+    start: "2027-01-03T13:30:00-05:00"
+    end: "2027-01-03T17:00:00-05:00"
+    country: USA
+    state: NY
+    city: Troy
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: $12-$15
+    organisation: Capital English Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Pikes Peak Contra Dance
+    details: "Beginner lesson 1:30 pm; Dance 2-4:30 pm.  \n$10 adults; $5 students; children under 13 free with a paying adult."
+    links:
+      - "https://www.pptdcontra.com/"
+      - "https://cdss.org/event/pikes-peak-contra-dance-in-colorado-springs/2027-01-03/"
+    start: "2027-01-03T13:30:00-07:00"
+    end: "2027-01-03T16:30:00-07:00"
+    country: USA
+    state: CO
+    city: Colorado Springs
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$10
+    organisation: Pikes Peak Traditional Dance
+    source: events/usa/cdss.yaml
+  - name: Houston English Country Dance
+    details: "Houston Area Traditional Dance Society (HATDS) hosts English dances on the 1st, 3rd, and most 5th Sundays at First Lutheran Church, 1311 Holman Street, Houston, TX 77004. \nDancing starts at 2:45 and goes until 5:15. \nWe dance to recorded music. $10 pays the rent."
+    links:
+      - "https://hatds.org/ecd#hatds"
+      - "https://cdss.org/event/houston-english-country-dance/2027-01-03/"
+    start: "2027-01-03T14:30:00-06:00"
+    end: "2027-01-03T17:30:00-06:00"
+    country: USA
+    state: TX
+    city: Houston
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $10
+    organisation: Houston Area Traditional Dance Society
+    source: events/usa/cdss.yaml
   - name: Pancake Dance
     details: "Have a great time dancing to live music. \nThis beginner friendly dance is open to everyone, no previous dance experience required. Singles and couples are welcome.  We change partners frequently, and anybody can do either role.  \nThis dance follows the Swedish Club monthly pancake breakfast. \n \n$10 per person. Bring smooth-soled shoes for better turning.  \n \nCo-sponsored by Skandia Folkdance Society and the Swedish Club. \nWith funding support from the Lani and Lucky Eames Trust.\n\nSend any questions to lisa@hambo.us or 206-258-2580."
     links:
@@ -338290,6 +338921,59 @@ events:
     organisation: Skandia Folkdance Society
     cancelled: true
     source: events/usa/skandia.yaml
+  - name: Monterey Contra Dance
+    details: "Monterey Country Dance Community holds contra dances most first Sundays and third Saturdays, unless otherwise noted in our schedules and calendars. Come alone or bring a friend—beginners are always welcome! \n\nFirst Sundays: Lessons at 3:40 PM; dance from 4–7 PM\nThird Saturdays: Lessons at 6:40; dance from 7–10 PM.\n\n​Prices: \n\n$15-$30, sliding scale, general admission\n$10-$25, members of MCDC, BACDS, CDSS or other sister organizations;\n$5, active military & full-time students, with ID;\nFREE! for children 12 & under"
+    links:
+      - "https://montereycontradance.org/index.html"
+      - "https://cdss.org/event/monterey-contra-dance-2/2027-01-03/"
+    start: "2027-01-03T15:40:00-08:00"
+    end: "2027-01-03T19:00:00-08:00"
+    country: USA
+    state: CA
+    city: Monterey
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$30
+    organisation: Monterey Country Dance Community
+    source: events/usa/cdss.yaml
+  - name: English Country Dance at Tapestry Folkdance Center
+    details: "Every Sunday \nSmall Studio\n7:00 – 9:00 pm \n\n\n\n\n\n\n\n2nd Sunday of the Month\nLive Music with Anytime English Players | 6:30 – 9:00 pm \n​Cost:\n​Recorded Music:  $12 General Admission | $9 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\nLive Music: $15 General Admission | $12 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\n\n​“Pay What You Choose” first seven days of every month (1st through the 7th) – Newcomers especially encouraged to attend! \n\n\n\n\n\n\n\nEnglish country dancing is an accessible social dance form with a history going back several centuries. This is the dancing of Queen Elizabeth I, of Jane Austen, and a living tradition that inspires musical compositions and choreographies today. The music can be stately or spritely, traditional or modern, recorded or live. It is danced with simple walking or skipping steps in time to the music. All dances are taught and are usually done in “long-ways sets” with partners facing in lines down the hall. After a walk-through, the easy-to-learn figures are called throughout the dance as you interact with other couples in your set and then move on to the next and repeat.\n​\nYou can come by yourself and be assured of dancing throughout the evening, since our tradition is to welcome and teach beginners and change partners for each dance. Anyone can invite anyone else to dance, regardless of gender or experience.  English country dance will satisfy your wish for pleasurable exercise, a warm social community, mental stimulation, or even transcendent aesthetic experiences. We invite you to join us!"
+    links:
+      - "https://www.tapestryfolkdance.org/english-country-dance"
+      - "https://cdss.org/event/english-country-dance-at-tapestry-folkdance-center-3/2027-01-03/"
+    start: "2027-01-03T18:30:00-06:00"
+    end: "2027-01-03T21:00:00-06:00"
+    country: USA
+    state: MN
+    city: Minneapolis
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Barbara Rice
+      - Margaret Cummings
+    price: $4-$12
+    organisation: Tapestry Folkdance Center
+    source: events/usa/cdss.yaml
+  - name: Petaluma Contra Dance
+    details: Join us for a contra dance in the North Bay!
+    links:
+      - "https://cdss.org/event/petaluma-contra-dance/2027-01-03/"
+    start: "2027-01-03T18:30:00-08:00"
+    end: "2027-01-03T21:30:00-08:00"
+    country: USA
+    state: CA
+    city: Petaluma
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $20
+    organisation: North Bay Country Dance Society
+    source: events/usa/cdss.yaml
   - name: Dance Class Level 1
     details: Course
     links:
@@ -338417,6 +339101,41 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Gainesville English Country Dance
+    details: "This is an open dance group. No experience, special dress or partner needed. Every Monday we dance the dances from Jane Austen period to those being written today. \nWe dance at the United Church of Gainesville, 1624 NW 5th Avenue, Gainesville, FL. \nLesson at 6:00 pm. Dance from 6:30 – 8:30. \nLive music by Hoggetowne Fancy. \nCost is $5 for the room and a similar amount for the band. \nWe have a very welcoming and helpful group."
+    links:
+      - "https://cdss.org/event/english-country-dance-on-mondays-in-gainesville/2027-01-04/"
+    start: "2027-01-04T18:00:00-05:00"
+    end: "2027-01-04T20:30:00-05:00"
+    country: USA
+    state: FL
+    city: Gainesville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    bands:
+      - Hoggetowne Fancy
+    price: $10
+    organisation: Gainesville English Country Dance
+    source: events/usa/cdss.yaml
+  - name: Nashville Monday Night English Country Dance Class
+    details: "Sevier Park Community Center. Parking and entrance to the building are at 3021 Lealand Lane. \nNote: Sevier Park Community Center is closed on Government Holidays. If in doubt, call 615-862-8466 (Park Office) to check. \nWe welcome experienced and beginning dancers. This is an excellent opportunity for beginners. \nCost: free. \nNo registration is required. Please sign in at the front desk when you enter."
+    links:
+      - "https://www.nashvillecountrydancers.org/english-country-dances"
+      - "https://cdss.org/event/nashville-monday-night-english-country-dance-class/2027-01-04/"
+    start: "2027-01-04T18:00:00-06:00"
+    end: "2027-01-04T19:30:00-06:00"
+    country: USA
+    state: TN
+    city: Nashville
+    styles:
+      - ecd
+    workshop: true
+    social: false
+    price: free
+    organisation: Nashville Country Dancers
+    source: events/usa/cdss.yaml
   - name: Beginner class at Univ Heights Center
     details: "<p><span>The focus is on beginners; advanced dancers are welcome as well.  Singles and couples are welcome.  We change partners frequently, and anybody can do either role.  We cover basic turning skills and variants of Waltz, Pivot, Schottis, Hambo, Rørospols, and other lovely couple turning dances, as well as fun mixers. </span></p><p><span> Bring clean shoes to change into, with smooth soles and low flat heels for easy turning.  If you don't have dance shoes, we have dance socks to help you turn easily.  Show up any time; no need to pre-register.  </span></p><p></p><p></p><span>To get the code to enter the door, text Lisa at 206-258-2580 </span>"
     links:
@@ -338989,6 +339708,46 @@ events:
     price: £5-£17
     organisation: London Barndance Company
     source: events/uk/london_barndance.yaml
+  - name: CFOOTMAD Family Contra Dance
+    details: A contra dance for children of all ages.  All dances will be taught and will have simple choreography suitable for young children and first-time dancers.  Sliding scale admission of $5 to $15; max of $25 per family. Stay for refreshments after the dance.
+    links:
+      - "https://www.cfootmad.org/"
+      - "https://boulderdance.org/event/cfootmad-family-contra-dance-6-2026-08-08/2027-01-09/"
+    start: "2027-01-09T17:00:00-07:00"
+    end: "2027-01-09T18:30:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - contra
+    workshop: false
+    social: true
+    bands:
+      - Sandra Wong & Rodney Sauer
+    price: $5-$15
+    organisation: Colorado Friends of Old Time Music and Dance
+    source: events/usa/boulder.yaml
+  - name: CFOOTMAD Zesty Contra Dance
+    details: "Colorado Friends of Old Time Music and Dance (CFOOTMAD) present a Zesty Contra dance the\n2nd Saturday of each month. 7:00 p.m.- 10:00p.m. $15 for non-members; $12 for members; always live music.  The Zesty contra dance series is for dancers with some experience with contra dance.  There is no lesson before the dance, and walk-throughs may be abbreviated, or for simpler dances, eliminated entirely."
+    links:
+      - "https://www.cfootmad.org/"
+      - "https://boulderdance.org/event/cfootmad-zesty-contra-dance-2026-08-08/2027-01-09/"
+    start: "2027-01-09T19:00:00-07:00"
+    end: "2027-01-09T22:00:00-07:00"
+    country: USA
+    state: CO
+    city: Boulder
+    styles:
+      - contra
+    workshop: false
+    social: true
+    bands:
+      - Sandra Wong & Rodney Sauer
+    callers:
+      - Ed Hall
+    price: $12-$15
+    organisation: Colorado Friends of Old Time Music and Dance
+    source: events/usa/boulder.yaml
   - name: Bal Folk Guidé
     details: Ball
     links:
@@ -339118,6 +339877,21 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Balfolk dansavond Doetinchem
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
+    links:
+      - "https://www.plug.events/event/balfolk-dansavond-doetinchem692"
+    start: "2027-01-11T19:30:00+01:00"
+    end: "2027-01-11T20:30:00+01:00"
+    country: Netherlands
+    city: Doetinchem
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: donation
+    organisation: Balfolk Doetinchem
+    source: events/netherlands/plug_balfolk.yaml
   - name: "Monday Dancing: Advanced"
     details: "20:00 Workshop für Fortgeschrittene\n21:00 Tanz für Alle"
     links:
@@ -339243,6 +340017,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: "Bourrée zu 3, 4, 6,…"
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-01-12T19:30:00+01:00"
+    end: "2027-01-13T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -339912,6 +340699,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Tänzerische Kommunikation
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-01-19T19:30:00+01:00"
+    end: "2027-01-20T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -340504,6 +341304,21 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Balfolk dansavond Doetinchem
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
+    links:
+      - "https://www.plug.events/event/balfolk-dansavond-doetinchem120"
+    start: "2027-01-25T19:30:00+01:00"
+    end: "2027-01-25T20:30:00+01:00"
+    country: Netherlands
+    city: Doetinchem
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: donation
+    organisation: Balfolk Doetinchem
+    source: events/netherlands/plug_balfolk.yaml
   - name: Dance Class Level 5
     details: Course
     links:
@@ -340614,6 +341429,20 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Polska
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-01-26T19:30:00+01:00"
+    end: "2027-01-27T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+      - scandi
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -341290,6 +342119,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Eigene Choreografien und Lieblingstänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-02-02T19:30:00+01:00"
+    end: "2027-02-03T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -341813,6 +342655,21 @@ events:
     social: true
     organisation: BLS
     source: events/norway/bls.yaml
+  - name: Balfolk dansavond Doetinchem
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
+    links:
+      - "https://www.plug.events/event/balfolk-dansavond-doetinchem484"
+    start: "2027-02-08T19:30:00+01:00"
+    end: "2027-02-08T20:30:00+01:00"
+    country: Netherlands
+    city: Doetinchem
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: donation
+    organisation: Balfolk Doetinchem
+    source: events/netherlands/plug_balfolk.yaml
   - name: Beginner class at Univ Heights Center
     details: "<p><span>The focus is on beginners; advanced dancers are welcome as well.  Singles and couples are welcome.  We change partners frequently, and anybody can do either role.  We cover basic turning skills and variants of Waltz, Pivot, Schottis, Hambo, Rørospols, and other lovely couple turning dances, as well as fun mixers. </span></p><p><span> Bring clean shoes to change into, with smooth soles and low flat heels for easy turning.  If you don't have dance shoes, we have dance socks to help you turn easily.  Show up any time; no need to pre-register.  </span></p><p></p><p></p><span>To get the code to enter the door, text Lisa at 206-258-2580 </span>"
     links:
@@ -341829,6 +342686,19 @@ events:
     price: free
     organisation: Skandia Folkdance Society
     source: events/usa/skandia.yaml
+  - name: Faschingstanz
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-02-09T19:30:00+01:00"
+    end: "2027-02-10T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -342281,6 +343151,20 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Polska
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-02-16T19:30:00+01:00"
+    end: "2027-02-17T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+      - scandi
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -342805,6 +343689,21 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Balfolk dansavond Doetinchem
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
+    links:
+      - "https://www.plug.events/event/balfolk-dansavond-doetinchem158"
+    start: "2027-02-22T19:30:00+01:00"
+    end: "2027-02-22T20:30:00+01:00"
+    country: Netherlands
+    city: Doetinchem
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: donation
+    organisation: Balfolk Doetinchem
+    source: events/netherlands/plug_balfolk.yaml
   - name: Dance Class Level 5
     details: Course
     links:
@@ -342885,6 +343784,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Bretonische und Poitou-Tänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-02-23T19:30:00+01:00"
+    end: "2027-02-24T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -343447,6 +344359,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Musikalität
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-03-02T19:30:00+01:00"
+    end: "2027-03-03T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -343903,6 +344828,21 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Balfolk dansavond Doetinchem
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
+    links:
+      - "https://www.plug.events/event/balfolk-dansavond-doetinchem742"
+    start: "2027-03-08T19:30:00+01:00"
+    end: "2027-03-08T20:30:00+01:00"
+    country: Netherlands
+    city: Doetinchem
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: donation
+    organisation: Balfolk Doetinchem
+    source: events/netherlands/plug_balfolk.yaml
   - name: Dance Class Level 5
     details: Course
     links:
@@ -343967,6 +344907,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: FADO
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-03-09T19:30:00+01:00"
+    end: "2027-03-10T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -344475,6 +345428,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Griechische Tänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-03-16T19:30:00+01:00"
+    end: "2027-03-17T00:00:00+01:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -344496,8 +345462,9 @@ events:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.facebook.com/LouvFolk2026/"
       - "https://folkbalbende.be/event/5283"
+      - "https://www.facebook.com/events/2169663120577900"
     start: "2027-03-16T20:00:00+01:00"
-    end: "2027-03-16T23:00:00+01:00"
+    end: "2027-03-16T23:59:00+01:00"
     country: Belgium
     city: Louvain-la-Neuve
     styles:
@@ -344970,6 +345937,21 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Balfolk dansavond Doetinchem
+    details: "Sinds kort zijn we in Doetinchem van start gegaan met gezellige balfolk avonden! We dansen ongeveer eens per twee weken op de maandagavond.\r\n\r\nJe hebt geen vaste danspartner nodig en ervaring is niet vereist.\r\nIedereen is welkom, ook de absolute beginner! Dus kom gezellig langs, leer nieuwe dansen en ontmoet andere dansliefhebbers. \r\n\r\nAanmelden is fijn (balfolk@icloud.com), maar spontaan langskomen mag ook.\r\nPrijs: Vrije gift\r\n\r\nGroetjes van Wietse!"
+    links:
+      - "https://www.plug.events/event/balfolk-dansavond-doetinchem216"
+    start: "2027-03-22T19:30:00+01:00"
+    end: "2027-03-22T20:30:00+01:00"
+    country: Netherlands
+    city: Doetinchem
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    price: donation
+    organisation: Balfolk Doetinchem
+    source: events/netherlands/plug_balfolk.yaml
   - name: Dance Class Level 5
     details: Course
     links:
@@ -345034,6 +346016,19 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Russische Tänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-03-23T19:30:00+01:00"
+    end: "2027-03-24T00:00:00+00:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -345343,6 +346338,19 @@ events:
     price: free
     organisation: Balfolk Oxford
     source: events/uk/oxford.yaml
+  - name: Griechische Tänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-03-30T19:30:00+02:00"
+    end: "2027-03-31T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -345433,6 +346441,20 @@ events:
       - TriOblique
     organisation: Folknam Musique Trad
     source: events/belgium/folkbalbende.yaml
+  - name: Ceilidh Club
+    links:
+      - "https://ceilidhclub.com/event/london-ceilidh-club-2-4-27-cecil-sharp-house/"
+    start: "2027-04-02T20:00:00+01:00"
+    end: "2027-04-02T23:00:00+01:00"
+    country: UK
+    city: London
+    styles:
+      - s-ceilidh
+    workshop: false
+    social: true
+    price: £21-£27
+    organisation: London Ceilidh Club
+    source: events/uk/ceilidh_club.yaml
   - name: "Pitt's Maggot"
     links:
       - "https://cdssp.org/?page_id=634"
@@ -345523,6 +346545,20 @@ events:
     price: £10-£26
     organisation: Revel Contra
     source: events/uk/revel.yaml
+  - name: Ceilidh Club
+    links:
+      - "https://ceilidhclub.com/event/london-ceilidh-club-3-4-27-london-scottish-house/"
+    start: "2027-04-03T20:00:00+01:00"
+    end: "2027-04-03T23:00:00+01:00"
+    country: UK
+    city: London
+    styles:
+      - s-ceilidh
+    workshop: false
+    social: true
+    price: £21-£27
+    organisation: London Ceilidh Club
+    source: events/uk/ceilidh_club.yaml
   - name: Reis over de Dansvloer
     details: Ball
     links:
@@ -345574,6 +346610,19 @@ events:
     price: €3
     organisation: Les Boeufs Folk Bruxellois
     source: events/belgium/folkbalbende.yaml
+  - name: Tänzerische Kommunikation
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-04-06T19:30:00+02:00"
+    end: "2027-04-07T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -345960,6 +347009,19 @@ events:
     price: €25
     organisation: Balfolk Amsterdam
     source: events/netherlands/plug_balfolk.yaml
+  - name: Israelische Tänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-04-13T19:30:00+02:00"
+    end: "2027-04-14T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -346319,6 +347381,19 @@ events:
     price: £4
     organisation: Bal Crewkerne
     source: events/uk/crewkerne.yaml
+  - name: Armenische Tänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-04-20T19:30:00+02:00"
+    end: "2027-04-21T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -346465,6 +347540,22 @@ events:
       - Kenny Greer
     organisation: TryContra
     source: events/usa/trycontra.yaml
+  - name: Gugelhupf
+    details: Tanzworkshop mit Gérard und Tanzabend
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-in-dresden/"
+    start: "2027-04-24T16:00:00+02:00"
+    end: "2027-04-24T22:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    bands:
+      - Parasol
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Cabal
     details: Ball
     links:
@@ -346588,7 +347679,7 @@ events:
     organisation: 3...4
     source: events/belgium/folkbalbende.yaml
   - name: Wageningen Junushoff bal
-    details: "De lente is er weer en het zijn niet alleen de bloemen die openen: De junushof ontvouwd ook haar deuren voor alle dansers. Kom genieten van een dansje en een hapje tijdens de potluck pauze. Ook dit keer weer met twee geweldige bands!\r\n\r\nBen je een nieuwe danser? Om 15:00 beginnen wij met een uurtje dansuitleg!\r\n\r\nEntree\r\n- Fair trade €30\r\n- Regulier €22.50\r\n- Korting €15\r\nBetalen kan contant of via een QR-code. Reserveren is niet nodig, er zijn altijd genoeg kaartjes beschikbaar."
+    details: "De lente is er weer en het zijn niet alleen de bloemen die openen: De junushof ontvouwd ook haar deuren voor alle dansers. Kom genieten van een dansje en een hapje tijdens de potluck pauze. Ook dit keer weer met twee geweldige bands, namelijk Lucas Thébaut solo en Petit Piment!\r\n\r\nBen je een nieuwe danser? Om 15:00 beginnen wij met een uurtje dansuitleg!\r\n\r\nEntree\r\n- Fair trade €32.50\r\n- Regulier €25.00\r\n- Korting €17.50\r\nBetalen kan contant of via een QR-code. Reserveren is niet nodig, er zijn altijd genoeg kaartjes beschikbaar."
     links:
       - "https://www.plug.events/event/wageningen-junushoff-bal-met-tba-en-tba538"
     start: "2027-04-25T15:00:00+02:00"
@@ -346599,7 +347690,10 @@ events:
       - balfolk
     workshop: true
     social: true
-    price: €15-€30
+    bands:
+      - Lucas Thébaut
+      - Petit Piment
+    price: €17.50-€32.50
     organisation: Balfolk Wageningen
     source: events/netherlands/plug_balfolk.yaml
   - name: Bal Miniscule
@@ -346632,6 +347726,19 @@ events:
     social: false
     organisation: Boombal
     source: events/belgium/folkbalbende.yaml
+  - name: Balkantänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-04-27T19:30:00+02:00"
+    end: "2027-04-28T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -346812,6 +347919,19 @@ events:
     price: €3
     organisation: Les Boeufs Folk Bruxellois
     source: events/belgium/folkbalbende.yaml
+  - name: "Fusion - vieles geht, nichts muss"
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-05-04T19:30:00+02:00"
+    end: "2027-05-05T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -347154,6 +348274,19 @@ events:
     price: €25
     organisation: Balfolk Amsterdam
     source: events/netherlands/plug_balfolk.yaml
+  - name: Bal Folk - Abend mit Giuseppe Gambetta
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-05-11T19:30:00+02:00"
+    end: "2027-05-12T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -347324,6 +348457,19 @@ events:
     social: true
     organisation: Balfolk Amsterdam
     source: events/netherlands/plug_balfolk.yaml
+  - name: Balkantänze
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-05-18T19:30:00+02:00"
+    end: "2027-05-19T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -347578,6 +348724,19 @@ events:
     price: £8
     organisation: Contrafusion
     source: events/uk/contrafusion.yaml
+  - name: Bunter Lieblings-Tanzmix
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-05-25T19:30:00+02:00"
+    end: "2027-05-26T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
@@ -347733,6 +348892,19 @@ events:
       - Hartwin Dhoore
     organisation: Folkclub Marburg
     source: events/germany/marburg.yaml
+  - name: Sommertanzen
+    links:
+      - "https://www.gugelhupf-dresden.de/tanz-am-dienstag/"
+    start: "2027-06-01T19:30:00+02:00"
+    end: "2027-06-02T00:00:00+02:00"
+    country: Germany
+    city: Dresden
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    organisation: Folktanz Dresden e.V.
+    source: events/germany/dresden.yaml
   - name: Dansavond
     details: "Elke dinsdag gaan we gezellig dansen. Met een verzameling van meer dan 2000 nummers en handige software waardoor iedereen gemakkelijk een dans naar keuze kan kiezen is elke avond anders maar altijd gezellig.\r\n\r\nKoffie en thee zijn gratis en iedereen is welkom om iets lekkers uit te delen. Alcohol is niet toegestaan.\r\n\r\nTussen 19:30 en 20:00 nemen we de tijd om beginners wat basispassen te leren of technische vragen over dansen te beantwoorden.\r\n\r\nPraat ook mee op onze discord https://discord.gg/wMuHDEH8Ua ."
     links:
