@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../events_schema.json
+events:
+  - name: Balfolk im FreiLand
+    details: "Dance Introduction: 19.00 - 20.00"
+    links:
+      - "https://www.freiland-potsdam.de/de/event/416/balfolk-tanzabend/2026-12-18"
+    start: "2026-12-18T19:00:00+01:00"
+    end: "2026-12-18T23:00:00+01:00"
+    country: Germany
+    city: Potsdam
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    bands:
+      - Mara Menzel
+    price: €8-€17
+    organisation: FreiLand Potsdam
