@@ -28765,7 +28765,6 @@ events:
   - name: Folkbal
     details: Ball
     links:
-      - "https://www.canardfolk.be/agenda/"
       - "https://www.tradtonic.be"
       - "https://folkbalbende.be/event/5024"
       - "https://www.facebook.com/events/2587838035071758"
@@ -30330,7 +30329,6 @@ events:
   - name: Bal Folk Guidé
     details: Ball
     links:
-      - "https://www.canardfolk.be/agenda/"
       - "https://artsemoi.be/"
       - "https://folkbalbende.be/event/5098"
       - "https://www.facebook.com/events/2334983590631070"
@@ -30344,7 +30342,7 @@ events:
     social: true
     bands:
       - Second Souffle
-    price: €10
+    price: €10-€15
     organisation: ~
   - name: Balfolk at Cinex
     details: Ball
@@ -35727,7 +35725,7 @@ events:
     workshop: false
     social: true
     bands:
-      - "De groep Vrijspel met Yves, Rik, Geert, Jan en Joris zijn er al zeker bij."
+      - Vrijspel
     organisation: ~
   - name: Folkbal
     details: Ball
@@ -35742,57 +35740,6 @@ events:
     workshop: false
     social: true
     organisation: ~
-  - name: Tls - Tune Learning Session Mechelen
-    details: Ball
-    links:
-      - "https://frissefolk.be/nl/event-nl/tls-tune-learning-session-mechelen/1527/"
-      - "https://folkbalbende.be/event/5294"
-      - "https://www.facebook.com/events/2075387693253999"
-    start: "2027-02-03T20:30:00+01:00"
-    end: "2027-02-03T22:00:00+01:00"
-    country: Belgium
-    city: Mechelen
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - TLS (Tune Learning Session) Voor Muzikanten
-    organisation: Frisse Folk Vzw/asbl
-  - name: Tls - Tune Learning Session Mechelen
-    details: Ball
-    links:
-      - "https://frissefolk.be/nl/event-nl/tls-tune-learning-session-mechelen/1526/"
-      - "https://folkbalbende.be/event/5295"
-      - "https://www.facebook.com/events/2075387693253999"
-    start: "2027-03-03T20:30:00+01:00"
-    end: "2027-03-03T22:00:00+01:00"
-    country: Belgium
-    city: Mechelen
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - TLS (Tune Learning Session) Voor Muzikanten
-    organisation: Frisse Folk Vzw/asbl
-  - name: Tls - Tune Learning Session Mechelen
-    details: Ball
-    links:
-      - "https://frissefolk.be/nl/event-nl/tls-tune-learning-session-mechelen/1528/"
-      - "https://folkbalbende.be/event/5296"
-      - "https://www.facebook.com/events/2075387693253999"
-    start: "2027-06-02T20:30:00+02:00"
-    end: "2027-06-02T22:00:00+02:00"
-    country: Belgium
-    city: Mechelen
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - TLS (Tune Learning Session) Voor Muzikanten
-    organisation: Frisse Folk Vzw/asbl
   - name: 34e Réveillon Rêve Folk
     details: Thème Fées et Mages
     links:
@@ -35815,8 +35762,8 @@ events:
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5299"
-    start_date: 2027-01-15
-    end_date: 2027-01-15
+    start: "2027-01-15T20:15:00+01:00"
+    end: "2027-01-15T23:00:00+01:00"
     country: Belgium
     city: Harsin
     styles:
@@ -35825,15 +35772,16 @@ events:
     social: true
     bands:
       - "L'air de Rien"
+    price: donation
     organisation: ~
-  - name: Folkbal
+  - name: Fiddlebal on the Move
     details: Ball
     links:
-      - "https://www.canardfolk.be/agenda/"
+      - "https://decentrale.be/en/events/fiddlebal-move-de-poel-ensemble-trio14-naragonia-quartet"
       - "https://folkbalbende.be/event/5300"
       - "https://www.facebook.com/events/4399823936997111"
-    start_date: 2027-02-10
-    end_date: 2027-02-10
+    start: "2027-02-10T20:00:00+01:00"
+    end: "2027-02-10T23:00:00+01:00"
     country: Belgium
     city: Gent
     styles:
@@ -35844,29 +35792,31 @@ events:
       - De Poel Ensemble
       - Naragonia
       - Trio14
+    price: €10-€16
     organisation: ~
   - name: Folkbal
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5301"
-    start_date: 2027-02-19
-    end_date: 2027-02-19
+    start: "2027-02-19T20:15:00+01:00"
+    end: "2027-02-19T23:00:00+01:00"
     country: Belgium
     city: Harsin
     styles:
       - balfolk
     workshop: false
     social: true
+    price: donation
     organisation: ~
-  - name: Folkbal
+  - name: Grand Bal Folk
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://www.facebook.com/photo/?fbid=3004174906607759&set=a.165982860426992"
       - "https://folkbalbende.be/event/5302"
-    start_date: 2027-02-27
-    end_date: 2027-02-27
+    start: "2027-02-27T20:00:00+01:00"
+    end: "2027-02-28T00:00:00+01:00"
     country: Belgium
     city: Theux
     styles:
@@ -35874,15 +35824,16 @@ events:
     workshop: false
     social: true
     bands:
-      - "Les Djoweus D'danses au Profit des Verviclowns"
+      - "Les Djoweus D'danses"
+    price: €15
     organisation: ~
   - name: Folkbal
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5303"
-    start_date: 2027-03-19
-    end_date: 2027-03-19
+    start: "2027-03-19T20:15:00+01:00"
+    end: "2027-03-19T23:00:00+01:00"
     country: Belgium
     city: Harsin
     styles:
@@ -35891,14 +35842,15 @@ events:
     social: true
     bands:
       - Cyra
+    price: donation
     organisation: ~
   - name: Folkbal
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5304"
-    start_date: 2027-04-16
-    end_date: 2027-04-16
+    start: "2027-04-16T20:15:00+02:00"
+    end: "2027-04-16T23:00:00+02:00"
     country: Belgium
     city: Harsin
     styles:
@@ -35906,15 +35858,16 @@ events:
     workshop: false
     social: true
     bands:
-      - Contre Temps Et Marees
+      - Contretemps et Marées
+    price: donation
     organisation: ~
   - name: Folkbal
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5305"
-    start_date: 2027-05-21
-    end_date: 2027-05-21
+    start: "2027-05-21T20:15:00+02:00"
+    end: "2027-05-21T23:00:00+02:00"
     country: Belgium
     city: Harsin
     styles:
@@ -35923,14 +35876,15 @@ events:
     social: true
     bands:
       - "Les Djoweus D'danses"
+    price: donation
     organisation: ~
   - name: Folkbal
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5306"
-    start_date: 2027-06-18
-    end_date: 2027-06-18
+    start: "2027-06-18T20:15:00+02:00"
+    end: "2027-06-18T23:00:00+02:00"
     country: Belgium
     city: Harsin
     styles:
@@ -35939,4 +35893,5 @@ events:
     social: true
     bands:
       - C2 Vives
+    price: donation
     organisation: ~
