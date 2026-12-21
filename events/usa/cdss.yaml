@@ -44009,6 +44009,7 @@ events:
   - name: San Marcos Second Sunday Afternoon Contra Dance
     details: "All dances are taught and called… and danced to live music! \nBeginners Welcome!  No Partner Necessary! \nThis is a family friendly, fragrance-free event. \nAll dances held at United Campus Ministry, 510 N. Guadalupe, San Marcos, TX. \nBe sure to check our calendar on the TAADA website: We do not have a 2nd Sunday dance in December; instead we have a New Year’s Eve lunch potluck and dance."
     links:
+      - "https://sites.google.com/site/smcdtx/"
       - "https://cdss.org/event/san-marcos-tx-second-sunday-afternoon-contra-dance/2026-11-08/"
     start: "2026-11-08T13:00:00-06:00"
     end: "2026-11-08T16:00:00-06:00"
@@ -48274,7 +48275,7 @@ events:
     links:
       - "https://nbcds.org/contra-dance/"
       - "https://cdss.org/event/san-rafael-contra-dance-lesson/2026-12-12/"
-    start: "2026-12-12T19:30:00-08:00"
+    start: "2026-12-12T18:30:00-08:00"
     end: "2026-12-12T22:00:00-08:00"
     country: USA
     state: CA
@@ -51281,22 +51282,23 @@ events:
     links:
       - "https://tampabaycontra.com/"
       - "https://cdss.org/event/tfootd-contra-dance/2027-01-09/"
-    start: "2027-01-09T19:30:00-05:00"
+    start: "2027-01-09T19:00:00-05:00"
     end: "2027-01-09T22:30:00-05:00"
     country: USA
     state: FL
     city: St. Petersburg
     styles:
       - contra
-    workshop: false
+    workshop: true
     social: true
+    price: $5-$10
     organisation: Tampa Friends of Old Time Dance
   - name: Princeton English Country Dance
     details: "English Country Dance every 2nd Saturday (except November and December), 7:30-10:30."
     links:
       - "https://www.princetoncountrydancers.org/"
       - "https://cdss.org/event/princeton-country-dancers-english-country-dance/2027-01-09/"
-    start: "2027-01-09T19:30:00-05:00"
+    start: "2027-01-09T19:00:00-05:00"
     end: "2027-01-09T22:30:00-05:00"
     country: USA
     state: NJ
@@ -51305,13 +51307,14 @@ events:
       - ecd
     workshop: true
     social: true
+    price: $15
     organisation: CDSS
   - name: Saturday Contra in Cincinnati
     details: "Cincinnati Contra Dance Local dancing at the Wyoming Arts Center\nOnce a month, on the second Saturday, dancing runs from 7:30 pm to 10:30 pm \nFree Intro Class at 7:00 pm \n$10"
     links:
       - "https://www.cincinnaticontradance.org/dance-schedule"
       - "https://cdss.org/event/saturday-contra-in-cincinnati/2027-01-09/"
-    start: "2027-01-09T19:30:00-05:00"
+    start: "2027-01-09T19:00:00-05:00"
     end: "2027-01-09T22:30:00-05:00"
     country: USA
     state: OH
@@ -51327,7 +51330,7 @@ events:
     links:
       - "https://muskegmusic.org/norwich-contra-dancing"
       - "https://cdss.org/event/norwich-vt-2nd-saturday-contradance/2027-01-09/"
-    start: "2027-01-09T19:30:00-05:00"
+    start: "2027-01-09T19:15:00-05:00"
     end: "2027-01-09T22:30:00-05:00"
     country: USA
     state: VT
@@ -51337,14 +51340,13 @@ events:
     workshop: true
     social: true
     callers:
-      - Nils Fredland
-      - Steve Zakon-Anderson
-      - Will Mentor
+      - David Millstone
     price: $10-$20
     organisation: Muskeg Music
-  - name: "The Tater Bugs in Lawrence, KS"
+  - name: Contra Dance
     details: "Join us on December 9th for an all-ages and inclusive contra dance in Lawrence, KS at Woodlawn Elementary School. 7:00 beginner’s lesson and 7:30 dance starts. Band: The Tater Bugs, caller is Josh Tucker. \nSliding scale starting at $8"
     links:
+      - "https://lawrencecontra.wordpress.com/"
       - "https://cdss.org/event/contra-dance-with-the-tater-bugs-in-lawrence-ks/"
     start: "2027-01-09T19:00:00-06:00"
     end: "2027-01-09T22:00:00-06:00"
@@ -51357,7 +51359,9 @@ events:
     social: true
     bands:
       - The Tater Bugs
-    price: $8
+    callers:
+      - Josh Tucker
+    price: $5-$15
     organisation: Lawrence Barn Dance Association
   - name: Oklahoma City Contra Dance
     details: Second and Fourth Saturdays join our regular Contra Dances in Oklahoma City!
@@ -51396,7 +51400,7 @@ events:
     links:
       - "https://www.tapestryfolkdance.org/contra"
       - "https://cdss.org/event/contra-dance-at-tapestry-folkdance-center/2027-01-09/"
-    start: "2027-01-09T20:00:00-06:00"
+    start: "2027-01-09T19:30:00-06:00"
     end: "2027-01-09T23:00:00-06:00"
     country: USA
     state: MN
@@ -51405,8 +51409,6 @@ events:
       - contra
     workshop: true
     social: true
-    callers:
-      - Beau Farmer
     price: $4-$15
     organisation: Tapestry Folkdance Center
   - name: 2nd Saturdays Contra Dance
@@ -51430,8 +51432,8 @@ events:
     links:
       - "https://nbcds.org/contra-dance/"
       - "https://cdss.org/event/san-rafael-contra-dance-lesson/2027-01-09/"
-    start: "2027-01-09T22:00:00-08:00"
-    end: "2027-01-10T01:00:00-08:00"
+    start: "2027-01-09T18:30:00-08:00"
+    end: "2027-01-09T22:00:00-08:00"
     country: USA
     state: CA
     city: San Rafael
@@ -51473,18 +51475,11 @@ events:
       - ecd
     workshop: true
     social: true
-    callers:
-      - Alex Deis-Lauby
-      - Daniel Popowich
-      - Dorothy Cummings
-      - Judi Rivkin
-      - Margaret Bary
-      - Orly Krasner
-      - Paul Ross
     organisation: North Jersey English Country Dancers
   - name: San Marcos Second Sunday Afternoon Contra Dance
     details: "All dances are taught and called… and danced to live music! \nBeginners Welcome!  No Partner Necessary! \nThis is a family friendly, fragrance-free event. \nAll dances held at United Campus Ministry, 510 N. Guadalupe, San Marcos, TX. \nBe sure to check our calendar on the TAADA website: We do not have a 2nd Sunday dance in December; instead we have a New Year’s Eve lunch potluck and dance."
     links:
+      - "https://sites.google.com/site/smcdtx/"
       - "https://cdss.org/event/san-marcos-tx-second-sunday-afternoon-contra-dance/2027-01-10/"
     start: "2027-01-10T13:00:00-06:00"
     end: "2027-01-10T16:00:00-06:00"
@@ -51495,6 +51490,7 @@ events:
       - contra
     workshop: false
     social: true
+    price: $10
     organisation: CDSS
   - name: Louisville English Country Dance
     details: Louisville English Country Dance meets on the 2nd and last Sundays of most months. Please check our website for details.
@@ -51510,13 +51506,14 @@ events:
       - ecd
     workshop: false
     social: true
+    price: $5
     organisation: Louisville English Country Dancers
   - name: English Country Dance
     details: "All are welcome to join us for another very fine afternoon of English Country Dance using mostly positional language. Spread the word and bring all your friends, family, and neighbors! 3:30 pm, Skills Session. Dance: 4:00 pm-6:00."
     links:
       - "https://oldfarmersball.com/english-country-dance/"
       - "https://cdss.org/event/asheville-sunday-afternoon-english-country-dance/2027-01-10/"
-    start: "2027-01-10T16:00:00-05:00"
+    start: "2027-01-10T15:30:00-05:00"
     end: "2027-01-10T18:00:00-05:00"
     country: USA
     state: NC
@@ -51525,10 +51522,13 @@ events:
       - ecd
     workshop: true
     social: true
+    price: $10-$12
     organisation: CDSS
-  - name: "Erik Hoffman Bon Voyage Party in Albany, CA"
+  - name: Erik Hoffman Bon Voyage Party
     details: "After over 30 years in the San Francisco Bay Area, Erik Hoffman is moving back to Santa Barbara.  \nHis contributions to traditional music and dance in our community include programming and managing the Berkeley contra, organizing community bands, calling contra, square & community dances throughout Northern California, teaching music privately and at the Freight, and teaching dance & music at Lark Camp, BACDS Family Week, SFFMC Camp Harmony, Walker Creek Music Camp, Valley of the Moon Scottish Fiddle Camp, and more. \nIn appreciation, BACDS and the SF Folk Music Club are throwing a big party on Sunday January 10, 2027 2:30pm-10pm at the Albany Veterans Memorial Building 1325 Portland Ave, Albany CA.   FREE! \n2:30pm-6:30pm Open jam sessions\n5:00pm – Vegetarian potluck\n7:00pm-10:00pm Contra dance – Cavalcade of Callers; open band led by Punch Party (Will Wheeler, Lisa Miklós-Illés, Peter Mellinger) \nDetails on our website \nA PDF of the flyer (available for printing and distributing at your local dances & gatherings) is available. Currently this web page contains only the flyer, but it may be expanded to include more information. \nJoin the Erik Bon Voyage email group for more info and to volunteer to help, coordinate potluck food, etc.—click “Join this group” or send an email to erik-bon-voyage+subscribe@bacds.groups.io \nRSVP and share the Facebook invitation"
     links:
+      - "https://bacds.org/series/contra/berkeley_wed/"
+      - "https://bacds.org/events/erikbonvoyage2027/"
       - "https://cdss.org/event/erik-hoffman-bon-voyage-party-in-albany-ca/"
     start: "2027-01-10T14:30:00-08:00"
     end: "2027-01-10T22:00:00-08:00"
@@ -51539,8 +51539,9 @@ events:
       - contra
     workshop: false
     social: true
-    callers:
-      - Erik Hoffman
+    bands:
+      - Punch Party
+    price: free
     organisation: Bay Area Country Dance Society
   - name: Culver City ECD
     details: "English Country Dance with live musicians in the afternoon on the Westside of Los Angeles. No partner required. Masks optional. Preregistration requested. \n$20 (sliding scale)"
@@ -51572,6 +51573,7 @@ events:
       - contra
     workshop: false
     social: true
+    price: $15-$20
     organisation: Hayward Contra
   - name: English Country Dance at Tapestry Folkdance Center
     details: "Every Sunday \nSmall Studio\n7:00 – 9:00 pm \n\n\n\n\n\n\n\n2nd Sunday of the Month\nLive Music with Anytime English Players | 6:30 – 9:00 pm \n​Cost:\n​Recorded Music:  $12 General Admission | $9 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\nLive Music: $15 General Admission | $12 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\n\n​“Pay What You Choose” first seven days of every month (1st through the 7th) – Newcomers especially encouraged to attend! \n\n\n\n\n\n\n\nEnglish country dancing is an accessible social dance form with a history going back several centuries. This is the dancing of Queen Elizabeth I, of Jane Austen, and a living tradition that inspires musical compositions and choreographies today. The music can be stately or spritely, traditional or modern, recorded or live. It is danced with simple walking or skipping steps in time to the music. All dances are taught and are usually done in “long-ways sets” with partners facing in lines down the hall. After a walk-through, the easy-to-learn figures are called throughout the dance as you interact with other couples in your set and then move on to the next and repeat.\n​\nYou can come by yourself and be assured of dancing throughout the evening, since our tradition is to welcome and teach beginners and change partners for each dance. Anyone can invite anyone else to dance, regardless of gender or experience.  English country dance will satisfy your wish for pleasurable exercise, a warm social community, mental stimulation, or even transcendent aesthetic experiences. We invite you to join us!"
@@ -51588,7 +51590,10 @@ events:
     workshop: false
     social: true
     bands:
-      - Anytime English Players
+      - Cardamom
+    callers:
+      - Mickey Farmer
+      - Midge Olsen
     price: $4-$15
     organisation: Tapestry Folkdance Center
   - name: Gainesville English Country Dance
@@ -51622,6 +51627,7 @@ events:
       - contra
     workshop: true
     social: true
+    price: $5-$10
     organisation: Knoxville Contra Dance
   - name: Nashville Monday Night English Country Dance Class
     details: "Sevier Park Community Center. Parking and entrance to the building are at 3021 Lealand Lane. \nNote: Sevier Park Community Center is closed on Government Holidays. If in doubt, call 615-862-8466 (Park Office) to check. \nWe welcome experienced and beginning dancers. This is an excellent opportunity for beginners. \nCost: free. \nNo registration is required. Please sign in at the front desk when you enter."
@@ -51660,7 +51666,7 @@ events:
     links:
       - "https://www.cincinnaticontradance.org/dance-schedule"
       - "https://cdss.org/event/monday-night-contra/2027-01-11/"
-    start: "2027-01-11T19:30:00-05:00"
+    start: "2027-01-11T19:00:00-05:00"
     end: "2027-01-11T21:30:00-05:00"
     country: USA
     state: OH
@@ -51676,7 +51682,7 @@ events:
     links:
       - "https://www.chicagobarndance.org/calendar/"
       - "https://cdss.org/event/chicago-contra-dance/2027-01-11/"
-    start: "2027-01-11T19:00:00-06:00"
+    start: "2027-01-11T18:30:00-06:00"
     end: "2027-01-11T21:40:00-06:00"
     country: USA
     state: IL
@@ -51692,7 +51698,7 @@ events:
     links:
       - "https://www.louisvillecountrydancers.org/dance-with-us-1"
       - "https://cdss.org/event/louisville-contra-dance/2027-01-11/"
-    start: "2027-01-11T20:00:00-05:00"
+    start: "2027-01-11T19:30:00-05:00"
     end: "2027-01-11T22:30:00-05:00"
     country: USA
     state: KY
@@ -51703,6 +51709,7 @@ events:
     social: true
     bands:
       - Monday Night All Stars
+    price: $5-$10
     organisation: Louisville Country Dancers
   - name: English Country Dance for all
     details: "Join us on Tuesdays in the West Village for a friendly evening of social dance. Our programs include early dances circa 1651 to contemporary choreographies. English Country Dance (ECD) has been enjoyed by the likes of Jane Austen and Thomas Jefferson, and you are invited to join in the pleasures of this community social dance. English dances and their tunes vary from elegant to energetic and from stately to boisterous, and you will experience all these facets of English Country Dance in an evening as you dance to live music. You can see many examples of ECD at Childgrove on YouTube. \nNewcomers are always welcome at CDNY, where all dances are taught. A skills session is offered after the third dance of the evening for English Country dances. If you choose to participate, you will receive more in-depth teaching of terms and dance figures, then rejoin the group. \nThe steps are simple: generally walking or skipping. You can come by yourself and be assured of dancing throughout the evening, since our tradition is to change partners for each dance. Anyone can invite anyone else to dance, regardless of gender or experience. ECD will satisfy your wish for an artistic outlet, pleasurable exercise, a warm social community, mental stimulation, and transcendent aesthetic experiences. We invite you to join us! \nAdmission to our dances is on a sliding scale: \nMembers: $15-20; \nNon-members: $20-25; \nFull-time Students: $10"
@@ -51725,22 +51732,23 @@ events:
     links:
       - "https://parkavenuecontra.org/"
       - "https://cdss.org/event/park-avenue-contra-swarthmore-pa/2027-01-12/"
-    start: "2027-01-12T19:30:00-05:00"
+    start: "2027-01-12T19:15:00-05:00"
     end: "2027-01-12T21:30:00-05:00"
     country: USA
     state: PA
     city: Swarthmore
     styles:
       - contra
-    workshop: false
+    workshop: true
     social: true
+    price: $1-$15
     organisation: Jenny Beer
   - name: Saint Louis Queer Contra
     details: "Come on out to Saint Louis Queer Contra \nSecond Tuesdays 7-9 pm (Lesson 6:45) at Focal Point – 2720 Sutton, Maplewood, MO\nOne of the most wholesome, friendly, and affirming things to do in St. Louis! \nAll dances taught, non-gendered calling, live music – no partner or experience needed."
     links:
       - "https://www.shedances.org/"
       - "https://cdss.org/event/saint-louis-queer-contra/2027-01-12/"
-    start: "2027-01-12T19:00:00-06:00"
+    start: "2027-01-12T18:45:00-06:00"
     end: "2027-01-12T21:00:00-06:00"
     country: USA
     state: MO
@@ -51749,6 +51757,7 @@ events:
       - contra
     workshop: true
     social: true
+    price: $10
     organisation: SheDances
   - name: Stellar Days & Nights
     details: "4-day Music & Dance camp in the Colorado Rockies—with cozy log cabins, chef meals & hot springs. \nMostly Contra, plus English Country. Couples dance, Singing, Workshops, Music jams. \nBuena Vista, CO. Ride shares to/from Denver. \nCallers: Gaye Fifer & Wendy Graham\nMusic by: Supertrad with Sam Bartlett, Eric Schedler, Owen Morrison & Dave Langford"
