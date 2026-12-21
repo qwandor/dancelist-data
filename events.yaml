@@ -339960,6 +339960,23 @@ events:
     price: £5-£8
     organisation: EuroBal Wessex
     source: events/uk/eurobal_wessex.yaml
+  - name: Grand Bal
+    links:
+      - "https://fienta.com/grand-bal-with-trio-meunier-villeneuve"
+      - "https://londonbalfolk.org.uk/"
+    start: "2027-01-08T19:00:00+00:00"
+    end: "2027-01-08T23:00:00+00:00"
+    country: UK
+    city: London
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    bands:
+      - Trio Meunier-Villeneuve
+    price: £11-£19
+    organisation: London Balfolk
+    source: events/uk/london_balfolk.yaml
   - name: Balfolk at Cinex
     details: Ball
     links:
