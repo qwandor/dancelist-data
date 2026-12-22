@@ -338413,7 +338413,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5307"
+      - "https://folkbalbende.be/event/5312"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -339780,7 +339780,7 @@ events:
     organisation: Hordaringen  i  Oslo
     source: events/norway/bls.yaml
   - name: Socialles 397 - Mazurka basis
-    details: "Deze donderdag 7 januari is het socialles 397 in Rotterdam.\r\n\r\nTijdens deze les zal René van den Heuvel ons de basis leren van de mazurka: voor velen misschien wel de mooiste dans, maar in het begin soms niet de makkelijkste! \r\n\r\nDeze les is een goede start, en als je al langer danst kan je uiteraard ook overwegen om een keer de andere rol (leiden/volgen) te oefenen.\r\n\r\n---In principe is er dit seizoen elke donderdag een socialles, behalve tijdens schoolvakanties.---"
+    details: "Deze donderdag 7 januari is het socialles 397 in Rotterdam.\r\n\r\nTijdens deze les zal René van den Heuvel ons de basis leren van de mazurka: voor velen misschien wel de mooiste dans, maar in het begin soms niet de makkelijkste! \r\n\r\nDeze les is een goede start, en als je al langer danst kan je uiteraard ook overwegen om een keer de andere rol (leiden/volgen) te oefenen.\r\n\r\nNa de les komt het duo Gilbert (diatonische accordeon) en Aisha (viool) voor ons spelen. Ze spelen veel bekende dansen, zoals wals en jig, maar ook minder bekende dansen zoals wals écossaisse en onregelmatige walsen."
     links:
       - "https://www.plug.events/event/socialles-397-rotterdam-mazurka-basis832"
       - "https://www.facebook.com/events/1645343837275271/"
@@ -339792,6 +339792,8 @@ events:
       - balfolk
     workshop: true
     social: true
+    bands:
+      - Duo Gilbert-Aisha
     price: €7.50
     organisation: Balfolk Zuid-Holland
     source: events/netherlands/plug_balfolk.yaml
@@ -341307,6 +341309,40 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: English Country Dance for All
+    details: "English Country Dance. All levels welcome, newcomers through advanced dancers. Skills session at 6:15 pm. Occasional live music. Please bring clean, soft-soled shoes and a sunny disposition."
+    links:
+      - "https://oldfarmersball.com/english-country-dance/"
+      - "https://cdss.org/event/asheville-english-country-dance-for-all/2027-01-13/"
+    start: "2027-01-13T18:15:00-05:00"
+    end: "2027-01-13T20:30:00-05:00"
+    country: USA
+    state: NC
+    city: Asheville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    price: free
+    organisation: CDSS
+    source: events/usa/cdss.yaml
+  - name: English Country Dance at Guiding Star Grange
+    details: "Join us in Greenfield for an evening of English Country Dancing. Lively, elegant, and fun: English country dances from 1650 to today, with a rotating cast of stellar musicians and callers.   \nCost: $10-$20, sliding scale. \nSee venue website for this month’s details and Covid policy."
+    links:
+      - "https://www.guidingstargrange.org/events.html"
+      - "https://cdss.org/event/second-fourth-wednesday-english-country-dance-at-guiding-star-grange/2027-01-13/"
+    start: "2027-01-13T19:00:00-05:00"
+    end: "2027-01-13T21:30:00-05:00"
+    country: USA
+    state: MA
+    city: Greenfield
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    price: $10-$20
+    organisation: Graham Christian
+    source: events/usa/cdss.yaml
   - name: Nordic Dances
     details: "Room 1 in the Blue Bldg<br> <br>In this series we will go over Valdresspringar, Hallingspringar, and Finnskogspols for the Vinterdans and Springdans workshops.  We will also review dances taught recently and requests.   <br><br><span>Singles and couples are welcome. We change partners frequently, and anybody can do either role. </span>Bring clean shoes to change into, with smooth soles and low flat heels for easy turning. <br><br>The cost is $10 (Skandia members) / $12 for non-members.  <span>For the 5-week series:  $40 for Skandia members / $45 for non-members </span><br>Send any questions to <a href=\"mailto:lisa@hambo.us\" target=\"_blank\">lisa@hambo.us</a> or 206-258-2580."
     links:
@@ -342419,11 +342455,12 @@ events:
     organisation: TryContra
     source: events/usa/trycontra.yaml
   - name: Revel Contra
-    details: "Join us for our contra dance with Bearded Dragons with calling from Louise Siddons.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-01/\nhttps://www.facebook.com/events/4040938946048240/"
+    details: "Join us for our contra dance with Bearded Dragons with calling from Louise Siddons.\n\nDoors open at 6pm, beginner lesson is at 6:30pm, and dancing is from 7pm to 10pm\n\nTickets are available on the door. The prices are £26 for supporters, £16 regular, and £10 community rate. You can pay with card or cash.\n\nhttps://revelcontra.uk/events/2027-01/\nhttps://www.facebook.com/events/4040938946048240/\nhttps://fienta.com/revel-23-jan"
     links:
       - "https://revelcontra.uk/events/2027-01/"
       - "https://www.plug.events/event/revel-contra-dance"
       - "https://www.facebook.com/events/4040938946048240/"
+      - "https://fienta.com/revel-23-jan"
     start: "2027-01-23T18:00:00+00:00"
     end: "2027-01-23T22:00:00+00:00"
     country: UK
@@ -348445,6 +348482,20 @@ events:
       - Folkinger
     organisation: Spreefolk e.V.
     source: events/germany/spreefolk.yaml
+  - name: Ceilidh Club
+    links:
+      - "https://ceilidhclub.com/event/london-ceilidh-club-9-4-27-cecil-sharp-house/"
+    start: "2027-04-09T20:00:00+01:00"
+    end: "2027-04-09T23:00:00+01:00"
+    country: UK
+    city: London
+    styles:
+      - s-ceilidh
+    workshop: false
+    social: true
+    price: £21-£27
+    organisation: London Ceilidh Club
+    source: events/uk/ceilidh_club.yaml
   - name: PigTown Fling
     details: "Cincinnati Contra Dancers invite you to PigTown Fling Contra Dance Weekend! \nDance to the music of two phenomenal bands: Faux Paws & Stomp Rocket \n+ Fantastic Callers:  \n\nSteve Zakon-Anderson \nDugan Murphy\nEmily Rush\n\nSound: Ed Howe \nMusicians’ Jams Galore; Workshops \nDelicious Catered Meals from Local Caterer! Lunch Saturday, Sunday Brunch!"
     links:
@@ -352004,6 +352055,23 @@ events:
     price: £5-£17
     organisation: London Barndance Company
     source: events/uk/london_barndance.yaml
+  - name: Bal Folk
+    details: "Workshop für Einsteiger 13:00-15:00,Workshop für Fortgeschrittene 15:30-17:30, Bal Folk 18:00-22:00"
+    links:
+      - "https://danzamol.de/balfolkstanzfeste/"
+      - "https://kalender.digital/574d155c91900caea879/event/4774116326"
+    start: "2027-10-10T13:00:00+02:00"
+    end: "2027-10-10T22:00:00+02:00"
+    country: Germany
+    city: Ehningen
+    styles:
+      - balfolk
+    workshop: true
+    social: true
+    bands:
+      - Duo Montanaro-Cavez
+    organisation: Danzamol.e.V.
+    source: events/germany/kalender.yaml
   - name: Englefield Green contra dance
     links:
       - "https://www.ashfordfolkdancers.org.uk/contra_dances/"
