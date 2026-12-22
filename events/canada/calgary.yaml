@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../events_schema.json
+events:
+  - name: Calgary Contra Dance
+    details: Friendly good-sized contra dance community with opportunity for new callers and mentorship.
+    links:
+      - "https://calgarycontradance.weebly.com/calendar.html"
+      - "https://www.facebook.com/events/1504611145071005/"
+    start: "2027-01-09T19:00:00-07:00"
+    end: "2027-01-09T22:00:00-07:00"
+    country: Canada
+    state: Alberta
+    city: Calgary
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Mercat Cross
+    callers:
+      - Leslie Gotfrit
+      - Taco Van Leperen
+    price: $15-$25
+    organisation: Calgary Contra Dance
