@@ -35909,50 +35909,40 @@ events:
     workshop: false
     social: true
     organisation: ~
-  - name: Folkbal
+  - name: Nieuwjaarsbal
     details: Ball
     links:
-      - "https://www.canardfolk.be/agenda/"
       - "https://www.gcdewildeman.be/programma/brabants-volksorkest-nieuwjaarsbal"
       - "https://folkbalbende.be/event/5314"
     start: "2027-01-23T19:00:00+01:00"
-    end: "2027-01-23T20:15:00+01:00"
+    end: "2027-01-23T23:30:00+01:00"
     country: Belgium
-    city: Herent
+    city: Leuven
     styles:
       - balfolk
     workshop: true
     social: true
     bands:
       - Brabants Volksorkest
+    price: €3-€15
     organisation: ~
   - name: Stage Musicalité et Groove dans la Danse
     details: Course
     links:
       - "https://eledanse.be/event/stage-musicalite-groove/"
-      - "https://folkbalbende.be/event/5315"
-    start: "2026-10-03T10:30:00+02:00"
-    end: "2026-10-03T17:30:00+02:00"
-    country: Belgium
-    city: Genval
-    styles:
-      - balfolk
-    workshop: true
-    social: false
-    organisation: EléDanse ASBL
-  - name: Stage Musicalité et Groove dans la Danse
-    details: Course
-    links:
-      - "https://eledanse.be/event/stage-musicalite-groove/"
+      - "https://eledanse.be/event/bal-kourander/"
       - "https://folkbalbende.be/event/5315"
     start: "2027-01-23T10:30:00+01:00"
-    end: "2027-01-23T17:30:00+01:00"
+    end: "2027-01-23T22:00:00+01:00"
     country: Belgium
     city: Genval
     styles:
       - balfolk
     workshop: true
-    social: false
+    social: true
+    bands:
+      - Kouran Der
+    price: €15-€65
     organisation: EléDanse ASBL
   - name: 34e Réveillon Rêve Folk
     details: Thème Fées et Mages
