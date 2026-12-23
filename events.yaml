@@ -338412,7 +338412,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5317"
+      - "https://folkbalbende.be/event/5320"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -339931,8 +339931,9 @@ events:
   - name: Baleynbal
     details: Ball
     links:
-      - "https://tey.be/programma/2027/01/08/nieuwjaarsheyppening"
+      - "https://www.tey.be/programma/2027/01/08/nieuwjaarsheyppening"
       - "https://folkbalbende.be/event/5028"
+      - "https://www.facebook.com/events/1885403185797461"
     start: "2027-01-08T20:00:00+01:00"
     end: "2027-01-08T23:00:00+01:00"
     country: Belgium
@@ -340539,6 +340540,23 @@ events:
     social: true
     price: $4-$15
     organisation: Tapestry Folkdance Center
+    source: events/usa/cdss.yaml
+  - name: Houston Contra Dance
+    details: "Houston Area Traditional Dance Society (HATDS) hosts contra dances on the 2nd and 4th Saturdays of most months at First Lutheran Church, 1311 Holman Street, Houston, TX 77004. \nDancing starts at 7:30 pm and goes until 10:30 pm. \nPrices:\n$5 for anyone 18-30\n$10 for members over 30\n$15 for non-members \nWe dance to live music. Entry costs pay the rent and the band."
+    links:
+      - "https://hatds.org/"
+      - "https://cdss.org/event/houston-contra-dance/2027-01-09/"
+    start: "2027-01-09T19:30:00-06:00"
+    end: "2027-01-09T22:30:00-06:00"
+    country: USA
+    state: TX
+    city: Houston
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $5-$15
+    organisation: Houston Area Traditional Dance Society
     source: events/usa/cdss.yaml
   - name: Calgary Contra Dance
     details: Friendly good-sized contra dance community with opportunity for new callers and mentorship.
@@ -341634,6 +341652,23 @@ events:
       - Wendy Graham
     organisation: Arkansas Valley Music and Dance
     source: events/usa/cdss.yaml
+  - name: Mountain City Contra Dance
+    details: "Georgia’s northernmost contra dance! All ages welcome. Lesson at 6:30pm. Dance at 7pm. Live music. No partner or experience needed. All ages welcome. Suggested donation of $5-15."
+    links:
+      - "https://mountaincityplayhouse.com/events/"
+      - "https://cdss.org/event/mountain-city-contra-dance/2027-01-15/"
+    start: "2027-01-15T18:30:00-05:00"
+    end: "2027-01-15T21:00:00-05:00"
+    country: USA
+    state: GA
+    city: Clayton
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$15
+    organisation: Mountain City Playhouse
+    source: events/usa/cdss.yaml
   - name: English Country Dancing
     details: "We invite you to dance with us on the third Friday of every month at Luray United Methodist Church. Parking behind the adjacent bank building. It’s free and open to the public; most appropriate for people 10 years old and up; no experience needed; no partner needed. Wear casual clothes and comfortable shoes. \nTom Mack is the caller and we dance to recorded music enjoying dances from the 1700’s and 1800’s: lines, circles and squares. \nHealth issues: If you feel sick, stay home."
     links:
@@ -341652,6 +341687,84 @@ events:
       - Tom Mack
     price: free
     organisation: Shenandoah Valley Civil War Era Dancers
+    source: events/usa/cdss.yaml
+  - name: Gainesville Old Time Dance Society Contra Dance
+    details: "The Mystic Gorillas are: \n\nRoger Eudy on guitar\nBuz Sibley on fiddle \nLloyd Baldwin on banjo and fiddle \n\nSchedule:  \n\n6:00pm – 7:00 – Setup\n7:00pm – 9:45pm – Introductory workshop & Contra Dance\n9:45 – 10:15pm — Cleanup\n\nSuggested Donation: \n\n$10 (ages 26+)\n$5 (ages 16-25)\nDancers ages 15 & under get in FREE when accompanied by an adult.\n\n\nPlease bring your own non-alcoholic beverage.\nThis is a friendly welcoming recreational activity and all are welcome.\nNo partner or experience is necessary.\nContra dancing is fun and we’ll teach you how.\nNo special dress is required.\nWear comfortable, casual attire & soft-soled non-marking shoes.\nSmoking and/or alcoholic beverages are not allowed at our dances."
+    links:
+      - "https://godsdance.org/"
+      - "https://cdss.org/event/contra-dance-with-alice-raibourn-the-mystic-gorillas/2027-01-15/"
+    start: "2027-01-15T19:00:00-05:00"
+    end: "2027-01-15T22:00:00-05:00"
+    country: USA
+    state: FL
+    city: Gainesville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - "Katie's Contradiction"
+    callers:
+      - Jonathan King
+    price: $5-$10
+    organisation: Gainesville Oldtime Dance Society (GODS)
+    source: events/usa/cdss.yaml
+  - name: Rivanna Contra Dance
+    details: "We dance every third Friday night at the beautiful Greenwood Community Center, in Crozet, VA, just west of Charlottesville. We welcome beginners! \nDance roles at the Rivanna Contra Dance are gender-free. Masks optional. Intro lesson starts at 7:00; dance begins at 7:30. Admission is pay as you can, with $10-20 recommended."
+    links:
+      - "https://rivannacontra.org/"
+      - "https://cdss.org/event/rivanna-contra-dance-2/2027-01-15/"
+    start: "2027-01-15T19:00:00-05:00"
+    end: "2027-01-15T22:00:00-05:00"
+    country: USA
+    state: VA
+    city: Crozet
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Afton Crossing
+    callers:
+      - Kappy Laning
+    price: $10-$20
+    organisation: Albemarle Chapter of the Country Dance & Song Society (ACCDSS)
+    source: events/usa/cdss.yaml
+  - name: 3rd Friday Contra Dance
+    details: Lively monthly dance in Historic Old Mesilla with local and regional bands and callers. September through May. Refreshments provided!
+    links:
+      - "https://www.snmmds.org/snmmds-schedule.html"
+      - "https://cdss.org/event/3rd-friday-contra-dance-in-old-mesilla/2027-01-15/"
+    start: "2027-01-15T19:15:00-07:00"
+    end: "2027-01-15T22:00:00-07:00"
+    country: USA
+    state: NM
+    city: Mesilla
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $8-$10
+    organisation: Southern NM Music and Dance
+    source: events/usa/cdss.yaml
+  - name: Friday Night English Dance
+    details: "For details about venue, callers, or musicians, please go to our website, or email ecd-chair@portlandcountrydance.org \nSliding scale: $7 – $20."
+    links:
+      - "https://portlandcountrydance.org/calendar/?mc_id=6729"
+      - "https://cdss.org/event/pcdc-friday-night-english-dance-2/2027-01-15/"
+    start: "2027-01-15T19:30:00-08:00"
+    end: "2027-01-15T22:30:00-08:00"
+    country: USA
+    state: OR
+    city: Portland
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - David Macemon
+    price: $7-$20
+    organisation: Portland Country Dance Community
     source: events/usa/cdss.yaml
   - name: Skandia Third Friday dance LIVE
     details: "<span><b> </b></span><br><br><p>Jerry and Judy will prepare us for Vinterdans by teaching Valdresspringar from Norway.  This is a fun and energetic dance done to mesmerizing music. </p><p> See <a href=\"https://www.youtube.com/watch?v=QBdyC5JXthA\" target=\"_blank\">https://www.youtube.com/watch?<wbr />v=QBdyC5JXthA</a></p><br>We are delighted to have 2 bands performing for us on the 3rd Friday, Karusellen and Hale Bill & the Bopps!<br><span><br></span><br><span>Led by Phil Wilkinson, Karusellen (aka The Pony Band) has been playing since 2016. Karusellen started as a group for those who wanted to play traditional Scandinavian dance music, whether beginners or beyond. They are comprised of musicians that love to play music in the Greater Seattle area, and especially for dancing!</span><br><span><br></span><br><span><span><span>Music for the evening’s second half will be provided by Hale Bill & the Bopps.  You’ll hear a galaxy of bygdedans and gammaldans tunes for your dancing pleasure played on a constellation of fiddles, nyckelharpa, cittra, keyboard and vocals. Expect a starry performance from five musicians who have played together for decades, appearing at numerous latitudes--Pacific Northwest and beyond.  Enjoy, but make sure to try and keep your feet from flying out of your shoes in an attempt to reach orbit above the dance floor!</span></span></span><br><span><b> </b></span><br><span><b>Skandia members, $10; nonmembers, $15; kids, free  The price of admission includes a free dance class.</b></span>"
@@ -343330,6 +343443,23 @@ events:
     price: £7-£15
     organisation: Contrabridge
     source: events/uk/contrabridge.yaml
+  - name: Balfolk Stroud
+    details: Les Tontons Flingeurs presented by Balfolk Stroud Â£10
+    links:
+      - "https://balfolkstroud.uk/cps/gigs/danielsteveandco-db25a5.php"
+    start: "2027-01-30T19:30:00+00:00"
+    end: "2027-01-30T22:30:00+00:00"
+    country: UK
+    city: Stroud
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Les Tontons Flingeurs
+    price: £10
+    organisation: Balfolk Stroud
+    source: events/uk/stroud.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-30-1-27-cecil-sharp-house/"
@@ -343465,23 +343595,6 @@ events:
     price: 100-200 NOK
     organisation: BLS
     source: events/norway/bls.yaml
-  - name: Balfolk Stroud
-    details: Les Tontons Flingeurs presented by Balfolk Stroud Â£10
-    links:
-      - "https://balfolkstroud.uk/cps/gigs/danielsteveandco-db25a5.php"
-    start: "2027-01-31T19:30:00+00:00"
-    end: "2027-01-31T22:30:00+00:00"
-    country: UK
-    city: Stroud
-    styles:
-      - balfolk
-    workshop: false
-    social: true
-    bands:
-      - Les Tontons Flingeurs
-    price: £10
-    organisation: Balfolk Stroud
-    source: events/uk/stroud.yaml
   - name: Dance Class Level 1
     details: Course
     links:
@@ -345295,6 +345408,25 @@ events:
       - Duo Thézé-Grimault
     organisation: Folktanz Dresden e.V.
     source: events/germany/dresden.yaml
+  - name: Bal Folk Guidé
+    details: Ball
+    links:
+      - "https://www.canardfolk.be/agenda/"
+      - "https://folkbalbende.be/event/5318"
+      - "https://www.facebook.com/events/1959584825205206"
+    start: "2027-02-20T20:30:00+01:00"
+    end: "2027-02-20T23:00:00+01:00"
+    country: Belgium
+    city: Pont-à-Celles
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Folk à Donf
+    price: €15
+    organisation: ~
+    source: events/belgium/folkbalbende.yaml
   - name: ruffContra
     links:
       - "https://ruffceilidhs.org/"
