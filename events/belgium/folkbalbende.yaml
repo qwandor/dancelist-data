@@ -28838,7 +28838,6 @@ events:
   - name: Baleynbal
     details: Ball
     links:
-      - "https://www.canardfolk.be/agenda/"
       - "https://www.tey.be/programma/2027/01/08/nieuwjaarsheyppening"
       - "https://folkbalbende.be/event/5028"
       - "https://www.facebook.com/events/1885403185797461"
@@ -35946,14 +35945,14 @@ events:
       - Kouran Der
     price: €15-€65
     organisation: EléDanse ASBL
-  - name: Folkbal
+  - name: Bal Folk Guidé
     details: Ball
     links:
       - "https://www.canardfolk.be/agenda/"
       - "https://folkbalbende.be/event/5318"
       - "https://www.facebook.com/events/1959584825205206"
-    start_date: 2027-02-20
-    end_date: 2027-02-20
+    start: "2027-02-20T20:30:00+01:00"
+    end: "2027-02-20T23:00:00+01:00"
     country: Belgium
     city: Pont-à-Celles
     styles:
@@ -35962,6 +35961,7 @@ events:
     social: true
     bands:
       - Folk à Donf
+    price: €15
     organisation: ~
   - name: 34e Réveillon Rêve Folk
     details: Thème Fées et Mages
