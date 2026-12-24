@@ -35963,15 +35963,14 @@ events:
       - Folk à Donf
     price: €15
     organisation: ~
-  - name: Folkbal
+  - name: Queimada
     details: Ball
     links:
-      - "https://www.canardfolk.be/agenda/"
       - "https://muziekpublique.be/concerts/20270130queimada_philippeplardbrunoletron/"
       - "https://folkbalbende.be/event/5321"
       - "https://www.facebook.com/events/1926247938391607"
-    start_date: 2027-01-30
-    end_date: 2027-01-30
+    start: "2027-01-30T19:00:00+01:00"
+    end: "2027-01-30T23:59:00+01:00"
     country: Belgium
     city: Brussels
     styles:
@@ -35979,10 +35978,11 @@ events:
     workshop: true
     social: true
     bands:
-      - Philippe Plard
+      - Duo Philippe Plard
       - Initium
       - A Contrabanda
-    organisation: ~
+    price: €11-€19
+    organisation: Muziekpublique
   - name: 34e Réveillon Rêve Folk
     details: Thème Fées et Mages
     links:
