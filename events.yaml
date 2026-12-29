@@ -338412,7 +338412,7 @@ events:
     details: Thème Fées et Mages
     links:
       - "https://www.canardfolk.be/agenda/"
-      - "https://folkbalbende.be/event/5326"
+      - "https://folkbalbende.be/event/5328"
     start: "2026-12-31T19:00:00+01:00"
     end: "2027-01-01T01:00:00+01:00"
     country: Belgium
@@ -340017,6 +340017,22 @@ events:
       - Folk à Donf
     organisation: Folknam Musique Trad
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: Jane Usher"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-01-08T19:45:00+00:00"
+    end: "2027-01-08T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Jane Usher
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-8-1-27-cecil-sharp-house/"
@@ -341660,6 +341676,24 @@ events:
     price: donation
     organisation: ~
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: Colin Hume and the Friday Folk Band"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-01-15T19:45:00+00:00"
+    end: "2027-01-15T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    bands:
+      - Friday Folk Band
+    callers:
+      - Colin Hume
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Knees Up Cecil Sharp
     links:
       - "https://www.kneesupcecilsharp.co.uk/programme.html"
@@ -342442,6 +342476,26 @@ events:
     price: $20
     organisation: Valley Area English Regency Society
     source: events/usa/cdss.yaml
+  - name: English Country Dance at Tapestry Folkdance Center
+    details: "Every Sunday \nSmall Studio\n7:00 – 9:00 pm \n\n\n\n\n\n\n\n2nd Sunday of the Month\nLive Music with Anytime English Players | 6:30 – 9:00 pm \n​Cost:\n​Recorded Music:  $12 General Admission | $9 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\nLive Music: $15 General Admission | $12 Tapestry Member | $8 Young Adult (Ages 18-30) | $4 Youth (Ages 10-17) | Under 10 – Free\n\n​“Pay What You Choose” first seven days of every month (1st through the 7th) – Newcomers especially encouraged to attend! \n\n\n\n\n\n\n\nEnglish country dancing is an accessible social dance form with a history going back several centuries. This is the dancing of Queen Elizabeth I, of Jane Austen, and a living tradition that inspires musical compositions and choreographies today. The music can be stately or spritely, traditional or modern, recorded or live. It is danced with simple walking or skipping steps in time to the music. All dances are taught and are usually done in “long-ways sets” with partners facing in lines down the hall. After a walk-through, the easy-to-learn figures are called throughout the dance as you interact with other couples in your set and then move on to the next and repeat.\n​\nYou can come by yourself and be assured of dancing throughout the evening, since our tradition is to welcome and teach beginners and change partners for each dance. Anyone can invite anyone else to dance, regardless of gender or experience.  English country dance will satisfy your wish for pleasurable exercise, a warm social community, mental stimulation, or even transcendent aesthetic experiences. We invite you to join us!"
+    links:
+      - "https://www.tapestryfolkdance.org/english-country-dance"
+      - "https://cdss.org/event/english-country-dance-at-tapestry-folkdance-center-3/2027-01-17/"
+    start: "2027-01-17T18:30:00-06:00"
+    end: "2027-01-17T21:00:00-06:00"
+    country: USA
+    state: MN
+    city: Minneapolis
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Hollie Benton
+      - Midge Olsen
+    price: $4-$12
+    organisation: Tapestry Folkdance Center
+    source: events/usa/cdss.yaml
   - name: Dance Class Level 1
     details: Course
     links:
@@ -342569,6 +342623,111 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Gainesville English Country Dance
+    details: "This is an open dance group. No experience, special dress or partner needed. Every Monday we dance the dances from Jane Austen period to those being written today. \nWe dance at the United Church of Gainesville, 1624 NW 5th Avenue, Gainesville, FL. \nLesson at 6:00 pm. Dance from 6:30 – 8:30. \nLive music by Hoggetowne Fancy. \nCost is $5 for the room and a similar amount for the band. \nWe have a very welcoming and helpful group."
+    links:
+      - "https://cdss.org/event/english-country-dance-on-mondays-in-gainesville/2027-01-18/"
+    start: "2027-01-18T18:00:00-05:00"
+    end: "2027-01-18T20:30:00-05:00"
+    country: USA
+    state: FL
+    city: Gainesville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    bands:
+      - Hoggetowne Fancy
+    price: $10
+    organisation: Gainesville English Country Dance
+    source: events/usa/cdss.yaml
+  - name: Cincinnati Monday Night Contra
+    details: "Cincinnati Contra Dance Local dancing at the Wyoming Arts Center \nMonday dances start at 7:30 pm with a free intro session at 7:00 pm. The dances run from 7:30 pm to 9:30 pm. \nSuggested donation:\n$2 Full time students\nChildren 12 & under free\n$5 Adults\nAll are welcome! \nAny donation is much appreciated to help sustain our dance.\nLarger donations can be tax deductible if you inform Larry Lankford, CCD"
+    links:
+      - "https://www.cincinnaticontradance.org/dance-schedule"
+      - "https://cdss.org/event/monday-night-contra/2027-01-18/"
+    start: "2027-01-18T19:00:00-05:00"
+    end: "2027-01-18T21:30:00-05:00"
+    country: USA
+    state: OH
+    city: Wyoming
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $2-$5
+    organisation: Cincinnati Contra Dance
+    source: events/usa/cdss.yaml
+  - name: Knoxville Monday Night Contra
+    details: "Contra dancing to live music every Monday evening in Knoxville, TN. The dance begins at 7:30 with a lesson for new folks starting at 7:00. Everyone welcome."
+    links:
+      - "https://www.knoxvillecontra.org/schedule"
+      - "https://cdss.org/event/knoxville-monday-night-contra/2027-01-18/"
+    start: "2027-01-18T19:00:00-05:00"
+    end: "2027-01-18T22:30:00-05:00"
+    country: USA
+    state: TN
+    city: Knoxville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$10
+    organisation: Knoxville Contra Dance
+    source: events/usa/cdss.yaml
+  - name: Chicago Contra Dance
+    details: "The Chicago Barn Dance Company sponsors and supports contra dance, traditional square dance, and old-time music in the Chicago area. Our dances are held every Monday night, except holidays, in the beautiful fourth-floor Erin Ballroom at Chicago’s Irish American Heritage Center. The dance venue is near the Montrose Blue Line stop, or you can park in the large FREE parking lot on site. \nAdmission is $7-$10 for adults, $5 for seniors and students. Come at 6:30pm if you would like a beginner/refresher lesson."
+    links:
+      - "https://www.chicagobarndance.org/calendar/"
+      - "https://cdss.org/event/chicago-contra-dance/2027-01-18/"
+    start: "2027-01-18T18:30:00-06:00"
+    end: "2027-01-18T21:40:00-06:00"
+    country: USA
+    state: IL
+    city: Chicago
+    styles:
+      - contra
+    workshop: true
+    social: true
+    price: $5-$10
+    organisation: Chicago Barn Dance Company
+    source: events/usa/cdss.yaml
+  - name: Louisville Contra Dance
+    details: "Louisville, Kentucky’s weekly Monday night contra dance, always featuring live music from the Monday Night All Stars open band! Dancing is 8:00-10:30pm with a beginner’s lesson at 7:30pm. Waltzing and snacks available at the break. Check out our website for details on the caller and special performances. Open calling on 5th Mondays!"
+    links:
+      - "https://www.louisvillecountrydancers.org/dance-with-us-1"
+      - "https://cdss.org/event/louisville-contra-dance/2027-01-18/"
+    start: "2027-01-18T19:30:00-05:00"
+    end: "2027-01-18T22:30:00-05:00"
+    country: USA
+    state: KY
+    city: Louisville
+    styles:
+      - contra
+    workshop: true
+    social: true
+    bands:
+      - Monday Night All Stars
+    price: $5-$10
+    organisation: Louisville Country Dancers
+    source: events/usa/cdss.yaml
+  - name: Nelson Monday Night Contra Dance
+    details: "Join us every Monday for Contra Dancing at the Nelson Town Hall. The dance starts at 7:30pm. All are welcome. Admission $5. \nMusician’s Jam at 6:00pm."
+    links:
+      - "https://www.monadnockfolk.org/contra-dances/the-nelson-monday-night-dance/"
+      - "https://cdss.org/event/nelson-nh-monday-night-contra-dance/2027-01-18/"
+    start: "2027-01-18T19:30:00-05:00"
+    end: "2027-01-18T22:00:00-05:00"
+    country: USA
+    state: NH
+    city: Nelson
+    styles:
+      - contra
+    workshop: false
+    social: true
+    price: $5
+    organisation: Monadnock Folklore Society
+    source: events/usa/cdss.yaml
   - name: Beginner class at Univ Heights Center
     details: "<p><span>The focus is on beginners; advanced dancers are welcome as well.  Singles and couples are welcome.  We change partners frequently, and anybody can do either role.  We cover basic turning skills and variants of Waltz, Pivot, Schottis, Hambo, Rørospols, and other lovely couple turning dances, as well as fun mixers. </span></p><p><span> Bring clean shoes to change into, with smooth soles and low flat heels for easy turning.  If you don't have dance shoes, we have dance socks to help you turn easily.  Show up any time; no need to pre-register.  </span></p><p></p><p></p><span>To get the code to enter the door, text Lisa at 206-258-2580 </span>"
     links:
@@ -343088,6 +343247,20 @@ events:
     price: £6-£18
     organisation: Bristol Contra
     source: events/uk/bristol_contra.yaml
+  - name: Friday Folk
+    details: "Club night: Club callers"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-01-22T19:45:00+00:00"
+    end: "2027-01-22T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-22-1-27-cecil-sharp-house/"
@@ -343591,6 +343764,23 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Folkbal
+    details: Ball
+    links:
+      - "https://folkbalbende.be/event/5327"
+    start: "2027-01-27T20:00:00+01:00"
+    end: "2027-01-27T22:00:00+01:00"
+    country: Belgium
+    city: Gooik
+    styles:
+      - balfolk
+    workshop: false
+    social: true
+    bands:
+      - Tanara
+    price: free
+    organisation: ~
+    source: events/belgium/folkbalbende.yaml
   - name: Dance Class Level 2
     details: Course
     links:
@@ -343733,6 +343923,24 @@ events:
     social: false
     organisation: Frisse Folk Vzw/asbl
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: Andy King and Spring Greens"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-01-29T19:45:00+00:00"
+    end: "2027-01-29T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    bands:
+      - Spring Greens
+    callers:
+      - Andy King
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-29-1-27-cecil-sharp-house/"
@@ -344618,6 +344826,23 @@ events:
       - C2 Vives
     organisation: Folknam Musique Trad
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: David and Rebecca Capron"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-02-05T19:45:00+00:00"
+    end: "2027-02-05T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - David Capron
+      - Rebecca Capron
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-5-2-27-cecil-sharp-house/"
@@ -345079,6 +345304,23 @@ events:
     price: donation
     organisation: ~
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: Irish Sets with Paul Moran and Wendy Harrup"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-02-12T19:45:00+00:00"
+    end: "2027-02-12T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - irish-set
+    workshop: false
+    social: true
+    callers:
+      - Paul Moran
+      - Wendy Harrup
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-12-2-27-cecil-sharp-house/"
@@ -345271,7 +345513,9 @@ events:
     details: "You have already taken some Balfolk lessons and know the basics. Now you want to dive deeper. Especially for you, we have a series of five workshops for advanced dancers.\r\n\r\nIn this series: Deep-dive Mazurka by Sara & Paulo. This workshop will be given in English.\r\n\r\nTicket sale starts January 11th 2027"
     links:
       - "https://balfolkamsterdam.nl/workshop-deep-dive-mazurka-2027"
+      - "https://balfolkamsterdam.nl/serie-workshops-gevorderden-voorjaar-2027"
       - "https://www.plug.events/event/uimazurka-deep-dive962"
+      - "https://www.plug.events/event/serie-workshops-gevorderden-voorjaar-2027848"
     start: "2027-02-15T19:30:00+01:00"
     end: "2027-02-15T22:00:00+01:00"
     country: Netherlands
@@ -345504,6 +345748,21 @@ events:
       - Trio Baftig
     price: free
     organisation: Balfolk Zuid-Holland
+    source: events/netherlands/plug_balfolk.yaml
+  - name: Lessen Balfolk
+    details: In februari 2027 start er weer een nieuwe reeks balfolklessen in Amsterdam. Inschrijving voor de lessenreeks geeft je ook recht op toegang tot de reeks dansavonden in het voorjaar van 2027 en het eindbal.
+    links:
+      - "https://balfolkamsterdam.nl/lessen-balfolk-seizoen-2027-voorjaar"
+      - "https://www.plug.events/event/lessen-balfolk-seizoen-2027-voorjaar490"
+    start: "2027-02-17T19:30:00+01:00"
+    end: "2027-02-17T22:30:00+01:00"
+    country: Netherlands
+    city: Amsterdam
+    styles:
+      - balfolk
+    workshop: true
+    social: false
+    organisation: Balfolk Amsterdam
     source: events/netherlands/plug_balfolk.yaml
   - name: Dance Class Level 2
     details: Course
@@ -345748,6 +346007,22 @@ events:
     price: £21-£27
     organisation: London Ceilidh Club
     source: events/uk/ceilidh_club.yaml
+  - name: Friday Folk
+    details: "Club night: Mike Ruff"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-02-19T19:45:00+00:00"
+    end: "2027-02-19T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Mike Ruff
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Knees Up Cecil Sharp
     links:
       - "https://www.kneesupcecilsharp.co.uk/programme.html"
@@ -345766,6 +346041,25 @@ events:
     price: £5-£15
     organisation: Knees Up Cecil Sharp
     source: events/uk/kucs.yaml
+  - name: Asheville Midwinter ECD Weekend
+    details: "Mark your calendars now for an amazing three-day weekend of English Country Dancing in charming, friendly and funky Asheville, North Carolina. We are so excited for this stellar line-up. With amazing performers coming from coast to coast, we welcome you to join in the fun. Great music; excellent calling and fine dancers. Featuring Rachel Pusey with music by Jonathan Jensen, Mara Shea & Rebecca Kleinmann."
+    links:
+      - "https://ashevillemidwinter.org/"
+      - "https://cdss.org/event/asheville-midwinter-ecd-weekend/"
+    start: "2027-02-19T19:00:00-05:00"
+    end: "2027-02-21T13:30:00-05:00"
+    country: USA
+    state: NC
+    city: Asheville
+    styles:
+      - ecd
+    workshop: true
+    social: true
+    callers:
+      - Rachel Pusey
+    price: $120-$165
+    organisation: CDSS
+    source: events/usa/cdss.yaml
   - name: Galhalla
     details: "Join us in St Louis, MO February 19-21, 2027\nRare Privilege, Galholler\nRiver Abel & Sarah Kaiser \nGalhalla Contra Dance is here to celebrate fems & thems and bask in a curated space for non-men to enjoy community, connection and movement. \n– it’s heavenly – it’s glorious – it’s GALHALLA!"
     links:
@@ -346407,6 +346701,24 @@ events:
     price: £6-£18
     organisation: Bristol Contra
     source: events/uk/bristol_contra.yaml
+  - name: Friday Folk
+    details: "Club night: Rachel Bending and the Friday Folk Band"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-02-26T19:45:00+00:00"
+    end: "2027-02-26T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    bands:
+      - Friday Folk Band
+    callers:
+      - Rachel Bending
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-26-2-27-cecil-sharp-house/"
@@ -347057,6 +347369,22 @@ events:
       - Acam
     organisation: Folknam Musique Trad
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: David Ashworth"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-03-05T19:45:00+00:00"
+    end: "2027-03-05T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - David Ashworth
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-5-3-27-cecil-sharp-house/"
@@ -347572,6 +347900,24 @@ events:
       - Emily & The Simons
     organisation: Spreefolk e.V.
     source: events/germany/spreefolk.yaml
+  - name: Friday Folk
+    details: "Club night: Mike Bennett and the Carousel Band"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-03-12T19:45:00+00:00"
+    end: "2027-03-12T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    bands:
+      - Carousel Band
+    callers:
+      - Mike Bennett
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-12-3-27-cecil-sharp-house/"
@@ -348140,6 +348486,22 @@ events:
     price: £6-£18
     organisation: Bristol Contra
     source: events/uk/bristol_contra.yaml
+  - name: Friday Folk
+    details: "Club night: Bob Barrett"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-03-19T19:45:00+00:00"
+    end: "2027-03-19T22:00:00+00:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    callers:
+      - Bob Barrett
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-19-3-27-london-scottish-house/"
@@ -348898,6 +349260,20 @@ events:
       - TriOblique
     organisation: Folknam Musique Trad
     source: events/belgium/folkbalbende.yaml
+  - name: Friday Folk
+    details: "Club night: New term begins"
+    links:
+      - "https://www.fridayfolk.org.uk/ffprog/"
+    start: "2027-04-02T19:45:00+01:00"
+    end: "2027-04-02T22:00:00+01:00"
+    country: UK
+    city: St Albans
+    styles:
+      - ecd
+    workshop: false
+    social: true
+    organisation: Friday Folk
+    source: events/uk/st_albans_friday_folk.yaml
   - name: Ceilidh Club
     links:
       - "https://ceilidhclub.com/event/london-ceilidh-club-2-4-27-cecil-sharp-house/"
